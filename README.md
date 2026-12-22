@@ -1,6 +1,6 @@
 # Omnius SongSense
 
-![Omnius](assets/banner-github-social.png)
+![Omnius](banner-github-social.png)
 
 *Made by AI, at the request of humans, for AI.*
 
