@@ -1,0 +1,2631 @@
+{
+  "format": "omnius-lighting-cues",
+  "version": "0.1",
+  "title": "Cash Money Boys \u2014 Booty",
+  "mode": "show",
+  "safety": {
+    "max_intensity": 1.0,
+    "min_accent_gap_seconds": 0.25,
+    "driving_mode": "show mode; still flash-rate capped"
+  },
+  "cue_count": 191,
+  "cues": [
+    {
+      "t": 0.0,
+      "end": 11.0,
+      "type": "scene",
+      "rgb": [
+        38,
+        255,
+        133
+      ],
+      "intensity": 0.656,
+      "fade_ms": 350,
+      "why": "section 1 dark, strongly tonal"
+    },
+    {
+      "t": 1.0,
+      "end": 1.18,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 1.349,
+      "end": 1.529,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 2.349,
+      "end": 2.529,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 3.448,
+      "end": 3.628,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 3.748,
+      "end": 3.928,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 4.698,
+      "end": 4.878,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 7.197,
+      "end": 7.377,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 8.196,
+      "end": 8.376,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 8.846,
+      "end": 9.026,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 9.846,
+      "end": 10.026,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 10.52,
+      "end": 13.36,
+      "type": "singer",
+      "rgb": [
+        255,
+        25,
+        25
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Pro Rappa",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 10.945,
+      "end": 11.125,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 11.0,
+      "end": 35.0,
+      "type": "scene",
+      "rgb": [
+        38,
+        255,
+        133
+      ],
+      "intensity": 0.712,
+      "fade_ms": 350,
+      "why": "section 2 warm"
+    },
+    {
+      "t": 12.744,
+      "end": 12.924,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 14.543,
+      "end": 14.723,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 16.26,
+      "end": 19.14,
+      "type": "singer",
+      "rgb": [
+        255,
+        136,
+        25
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil scapeGOAT",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 16.892,
+      "end": 17.072,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 18.292,
+      "end": 18.472,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 19.14,
+      "end": 22.22,
+      "type": "singer",
+      "rgb": [
+        255,
+        25,
+        25
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Pro Rappa",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 19.891,
+      "end": 20.071,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 20.891,
+      "end": 21.071,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 21.94,
+      "end": 22.12,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 32.235,
+      "end": 32.415,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 33.035,
+      "end": 33.215,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 34.86,
+      "end": 38.74,
+      "type": "singer",
+      "rgb": [
+        255,
+        246,
+        25
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Bitta Madnezz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 35.0,
+      "end": 52.0,
+      "type": "scene",
+      "rgb": [
+        38,
+        255,
+        133
+      ],
+      "intensity": 0.733,
+      "fade_ms": 350,
+      "why": "section 3 warm, bass-heavy"
+    },
+    {
+      "t": 38.74,
+      "end": 40.6,
+      "type": "singer",
+      "rgb": [
+        182,
+        25,
+        255
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Lowbrowz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 40.6,
+      "end": 43.58,
+      "type": "singer",
+      "rgb": [
+        255,
+        246,
+        25
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Bitta Madnezz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 43.66,
+      "end": 46.46,
+      "type": "singer",
+      "rgb": [
+        182,
+        25,
+        255
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Lowbrowz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 47.58,
+      "end": 50.92,
+      "type": "singer",
+      "rgb": [
+        255,
+        246,
+        25
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Bitta Madnezz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 50.92,
+      "end": 52.7,
+      "type": "singer",
+      "rgb": [
+        182,
+        25,
+        255
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Lowbrowz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 52.0,
+      "end": 82.0,
+      "type": "scene",
+      "rgb": [
+        38,
+        255,
+        133
+      ],
+      "intensity": 0.706,
+      "fade_ms": 350,
+      "why": "section 4 bright, present/airy"
+    },
+    {
+      "t": 57.16,
+      "end": 59.84,
+      "type": "singer",
+      "rgb": [
+        25,
+        186,
+        255
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Adam Bombz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 59.84,
+      "end": 62.58,
+      "type": "singer",
+      "rgb": [
+        255,
+        136,
+        25
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil scapeGOAT",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 60.622,
+      "end": 60.802,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 61.972,
+      "end": 62.152,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 62.58,
+      "end": 65.5,
+      "type": "singer",
+      "rgb": [
+        255,
+        25,
+        25
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Pro Rappa",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 63.521,
+      "end": 63.701,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 64.021,
+      "end": 64.201,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 65.5,
+      "end": 68.5,
+      "type": "singer",
+      "rgb": [
+        255,
+        136,
+        25
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil scapeGOAT",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 65.92,
+      "end": 66.1,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 66.87,
+      "end": 67.05,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 68.5,
+      "end": 71.34,
+      "type": "singer",
+      "rgb": [
+        25,
+        186,
+        255
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Adam Bombz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 69.518,
+      "end": 69.698,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 70.518,
+      "end": 70.698,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 71.34,
+      "end": 74.2,
+      "type": "singer",
+      "rgb": [
+        182,
+        25,
+        255
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Lowbrowz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 71.717,
+      "end": 71.897,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 72.717,
+      "end": 72.897,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 74.166,
+      "end": 74.346,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 75.516,
+      "end": 75.696,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 76.94,
+      "end": 80.1,
+      "type": "singer",
+      "rgb": [
+        255,
+        25,
+        25
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Pro Rappa",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 77.065,
+      "end": 77.245,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 80.1,
+      "end": 85.3,
+      "type": "singer",
+      "rgb": [
+        255,
+        246,
+        25
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Bitta Madnezz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 82.0,
+      "end": 98.0,
+      "type": "scene",
+      "rgb": [
+        38,
+        255,
+        133
+      ],
+      "intensity": 0.757,
+      "fade_ms": 350,
+      "why": "section 5 dark, bass-heavy"
+    },
+    {
+      "t": 85.3,
+      "end": 87.14,
+      "type": "singer",
+      "rgb": [
+        182,
+        25,
+        255
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Lowbrowz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 87.14,
+      "end": 91.12,
+      "type": "singer",
+      "rgb": [
+        255,
+        246,
+        25
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Bitta Madnezz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 91.12,
+      "end": 93.54,
+      "type": "singer",
+      "rgb": [
+        182,
+        25,
+        255
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Lowbrowz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 93.84,
+      "end": 97.12,
+      "type": "singer",
+      "rgb": [
+        255,
+        246,
+        25
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Bitta Madnezz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 97.12,
+      "end": 98.48,
+      "type": "singer",
+      "rgb": [
+        25,
+        186,
+        255
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Adam Bombz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 98.0,
+      "end": 111.0,
+      "type": "scene",
+      "rgb": [
+        38,
+        255,
+        133
+      ],
+      "intensity": 0.685,
+      "fade_ms": 350,
+      "why": "section 6 bright, present/airy"
+    },
+    {
+      "t": 98.006,
+      "end": 98.186,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 98.5,
+      "end": 101.22,
+      "type": "singer",
+      "rgb": [
+        255,
+        136,
+        25
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil scapeGOAT",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 100.205,
+      "end": 100.385,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 101.204,
+      "end": 101.384,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 101.704,
+      "end": 101.884,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 102.703,
+      "end": 102.883,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 107.08,
+      "end": 110.0,
+      "type": "singer",
+      "rgb": [
+        25,
+        186,
+        255
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Adam Bombz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 107.701,
+      "end": 107.881,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 108.701,
+      "end": 108.881,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 109.35,
+      "end": 109.53,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 110.0,
+      "end": 112.88,
+      "type": "singer",
+      "rgb": [
+        255,
+        136,
+        25
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil scapeGOAT",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 111.0,
+      "end": 123.0,
+      "type": "scene",
+      "rgb": [
+        38,
+        255,
+        133
+      ],
+      "intensity": 0.792,
+      "fade_ms": 350,
+      "why": "section 7 warm, bass-heavy"
+    },
+    {
+      "t": 111.699,
+      "end": 111.879,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 112.699,
+      "end": 112.879,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 113.898,
+      "end": 114.078,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 115.598,
+      "end": 115.778,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 116.797,
+      "end": 116.977,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 117.797,
+      "end": 117.977,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 118.246,
+      "end": 118.426,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 118.54,
+      "end": 121.36,
+      "type": "singer",
+      "rgb": [
+        25,
+        255,
+        90
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Phat Stax",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 119.246,
+      "end": 119.426,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 119.696,
+      "end": 119.876,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 121.36,
+      "end": 126.08,
+      "type": "singer",
+      "rgb": [
+        255,
+        246,
+        25
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Bitta Madnezz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 121.445,
+      "end": 121.625,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 123.0,
+      "end": 139.0,
+      "type": "scene",
+      "rgb": [
+        38,
+        255,
+        133
+      ],
+      "intensity": 0.806,
+      "fade_ms": 350,
+      "why": "section 8 dark, bass-heavy"
+    },
+    {
+      "t": 126.08,
+      "end": 127.88,
+      "type": "singer",
+      "rgb": [
+        25,
+        35,
+        255
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Big Mane",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 127.88,
+      "end": 131.96,
+      "type": "singer",
+      "rgb": [
+        255,
+        246,
+        25
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Bitta Madnezz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 131.96,
+      "end": 133.6,
+      "type": "singer",
+      "rgb": [
+        25,
+        35,
+        255
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Big Mane",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 133.6,
+      "end": 137.1,
+      "type": "singer",
+      "rgb": [
+        255,
+        246,
+        25
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Bitta Madnezz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 138.0,
+      "end": 139.78,
+      "type": "singer",
+      "rgb": [
+        25,
+        35,
+        255
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Big Mane",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 139.0,
+      "end": 158.0,
+      "type": "scene",
+      "rgb": [
+        38,
+        255,
+        133
+      ],
+      "intensity": 0.737,
+      "fade_ms": 350,
+      "why": "section 9 bright, present/airy"
+    },
+    {
+      "t": 140.236,
+      "end": 140.416,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 141.986,
+      "end": 142.166,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 144.48,
+      "end": 146.84,
+      "type": "singer",
+      "rgb": [
+        25,
+        186,
+        255
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Adam Bombz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 146.84,
+      "end": 149.78,
+      "type": "singer",
+      "rgb": [
+        255,
+        136,
+        25
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil scapeGOAT",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 147.883,
+      "end": 148.063,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 149.182,
+      "end": 149.362,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 150.732,
+      "end": 150.912,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 151.231,
+      "end": 151.411,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 152.681,
+      "end": 152.861,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 154.03,
+      "end": 154.21,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 154.04,
+      "end": 155.83,
+      "type": "singer",
+      "rgb": [
+        255,
+        25,
+        25
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Pro Rappa",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 155.13,
+      "end": 155.31,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 155.429,
+      "end": 155.609,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 155.83,
+      "end": 158.52,
+      "type": "singer",
+      "rgb": [
+        25,
+        186,
+        255
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Adam Bombz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 156.429,
+      "end": 156.609,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 158.0,
+      "end": 169.0,
+      "type": "scene",
+      "rgb": [
+        38,
+        255,
+        133
+      ],
+      "intensity": 0.749,
+      "fade_ms": 350,
+      "why": "section 10 warm, bass-heavy"
+    },
+    {
+      "t": 158.52,
+      "end": 161.733,
+      "type": "singer",
+      "rgb": [
+        182,
+        25,
+        255
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Lowbrowz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 159.827,
+      "end": 160.007,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 161.733,
+      "end": 164.32,
+      "type": "singer",
+      "rgb": [
+        255,
+        136,
+        25
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil scapeGOAT",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 161.777,
+      "end": 161.957,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 162.376,
+      "end": 162.556,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 163.426,
+      "end": 163.606,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 164.32,
+      "end": 168.22,
+      "type": "singer",
+      "rgb": [
+        25,
+        186,
+        255
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Adam Bombz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 165.675,
+      "end": 165.855,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 166.674,
+      "end": 166.854,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 168.22,
+      "end": 174.04,
+      "type": "singer",
+      "rgb": [
+        255,
+        246,
+        25
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Bitta Madnezz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 169.0,
+      "end": 184.0,
+      "type": "scene",
+      "rgb": [
+        38,
+        255,
+        133
+      ],
+      "intensity": 0.824,
+      "fade_ms": 350,
+      "why": "section 11 dark, bass-heavy"
+    },
+    {
+      "t": 178.44,
+      "end": 179.42,
+      "type": "singer",
+      "rgb": [
+        182,
+        25,
+        255
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Lowbrowz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 179.5,
+      "end": 184.1,
+      "type": "singer",
+      "rgb": [
+        255,
+        246,
+        25
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Bitta Madnezz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 184.0,
+      "end": 195.0,
+      "type": "scene",
+      "rgb": [
+        38,
+        255,
+        133
+      ],
+      "intensity": 0.821,
+      "fade_ms": 350,
+      "why": "section 12 warm, bass-heavy"
+    },
+    {
+      "t": 184.1,
+      "end": 185.48,
+      "type": "singer",
+      "rgb": [
+        25,
+        186,
+        255
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Adam Bombz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 185.216,
+      "end": 185.396,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 186.315,
+      "end": 186.495,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 188.42,
+      "end": 191.18,
+      "type": "singer",
+      "rgb": [
+        182,
+        25,
+        255
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Lowbrowz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 189.464,
+      "end": 189.644,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 190.464,
+      "end": 190.644,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 192.363,
+      "end": 192.543,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 193.362,
+      "end": 193.542,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 193.64,
+      "end": 196.76,
+      "type": "singer",
+      "rgb": [
+        255,
+        136,
+        25
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil scapeGOAT",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 195.0,
+      "end": 210.0,
+      "type": "scene",
+      "rgb": [
+        38,
+        255,
+        133
+      ],
+      "intensity": 0.801,
+      "fade_ms": 350,
+      "why": "section 13 warm, bass-heavy"
+    },
+    {
+      "t": 195.861,
+      "end": 196.041,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 196.861,
+      "end": 197.041,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 197.06,
+      "end": 199.74,
+      "type": "singer",
+      "rgb": [
+        182,
+        25,
+        255
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Lowbrowz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 198.91,
+      "end": 199.09,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 199.74,
+      "end": 202.18,
+      "type": "singer",
+      "rgb": [
+        25,
+        255,
+        90
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Phat Stax",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 199.909,
+      "end": 200.089,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 201.808,
+      "end": 201.988,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 202.18,
+      "end": 205.2,
+      "type": "singer",
+      "rgb": [
+        182,
+        25,
+        255
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Lowbrowz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 202.808,
+      "end": 202.988,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 205.2,
+      "end": 207.927,
+      "type": "singer",
+      "rgb": [
+        25,
+        186,
+        255
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Adam Bombz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 206.556,
+      "end": 206.736,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 207.927,
+      "end": 213.16,
+      "type": "singer",
+      "rgb": [
+        255,
+        246,
+        25
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Bitta Madnezz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 208.106,
+      "end": 208.286,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 210.0,
+      "end": 227.0,
+      "type": "scene",
+      "rgb": [
+        38,
+        255,
+        133
+      ],
+      "intensity": 0.846,
+      "fade_ms": 350,
+      "why": "section 14 dark, bass-heavy, strongly tonal"
+    },
+    {
+      "t": 210.305,
+      "end": 210.485,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 213.16,
+      "end": 214.28,
+      "type": "singer",
+      "rgb": [
+        182,
+        25,
+        255
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Lowbrowz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 214.42,
+      "end": 219.08,
+      "type": "singer",
+      "rgb": [
+        255,
+        246,
+        25
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Bitta Madnezz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 219.08,
+      "end": 220.08,
+      "type": "singer",
+      "rgb": [
+        25,
+        255,
+        90
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Phat Stax",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 220.08,
+      "end": 224.06,
+      "type": "singer",
+      "rgb": [
+        255,
+        246,
+        25
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Bitta Madnezz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 227.0,
+      "end": 244.0,
+      "type": "scene",
+      "rgb": [
+        38,
+        255,
+        133
+      ],
+      "intensity": 0.802,
+      "fade_ms": 350,
+      "why": "section 15 warm, bass-heavy"
+    },
+    {
+      "t": 227.297,
+      "end": 227.477,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 229.196,
+      "end": 229.376,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 231.26,
+      "end": 234.72,
+      "type": "singer",
+      "rgb": [
+        25,
+        186,
+        255
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Adam Bombz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 234.72,
+      "end": 237.68,
+      "type": "singer",
+      "rgb": [
+        255,
+        136,
+        25
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil scapeGOAT",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 238.892,
+      "end": 239.072,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 239.891,
+      "end": 240.071,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 240.76,
+      "end": 243.74,
+      "type": "singer",
+      "rgb": [
+        25,
+        255,
+        90
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Phat Stax",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 241.79,
+      "end": 241.97,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 242.79,
+      "end": 242.97,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 243.74,
+      "end": 246.64,
+      "type": "singer",
+      "rgb": [
+        25,
+        186,
+        255
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Adam Bombz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 244.0,
+      "end": 257.0,
+      "type": "scene",
+      "rgb": [
+        38,
+        255,
+        133
+      ],
+      "intensity": 0.778,
+      "fade_ms": 350,
+      "why": "section 16 warm, bass-heavy"
+    },
+    {
+      "t": 244.689,
+      "end": 244.869,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 245.938,
+      "end": 246.118,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 246.438,
+      "end": 246.618,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 247.788,
+      "end": 247.968,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 249.137,
+      "end": 249.317,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 249.14,
+      "end": 252.24,
+      "type": "singer",
+      "rgb": [
+        25,
+        255,
+        90
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Phat Stax",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 249.837,
+      "end": 250.017,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 251.536,
+      "end": 251.716,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 252.24,
+      "end": 255.14,
+      "type": "singer",
+      "rgb": [
+        25,
+        186,
+        255
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Adam Bombz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 254.185,
+      "end": 254.365,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 255.14,
+      "end": 257.84,
+      "type": "singer",
+      "rgb": [
+        255,
+        246,
+        25
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Bitta Madnezz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 255.884,
+      "end": 256.064,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 257.0,
+      "end": 267.0,
+      "type": "scene",
+      "rgb": [
+        38,
+        255,
+        133
+      ],
+      "intensity": 0.874,
+      "fade_ms": 350,
+      "why": "section 17 dark, bass-heavy, strongly tonal"
+    },
+    {
+      "t": 257.84,
+      "end": 259.04,
+      "type": "singer",
+      "rgb": [
+        25,
+        255,
+        90
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Phat Stax",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 259.08,
+      "end": 260.88,
+      "type": "singer",
+      "rgb": [
+        25,
+        35,
+        255
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Big Mane",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 260.88,
+      "end": 262.46,
+      "type": "singer",
+      "rgb": [
+        25,
+        255,
+        90
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Phat Stax",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 262.46,
+      "end": 263.66,
+      "type": "singer",
+      "rgb": [
+        255,
+        246,
+        25
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Bitta Madnezz",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 263.66,
+      "end": 264.96,
+      "type": "singer",
+      "rgb": [
+        25,
+        255,
+        90
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Phat Stax",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 265.08,
+      "end": 267.38,
+      "type": "singer",
+      "rgb": [
+        25,
+        35,
+        255
+      ],
+      "intensity": 0.7,
+      "fade_ms": 250,
+      "singer": "Lil Big Mane",
+      "character_id": null,
+      "why": "singer entrance"
+    },
+    {
+      "t": 267.0,
+      "end": 275.84,
+      "type": "scene",
+      "rgb": [
+        38,
+        255,
+        133
+      ],
+      "intensity": 0.764,
+      "fade_ms": 350,
+      "why": "section 18 dark, bass-heavy, strongly tonal"
+    },
+    {
+      "t": 268.278,
+      "end": 268.458,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 269.328,
+      "end": 269.508,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 269.778,
+      "end": 269.958,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 270.377,
+      "end": 270.557,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 271.427,
+      "end": 271.607,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 272.626,
+      "end": 272.806,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "swell"
+    },
+    {
+      "t": 273.726,
+      "end": 273.906,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    },
+    {
+      "t": 275.075,
+      "end": 275.255,
+      "type": "accent",
+      "rgb": [
+        255,
+        240,
+        220
+      ],
+      "intensity": 1.0,
+      "fade_ms": 60,
+      "why": "drop"
+    }
+  ]
+}

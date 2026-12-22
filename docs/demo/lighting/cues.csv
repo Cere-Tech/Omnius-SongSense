@@ -1,0 +1,192 @@
+t,end,type,r,g,b,intensity,fade_ms,singer,why
+0.0,11.0,scene,38,255,133,0.656,350,,"section 1 dark, strongly tonal"
+1.0,1.18,accent,255,240,220,1.0,60,,swell
+1.349,1.529,accent,255,240,220,1.0,60,,drop
+2.349,2.529,accent,255,240,220,1.0,60,,swell
+3.448,3.628,accent,255,240,220,1.0,60,,swell
+3.748,3.928,accent,255,240,220,1.0,60,,drop
+4.698,4.878,accent,255,240,220,1.0,60,,swell
+7.197,7.377,accent,255,240,220,1.0,60,,drop
+8.196,8.376,accent,255,240,220,1.0,60,,swell
+8.846,9.026,accent,255,240,220,1.0,60,,drop
+9.846,10.026,accent,255,240,220,1.0,60,,swell
+10.52,13.36,singer,255,25,25,0.7,250,Lil Pro Rappa,singer entrance
+10.945,11.125,accent,255,240,220,1.0,60,,swell
+11.0,35.0,scene,38,255,133,0.712,350,,section 2 warm
+12.744,12.924,accent,255,240,220,1.0,60,,swell
+14.543,14.723,accent,255,240,220,1.0,60,,swell
+16.26,19.14,singer,255,136,25,0.7,250,Lil scapeGOAT,singer entrance
+16.892,17.072,accent,255,240,220,1.0,60,,swell
+18.292,18.472,accent,255,240,220,1.0,60,,drop
+19.14,22.22,singer,255,25,25,0.7,250,Lil Pro Rappa,singer entrance
+19.891,20.071,accent,255,240,220,1.0,60,,drop
+20.891,21.071,accent,255,240,220,1.0,60,,swell
+21.94,22.12,accent,255,240,220,1.0,60,,swell
+32.235,32.415,accent,255,240,220,1.0,60,,drop
+33.035,33.215,accent,255,240,220,1.0,60,,swell
+34.86,38.74,singer,255,246,25,0.7,250,Lil Bitta Madnezz,singer entrance
+35.0,52.0,scene,38,255,133,0.733,350,,"section 3 warm, bass-heavy"
+38.74,40.6,singer,182,25,255,0.7,250,Lil Lowbrowz,singer entrance
+40.6,43.58,singer,255,246,25,0.7,250,Lil Bitta Madnezz,singer entrance
+43.66,46.46,singer,182,25,255,0.7,250,Lil Lowbrowz,singer entrance
+47.58,50.92,singer,255,246,25,0.7,250,Lil Bitta Madnezz,singer entrance
+50.92,52.7,singer,182,25,255,0.7,250,Lil Lowbrowz,singer entrance
+52.0,82.0,scene,38,255,133,0.706,350,,"section 4 bright, present/airy"
+57.16,59.84,singer,25,186,255,0.7,250,Lil Adam Bombz,singer entrance
+59.84,62.58,singer,255,136,25,0.7,250,Lil scapeGOAT,singer entrance
+60.622,60.802,accent,255,240,220,1.0,60,,drop
+61.972,62.152,accent,255,240,220,1.0,60,,swell
+62.58,65.5,singer,255,25,25,0.7,250,Lil Pro Rappa,singer entrance
+63.521,63.701,accent,255,240,220,1.0,60,,drop
+64.021,64.201,accent,255,240,220,1.0,60,,swell
+65.5,68.5,singer,255,136,25,0.7,250,Lil scapeGOAT,singer entrance
+65.92,66.1,accent,255,240,220,1.0,60,,drop
+66.87,67.05,accent,255,240,220,1.0,60,,swell
+68.5,71.34,singer,25,186,255,0.7,250,Lil Adam Bombz,singer entrance
+69.518,69.698,accent,255,240,220,1.0,60,,drop
+70.518,70.698,accent,255,240,220,1.0,60,,swell
+71.34,74.2,singer,182,25,255,0.7,250,Lil Lowbrowz,singer entrance
+71.717,71.897,accent,255,240,220,1.0,60,,drop
+72.717,72.897,accent,255,240,220,1.0,60,,swell
+74.166,74.346,accent,255,240,220,1.0,60,,swell
+75.516,75.696,accent,255,240,220,1.0,60,,drop
+76.94,80.1,singer,255,25,25,0.7,250,Lil Pro Rappa,singer entrance
+77.065,77.245,accent,255,240,220,1.0,60,,swell
+80.1,85.3,singer,255,246,25,0.7,250,Lil Bitta Madnezz,singer entrance
+82.0,98.0,scene,38,255,133,0.757,350,,"section 5 dark, bass-heavy"
+85.3,87.14,singer,182,25,255,0.7,250,Lil Lowbrowz,singer entrance
+87.14,91.12,singer,255,246,25,0.7,250,Lil Bitta Madnezz,singer entrance
+91.12,93.54,singer,182,25,255,0.7,250,Lil Lowbrowz,singer entrance
+93.84,97.12,singer,255,246,25,0.7,250,Lil Bitta Madnezz,singer entrance
+97.12,98.48,singer,25,186,255,0.7,250,Lil Adam Bombz,singer entrance
+98.0,111.0,scene,38,255,133,0.685,350,,"section 6 bright, present/airy"
+98.006,98.186,accent,255,240,220,1.0,60,,drop
+98.5,101.22,singer,255,136,25,0.7,250,Lil scapeGOAT,singer entrance
+100.205,100.385,accent,255,240,220,1.0,60,,drop
+101.204,101.384,accent,255,240,220,1.0,60,,swell
+101.704,101.884,accent,255,240,220,1.0,60,,drop
+102.703,102.883,accent,255,240,220,1.0,60,,swell
+107.08,110.0,singer,25,186,255,0.7,250,Lil Adam Bombz,singer entrance
+107.701,107.881,accent,255,240,220,1.0,60,,drop
+108.701,108.881,accent,255,240,220,1.0,60,,swell
+109.35,109.53,accent,255,240,220,1.0,60,,drop
+110.0,112.88,singer,255,136,25,0.7,250,Lil scapeGOAT,singer entrance
+111.0,123.0,scene,38,255,133,0.792,350,,"section 7 warm, bass-heavy"
+111.699,111.879,accent,255,240,220,1.0,60,,drop
+112.699,112.879,accent,255,240,220,1.0,60,,swell
+113.898,114.078,accent,255,240,220,1.0,60,,drop
+115.598,115.778,accent,255,240,220,1.0,60,,swell
+116.797,116.977,accent,255,240,220,1.0,60,,drop
+117.797,117.977,accent,255,240,220,1.0,60,,swell
+118.246,118.426,accent,255,240,220,1.0,60,,drop
+118.54,121.36,singer,25,255,90,0.7,250,Lil Phat Stax,singer entrance
+119.246,119.426,accent,255,240,220,1.0,60,,swell
+119.696,119.876,accent,255,240,220,1.0,60,,drop
+121.36,126.08,singer,255,246,25,0.7,250,Lil Bitta Madnezz,singer entrance
+121.445,121.625,accent,255,240,220,1.0,60,,swell
+123.0,139.0,scene,38,255,133,0.806,350,,"section 8 dark, bass-heavy"
+126.08,127.88,singer,25,35,255,0.7,250,Lil Big Mane,singer entrance
+127.88,131.96,singer,255,246,25,0.7,250,Lil Bitta Madnezz,singer entrance
+131.96,133.6,singer,25,35,255,0.7,250,Lil Big Mane,singer entrance
+133.6,137.1,singer,255,246,25,0.7,250,Lil Bitta Madnezz,singer entrance
+138.0,139.78,singer,25,35,255,0.7,250,Lil Big Mane,singer entrance
+139.0,158.0,scene,38,255,133,0.737,350,,"section 9 bright, present/airy"
+140.236,140.416,accent,255,240,220,1.0,60,,drop
+141.986,142.166,accent,255,240,220,1.0,60,,swell
+144.48,146.84,singer,25,186,255,0.7,250,Lil Adam Bombz,singer entrance
+146.84,149.78,singer,255,136,25,0.7,250,Lil scapeGOAT,singer entrance
+147.883,148.063,accent,255,240,220,1.0,60,,drop
+149.182,149.362,accent,255,240,220,1.0,60,,swell
+150.732,150.912,accent,255,240,220,1.0,60,,drop
+151.231,151.411,accent,255,240,220,1.0,60,,swell
+152.681,152.861,accent,255,240,220,1.0,60,,swell
+154.03,154.21,accent,255,240,220,1.0,60,,drop
+154.04,155.83,singer,255,25,25,0.7,250,Lil Pro Rappa,singer entrance
+155.13,155.31,accent,255,240,220,1.0,60,,drop
+155.429,155.609,accent,255,240,220,1.0,60,,swell
+155.83,158.52,singer,25,186,255,0.7,250,Lil Adam Bombz,singer entrance
+156.429,156.609,accent,255,240,220,1.0,60,,drop
+158.0,169.0,scene,38,255,133,0.749,350,,"section 10 warm, bass-heavy"
+158.52,161.733,singer,182,25,255,0.7,250,Lil Lowbrowz,singer entrance
+159.827,160.007,accent,255,240,220,1.0,60,,drop
+161.733,164.32,singer,255,136,25,0.7,250,Lil scapeGOAT,singer entrance
+161.777,161.957,accent,255,240,220,1.0,60,,swell
+162.376,162.556,accent,255,240,220,1.0,60,,drop
+163.426,163.606,accent,255,240,220,1.0,60,,swell
+164.32,168.22,singer,25,186,255,0.7,250,Lil Adam Bombz,singer entrance
+165.675,165.855,accent,255,240,220,1.0,60,,drop
+166.674,166.854,accent,255,240,220,1.0,60,,swell
+168.22,174.04,singer,255,246,25,0.7,250,Lil Bitta Madnezz,singer entrance
+169.0,184.0,scene,38,255,133,0.824,350,,"section 11 dark, bass-heavy"
+178.44,179.42,singer,182,25,255,0.7,250,Lil Lowbrowz,singer entrance
+179.5,184.1,singer,255,246,25,0.7,250,Lil Bitta Madnezz,singer entrance
+184.0,195.0,scene,38,255,133,0.821,350,,"section 12 warm, bass-heavy"
+184.1,185.48,singer,25,186,255,0.7,250,Lil Adam Bombz,singer entrance
+185.216,185.396,accent,255,240,220,1.0,60,,drop
+186.315,186.495,accent,255,240,220,1.0,60,,swell
+188.42,191.18,singer,182,25,255,0.7,250,Lil Lowbrowz,singer entrance
+189.464,189.644,accent,255,240,220,1.0,60,,drop
+190.464,190.644,accent,255,240,220,1.0,60,,swell
+192.363,192.543,accent,255,240,220,1.0,60,,drop
+193.362,193.542,accent,255,240,220,1.0,60,,swell
+193.64,196.76,singer,255,136,25,0.7,250,Lil scapeGOAT,singer entrance
+195.0,210.0,scene,38,255,133,0.801,350,,"section 13 warm, bass-heavy"
+195.861,196.041,accent,255,240,220,1.0,60,,drop
+196.861,197.041,accent,255,240,220,1.0,60,,swell
+197.06,199.74,singer,182,25,255,0.7,250,Lil Lowbrowz,singer entrance
+198.91,199.09,accent,255,240,220,1.0,60,,drop
+199.74,202.18,singer,25,255,90,0.7,250,Lil Phat Stax,singer entrance
+199.909,200.089,accent,255,240,220,1.0,60,,swell
+201.808,201.988,accent,255,240,220,1.0,60,,drop
+202.18,205.2,singer,182,25,255,0.7,250,Lil Lowbrowz,singer entrance
+202.808,202.988,accent,255,240,220,1.0,60,,swell
+205.2,207.927,singer,25,186,255,0.7,250,Lil Adam Bombz,singer entrance
+206.556,206.736,accent,255,240,220,1.0,60,,drop
+207.927,213.16,singer,255,246,25,0.7,250,Lil Bitta Madnezz,singer entrance
+208.106,208.286,accent,255,240,220,1.0,60,,swell
+210.0,227.0,scene,38,255,133,0.846,350,,"section 14 dark, bass-heavy, strongly tonal"
+210.305,210.485,accent,255,240,220,1.0,60,,swell
+213.16,214.28,singer,182,25,255,0.7,250,Lil Lowbrowz,singer entrance
+214.42,219.08,singer,255,246,25,0.7,250,Lil Bitta Madnezz,singer entrance
+219.08,220.08,singer,25,255,90,0.7,250,Lil Phat Stax,singer entrance
+220.08,224.06,singer,255,246,25,0.7,250,Lil Bitta Madnezz,singer entrance
+227.0,244.0,scene,38,255,133,0.802,350,,"section 15 warm, bass-heavy"
+227.297,227.477,accent,255,240,220,1.0,60,,drop
+229.196,229.376,accent,255,240,220,1.0,60,,swell
+231.26,234.72,singer,25,186,255,0.7,250,Lil Adam Bombz,singer entrance
+234.72,237.68,singer,255,136,25,0.7,250,Lil scapeGOAT,singer entrance
+238.892,239.072,accent,255,240,220,1.0,60,,drop
+239.891,240.071,accent,255,240,220,1.0,60,,swell
+240.76,243.74,singer,25,255,90,0.7,250,Lil Phat Stax,singer entrance
+241.79,241.97,accent,255,240,220,1.0,60,,drop
+242.79,242.97,accent,255,240,220,1.0,60,,swell
+243.74,246.64,singer,25,186,255,0.7,250,Lil Adam Bombz,singer entrance
+244.0,257.0,scene,38,255,133,0.778,350,,"section 16 warm, bass-heavy"
+244.689,244.869,accent,255,240,220,1.0,60,,drop
+245.938,246.118,accent,255,240,220,1.0,60,,drop
+246.438,246.618,accent,255,240,220,1.0,60,,swell
+247.788,247.968,accent,255,240,220,1.0,60,,drop
+249.137,249.317,accent,255,240,220,1.0,60,,swell
+249.14,252.24,singer,25,255,90,0.7,250,Lil Phat Stax,singer entrance
+249.837,250.017,accent,255,240,220,1.0,60,,drop
+251.536,251.716,accent,255,240,220,1.0,60,,swell
+252.24,255.14,singer,25,186,255,0.7,250,Lil Adam Bombz,singer entrance
+254.185,254.365,accent,255,240,220,1.0,60,,drop
+255.14,257.84,singer,255,246,25,0.7,250,Lil Bitta Madnezz,singer entrance
+255.884,256.064,accent,255,240,220,1.0,60,,swell
+257.0,267.0,scene,38,255,133,0.874,350,,"section 17 dark, bass-heavy, strongly tonal"
+257.84,259.04,singer,25,255,90,0.7,250,Lil Phat Stax,singer entrance
+259.08,260.88,singer,25,35,255,0.7,250,Lil Big Mane,singer entrance
+260.88,262.46,singer,25,255,90,0.7,250,Lil Phat Stax,singer entrance
+262.46,263.66,singer,255,246,25,0.7,250,Lil Bitta Madnezz,singer entrance
+263.66,264.96,singer,25,255,90,0.7,250,Lil Phat Stax,singer entrance
+265.08,267.38,singer,25,35,255,0.7,250,Lil Big Mane,singer entrance
+267.0,275.84,scene,38,255,133,0.764,350,,"section 18 dark, bass-heavy, strongly tonal"
+268.278,268.458,accent,255,240,220,1.0,60,,drop
+269.328,269.508,accent,255,240,220,1.0,60,,swell
+269.778,269.958,accent,255,240,220,1.0,60,,drop
+270.377,270.557,accent,255,240,220,1.0,60,,swell
+271.427,271.607,accent,255,240,220,1.0,60,,drop
+272.626,272.806,accent,255,240,220,1.0,60,,swell
+273.726,273.906,accent,255,240,220,1.0,60,,drop
+275.075,275.255,accent,255,240,220,1.0,60,,drop
