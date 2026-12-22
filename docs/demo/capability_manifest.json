@@ -96,6 +96,9 @@
     "numeric_ml": {
       "consumer": "ML model, embedding pipeline, or data-analysis agent",
       "files": [
+        "packet.json",
+        "events.jsonl",
+        "packet.schema.json",
         "analysis.json",
         "timeline.csv",
         "affect_timeline.csv",
@@ -143,7 +146,7 @@
   "inventory": [
     {
       "path": "README.md",
-      "bytes": 1091
+      "bytes": 1197
     },
     {
       "path": "affect_timeline.csv",
@@ -160,6 +163,10 @@
     {
       "path": "dynamics_micro.csv",
       "bytes": 144154
+    },
+    {
+      "path": "events.jsonl",
+      "bytes": 372194
     },
     {
       "path": "lyrics.json",
@@ -192,6 +199,14 @@
     {
       "path": "overview.png",
       "bytes": 2161291
+    },
+    {
+      "path": "packet.json",
+      "bytes": 109200
+    },
+    {
+      "path": "packet.schema.json",
+      "bytes": 854
     },
     {
       "path": "pitch_contour.csv",

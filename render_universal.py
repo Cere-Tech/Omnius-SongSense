@@ -250,6 +250,113 @@ Read `report.md` for the full narrative, `overview.png` for the visual score, or
 """
     (packet / "postcard.md").write_text(postcard, encoding="utf-8")
 
+    # Machine-native layer: canonical packet.json + time-aligned events.jsonl.
+    # Report.md is a human/AI-readable rendering; these are the files other
+    # software should parse. JSON/JSONL first (universal), binary optional.
+    events = []
+    for section in analysis.get("sections", []):
+        events.append({"t": section["start"], "end": section["end"],
+                       "type": "section", "index": section["index"],
+                       "rms_dbfs": section["rms_dbfs"],
+                       "texture": section.get("texture")})
+    for chord in analysis.get("chord_progression_estimate", []):
+        events.append({"t": chord.get("start"), "end": chord.get("end"),
+                       "type": "chord", "chord": chord.get("chord"),
+                       "confidence": chord.get("confidence")})
+    for note in analysis.get("polyphonic_note_events", []):
+        events.append({"t": note["start"], "end": note["end"],
+                       "type": "note", "midi": note["midi"],
+                       "note": note.get("note"), "register": note.get("register"),
+                       "velocity": note.get("velocity"),
+                       "confidence": note.get("confidence")})
+    for line in analysis.get("lyric_lines", []):
+        events.append({"t": line["start"], "end": line["end"],
+                       "type": "lyric_line", "text": line.get("text"),
+                       "singer_id": line.get("singer_id"),
+                       "character_id": line.get("character_id"),
+                       "singer_name": line.get("singer_name"),
+                       "confidence": line.get("singer_confidence")})
+    micro = analysis.get("microdetail") or {}
+    for gesture in (micro.get("pitch_expression") or {}).get("gestures", []):
+        events.append({"t": gesture["start"], "end": gesture["end"],
+                       "type": "pitch_gesture",
+                       "gesture": gesture.get("type"), **{
+                           k: v for k, v in gesture.items()
+                           if k not in ("start", "end", "type")}})
+    for event in (micro.get("dynamics") or {}).get("events", []):
+        events.append({"t": event.get("time", event.get("start")),
+                       "end": event.get("end"),
+                       "type": "dynamics_event", **{
+                           k: v for k, v in event.items()
+                           if k not in ("time", "start", "end", "type")},
+                       "event": event.get("type")})
+    events = [e for e in events if e.get("t") is not None]
+    events.sort(key=lambda e: (e["t"], e["type"]))
+    with (packet / "events.jsonl").open("w", encoding="utf-8") as fh:
+        for event in events:
+            fh.write(json.dumps(event, separators=(",", ":")) + "\n")
+    event_counts = {}
+    for event in events:
+        event_counts[event["type"]] = event_counts.get(event["type"], 0) + 1
+    canonical = {
+        "format": "omnius-songsense-packet",
+        "version": analysis.get("version"),
+        "tagline": "Made by AI, at the request of humans, for AI.",
+        "title": title,
+        "duration_seconds": duration,
+        "source_sha256": analysis.get("sha256"),
+        "global": analysis.get("global"),
+        "layers": {
+            "sections": analysis.get("sections"),
+            "chords": analysis.get("chord_progression_estimate"),
+            "polyphony": analysis.get("polyphony"),
+            "stems": analysis.get("stems"),
+            "lyrics": analysis.get("lyrics"),
+            "affect": {k: v for k, v in (analysis.get("affect") or {}).items()
+                       if k != "timeline"},
+            "microdetail": {
+                k: (v if k not in ("pitch_expression", "dynamics") else
+                    {kk: vv for kk, vv in v.items()
+                     if kk not in ("gestures", "events")})
+                for k, v in micro.items()},
+            "singers": analysis.get("singers"),
+        },
+        "event_stream": {"file": "events.jsonl", "format": "JSON Lines",
+                         "counts": event_counts,
+                         "ordering": "by t (seconds), then type"},
+        "files": {
+            "manifest": "capability_manifest.json",
+            "report": "report.md",
+            "postcard": "postcard.md",
+            "analysis_full": "analysis.json",
+            "events": "events.jsonl",
+            "schema": "packet.schema.json",
+        },
+        "limitations": analysis.get("limitations"),
+        "confidence_policy": "Measured, estimated, and interpreted values stay labelled; confidence travels with events.",
+    }
+    (packet / "packet.json").write_text(
+        json.dumps(canonical, indent=2), encoding="utf-8")
+    schema = {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "title": "Omnius SongSense packet",
+        "type": "object",
+        "required": ["format", "version", "title", "duration_seconds",
+                     "source_sha256", "layers", "event_stream"],
+        "properties": {
+            "format": {"const": "omnius-songsense-packet"},
+            "version": {"type": "string"},
+            "title": {"type": "string"},
+            "duration_seconds": {"type": "number"},
+            "source_sha256": {"type": ["string", "null"]},
+            "layers": {"type": "object"},
+            "event_stream": {"type": "object"},
+        },
+        "description": "events.jsonl: one JSON object per line, {t, end, type, ...} sorted by t seconds. Types: section, chord, note, lyric_line, pitch_gesture, dynamics_event.",
+    }
+    (packet / "packet.schema.json").write_text(
+        json.dumps(schema, indent=2), encoding="utf-8")
+
     # Capability manifest: the routing layer.
     profiles = {
         "low_context": {
@@ -284,7 +391,7 @@ Read `report.md` for the full narrative, `overview.png` for the visual score, or
         },
         "numeric_ml": {
             "consumer": "ML model, embedding pipeline, or data-analysis agent",
-            "files": ["analysis.json", "timeline.csv", "affect_timeline.csv", "microtiming_onsets.csv", "pitch_contour.csv", "dynamics_micro.csv", "data/features.npz", "polyphonic_notes.csv", "lyrics_words.csv", "note_events.csv"],
+            "files": ["packet.json", "events.jsonl", "packet.schema.json", "analysis.json", "timeline.csv", "affect_timeline.csv", "microtiming_onsets.csv", "pitch_contour.csv", "dynamics_micro.csv", "data/features.npz", "polyphonic_notes.csv", "lyrics_words.csv", "note_events.csv"],
             "experience": "Time-aligned numerical features for retrieval, comparison, clustering, and downstream rendering.",
         },
         "deep_research": {
@@ -351,7 +458,7 @@ rendering.
 - Lyrics: `lyrics.txt` / `lyrics.lrc` / `lyrics.json` (word timings)
 - Vibe: `affect_timeline.csv` (arousal/valence/tension/catharsis proxies)
 - Embodied/haptic/light/motion: `senses/*.csv`
-- Numeric/ML: `analysis.json`, `timeline.csv`, `data/features.npz`
+- Machine-native: `packet.json` (canonical) + `events.jsonl` (time-aligned stream) + `packet.schema.json`\n- Numeric/ML: `analysis.json`, `timeline.csv`, `data/features.npz`
 - Audio-native: original audio (by reference) + `stems/*.flac`, guided by `report.md`
 
 All views describe the same time-aligned song. Estimates preserve confidence

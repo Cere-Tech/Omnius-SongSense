@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Omnius SongSense packet",
+  "type": "object",
+  "required": [
+    "format",
+    "version",
+    "title",
+    "duration_seconds",
+    "source_sha256",
+    "layers",
+    "event_stream"
+  ],
+  "properties": {
+    "format": {
+      "const": "omnius-songsense-packet"
+    },
+    "version": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "duration_seconds": {
+      "type": "number"
+    },
+    "source_sha256": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "layers": {
+      "type": "object"
+    },
+    "event_stream": {
+      "type": "object"
+    }
+  },
+  "description": "events.jsonl: one JSON object per line, {t, end, type, ...} sorted by t seconds. Types: section, chord, note, lyric_line, pitch_gesture, dynamics_event."
+}
