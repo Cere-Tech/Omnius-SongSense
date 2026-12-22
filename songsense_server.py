@@ -38,6 +38,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, unquote, urlparse
 
+from negotiate import PROFILES, rendering_plan
 from songsense_api import FORMAT_VERSION, INTEGRATIONS, TAGLINE, analyze_song, packet_id_for
 
 STORE = Path(os.environ.get("SONGSENSE_STORE",
@@ -187,6 +188,23 @@ class Handler(BaseHTTPRequestHandler):
                                     "tagline": TAGLINE,
                                     "format_version": FORMAT_VERSION,
                                     "packets": len([d for d in STORE.iterdir() if d.is_dir()]) if STORE.exists() else 0})
+        if parts == [".well-known", "songsense.json"]:
+            return self._json(200, {
+                "service": "omnius-songsense", "tagline": TAGLINE,
+                "format_version": FORMAT_VERSION,
+                "profiles": PROFILES,
+                "negotiation": {
+                    "link": "/p/<packet_id>?profile=text_only",
+                    "senses": "/p/<packet_id>?senses=text,vision&context=32000",
+                    "handshake": "POST /p/<packet_id>/negotiate {name?, senses[], context_tokens?, formats[]}",
+                    "headers": ["X-SongSense-Profile", "X-SongSense-Senses",
+                                "X-SongSense-Context-Tokens"],
+                    "identity_required": False,
+                    "principle": "Announce capabilities, not identity.",
+                },
+                "machine_native": ["packet.json", "events.jsonl",
+                                   "packet.schema.json"],
+            })
         if parts == ["capabilities"]:
             return self._json(200, {
                 "tagline": TAGLINE, "format_version": FORMAT_VERSION,
@@ -221,6 +239,25 @@ class Handler(BaseHTTPRequestHandler):
             if not _authorized(self, packet_dir, query):
                 return self._json(403, {"error": "private packet; key required"})
             urls = _packet_urls(self._base(), packet_id)
+            wants_plan = (
+                len(parts) == 2 and (
+                    "profile" in query or "senses" in query
+                    or query.get("format", [""])[0] == "json"
+                    or self.headers.get("X-SongSense-Profile")
+                    or self.headers.get("X-SongSense-Senses")))
+            if wants_plan:
+                manifest = json.loads((packet_dir / "capability_manifest.json").read_text())
+                senses = (query.get("senses", [""])[0]
+                          or self.headers.get("X-SongSense-Senses", ""))
+                return self._json(200, rendering_plan(
+                    manifest, self._base(), packet_id,
+                    senses=[x for x in senses.split(",") if x],
+                    context_tokens=(query.get("context", [None])[0]
+                                    or self.headers.get("X-SongSense-Context-Tokens")),
+                    profile=(query.get("profile", [None])[0]
+                             or self.headers.get("X-SongSense-Profile")),
+                    user_agent=self.headers.get("User-Agent"),
+                    consumer_name=self.headers.get("X-SongSense-Consumer")))
             if len(parts) == 3 and parts[2] == "llms.txt":
                 manifest = json.loads((packet_dir / "capability_manifest.json").read_text())
                 lines = [f"# SongSense packet — {manifest['title']}", f"*{TAGLINE}*", "",
@@ -289,6 +326,27 @@ img{{max-width:100%}}</style></head><body>
     def do_POST(self):
         parsed = urlparse(self.path)
         length = int(self.headers.get("Content-Length") or 0)
+        parts = [unquote(p) for p in parsed.path.split("/") if p]
+        if len(parts) == 3 and parts[0] == "p" and parts[2] == "negotiate":
+            packet_id = parts[1]
+            packet_dir = STORE / packet_id
+            if not packet_dir.is_dir():
+                return self._json(404, {"error": "unknown packet"})
+            query = parse_qs(parsed.query)
+            if not _authorized(self, packet_dir, query):
+                return self._json(403, {"error": "private packet; key required"})
+            try:
+                card = json.loads(self.rfile.read(length) or b"{}")
+            except Exception:
+                return self._json(400, {"error": "consumer card JSON required"})
+            manifest = json.loads((packet_dir / "capability_manifest.json").read_text())
+            return self._json(200, rendering_plan(
+                manifest, self._base(), packet_id,
+                senses=card.get("senses") or card.get("modalities"),
+                context_tokens=card.get("context_tokens"),
+                profile=card.get("profile"),
+                user_agent=self.headers.get("User-Agent"),
+                consumer_name=card.get("name")))
         if parsed.path == "/jobs":
             try:
                 payload = json.loads(self.rfile.read(length) or b"{}")
