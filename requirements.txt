@@ -1,0 +1,5 @@
+numpy
+scipy
+matplotlib
+# Optional, for lyrics transcription:
+# faster-whisper

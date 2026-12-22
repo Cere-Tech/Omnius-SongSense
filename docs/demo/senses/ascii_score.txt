@@ -1,0 +1,111 @@
+ASCII SCORE — Cash Money Boys — Booty
+Duration 4:35.84 · tempo ≈ 84.5 BPM · key candidates: D major, G major, D minor
+
+ 1 0:00.00–0:11.00  dark, strongly tonal
+   energy     ██████████████····
+   bass       ████████··········
+   brightness ████████··········
+   width      ████··············
+   pitch B, D, C · chords Bm7, E7
+ 2 0:11.00–0:35.00  warm
+   energy     ███████████████···
+   bass       █████████·········
+   brightness ████████████······
+   width      ██················
+   pitch D, C, A · chords D7, Dm7
+ 3 0:35.00–0:52.00  warm, bass-heavy
+   energy     ███████████████···
+   bass       ████████████······
+   brightness █████████·········
+   width      ██████············
+   pitch D, C, A · chords D7, Bm7
+ 4 0:52.00–1:22.00  bright, present/airy
+   energy     ███████████████···
+   bass       ███████···········
+   brightness █████████████·····
+   width      ██················
+   pitch D, C, C# · chords D7, Dm7, Dmaj7
+ 5 1:22.00–1:38.00  dark, bass-heavy
+   energy     ███████████████···
+   bass       █████████████·····
+   brightness ████████··········
+   width      █████·············
+   pitch D, C, A · chords D7, Dm7
+ 6 1:38.00–1:51.00  bright, present/airy
+   energy     ██████████████····
+   bass       ███████···········
+   brightness ██████████████····
+   width      ███···············
+   pitch D, C, B · chords D7, Dm7
+ 7 1:51.00–2:03.00  warm, bass-heavy
+   energy     ████████████████··
+   bass       ████████████······
+   brightness ██████████········
+   width      ██················
+   pitch D, C, A · chords D7, Dm7
+ 8 2:03.00–2:19.00  dark, bass-heavy
+   energy     ████████████████··
+   bass       ███████████████···
+   brightness ████████··········
+   width      ████··············
+   pitch D, C, A · chords D7
+ 9 2:19.00–2:38.00  bright, present/airy
+   energy     ███████████████···
+   bass       ████████··········
+   brightness ████████████······
+   width      ██················
+   pitch D, C, C# · chords Dm7, D7, Bm7
+10 2:38.00–2:49.00  warm, bass-heavy
+   energy     ███████████████···
+   bass       ██████████········
+   brightness ████████████······
+   width      ██················
+   pitch D, C, B · chords D7
+11 2:49.00–3:04.00  dark, bass-heavy
+   energy     ████████████████··
+   bass       ███████████████···
+   brightness ████████··········
+   width      ███···············
+   pitch D, C, A · chords D7
+12 3:04.00–3:15.00  warm, bass-heavy
+   energy     ████████████████··
+   bass       █████████████·····
+   brightness █████████·········
+   width      █·················
+   pitch D, C, A · chords D7, Dm7
+13 3:15.00–3:30.00  warm, bass-heavy
+   energy     ████████████████··
+   bass       ████████████······
+   brightness ██████████········
+   width      █·················
+   pitch D, C, B · chords D7
+14 3:30.00–3:47.00  dark, bass-heavy, strongly tonal
+   energy     ████████████████··
+   bass       ████████████████··
+   brightness ███████···········
+   width      ██················
+   pitch D, C, A · chords D7
+15 3:47.00–4:04.00  warm, bass-heavy
+   energy     ████████████████··
+   bass       ██████████········
+   brightness ███████████·······
+   width      ██················
+   pitch D, C, B · chords Dm7, D#maj7, D7
+16 4:04.00–4:17.00  warm, bass-heavy
+   energy     ███████████████···
+   bass       ███████████·······
+   brightness ███████████·······
+   width      █·················
+   pitch D, C, A · chords D7
+17 4:17.00–4:27.00  dark, bass-heavy, strongly tonal
+   energy     █████████████████·
+   bass       ██████████████████
+   brightness ██████············
+   width      █·················
+   pitch D, C, A · chords D7, Bm7
+18 4:27.00–4:35.84  dark, bass-heavy, strongly tonal
+   energy     █████████████·····
+   bass       ██████████········
+   brightness ██████············
+   width      █·················
+   pitch D, B, C · chords Bm7, Dm7

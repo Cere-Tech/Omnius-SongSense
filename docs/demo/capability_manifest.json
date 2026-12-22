@@ -1,0 +1,289 @@
+{
+  "format": "omnius-songsense-packet",
+  "version": "0.5",
+  "title": "Cash Money Boys \u2014 Booty",
+  "duration_seconds": 275.84,
+  "source_sha256": "24cb42feed50734465fcb8f64a163a11f29fcab51f731cad360986343b92416a",
+  "tagline": "Made by AI, at the request of humans, for AI.",
+  "principle": "One canonical, time-aligned musical model; many sense-specific renderings. No consumer must pretend to have human ears.",
+  "canonical_layers": [
+    "signal",
+    "rhythm",
+    "harmony",
+    "dominant_pitch",
+    "polyphonic_notes",
+    "stems",
+    "lyrics_timing",
+    "affect",
+    "microdetail",
+    "structure",
+    "dynamics",
+    "timbre",
+    "stereo_space",
+    "repetition"
+  ],
+  "future_layers": [
+    "singer_identity_and_diarization",
+    "instrument_identity",
+    "neural_stem_separation",
+    "neural_polyphonic_transcription",
+    "musicxml",
+    "embeddings"
+  ],
+  "profiles": {
+    "low_context": {
+      "consumer": "Any AI with a small context window",
+      "files": [
+        "postcard.md"
+      ],
+      "experience": "Identity, tempo, key, structure highlights, harmony center."
+    },
+    "text_only": {
+      "consumer": "Language model without audio or vision",
+      "files": [
+        "postcard.md",
+        "report.md",
+        "lyrics.txt",
+        "senses/ascii_score.txt",
+        "symbolic/chord_chart.txt"
+      ],
+      "experience": "Narrative structure, timed lyrics, vibe/affect read, texture, harmony journey, section energy and pitch."
+    },
+    "vision": {
+      "consumer": "Vision or multimodal model",
+      "files": [
+        "overview.png",
+        "symbolic/piano_roll.svg",
+        "symbolic/polyphonic_piano_roll.svg",
+        "report.md"
+      ],
+      "experience": "Waveform, spectrogram, chromagram, dynamics/brightness, dominant and polyphonic piano rolls."
+    },
+    "audio_native": {
+      "consumer": "Model that can ingest audio",
+      "files": [
+        "report.md",
+        "analysis.json",
+        "stems/vocals.flac",
+        "stems/drums.flac",
+        "stems/bass.flac",
+        "stems/other.flac"
+      ],
+      "experience": "Use the original audio (referenced, not copied by default) plus estimated stems, guided by this packet. Isolated layers let an audio-native model attend one strand at a time."
+    },
+    "symbolic_music": {
+      "consumer": "Music-theory, notation, MIDI, or composition system",
+      "files": [
+        "symbolic/polyphonic_notes.mid",
+        "symbolic/dominant_pitch.mid",
+        "symbolic/dominant_pitch.abc",
+        "symbolic/chord_chart.txt",
+        "polyphonic_notes.csv",
+        "note_events.csv",
+        "analysis.json"
+      ],
+      "experience": "Playable polyphonic MIDI with register tracks and section markers, dominant-pitch MIDI/ABC, chords, key candidates, tempo, confidence."
+    },
+    "embodied_haptic": {
+      "consumer": "Robot, wearable, game controller, tactile display, or embodied agent",
+      "files": [
+        "senses/haptic.csv",
+        "senses/motion.csv",
+        "senses/light.csv"
+      ],
+      "experience": "Pulse, pressure, roughness, bounce, sway, expansion, color, warmth, and flash over time."
+    },
+    "numeric_ml": {
+      "consumer": "ML model, embedding pipeline, or data-analysis agent",
+      "files": [
+        "analysis.json",
+        "timeline.csv",
+        "affect_timeline.csv",
+        "microtiming_onsets.csv",
+        "pitch_contour.csv",
+        "dynamics_micro.csv",
+        "data/features.npz",
+        "polyphonic_notes.csv",
+        "lyrics_words.csv",
+        "note_events.csv"
+      ],
+      "experience": "Time-aligned numerical features for retrieval, comparison, clustering, and downstream rendering."
+    },
+    "deep_research": {
+      "consumer": "Agent with large context and tool use",
+      "files": [
+        "postcard.md",
+        "report.md",
+        "overview.png",
+        "analysis.json",
+        "timeline.csv",
+        "note_events.csv",
+        "senses/ascii_score.txt",
+        "senses/haptic.csv",
+        "senses/light.csv",
+        "senses/motion.csv",
+        "symbolic/chord_chart.txt",
+        "symbolic/dominant_pitch.abc",
+        "symbolic/piano_roll.svg",
+        "symbolic/polyphonic_notes.mid",
+        "symbolic/dominant_pitch.mid",
+        "symbolic/polyphonic_piano_roll.svg",
+        "polyphonic_notes.csv",
+        "lyrics.json",
+        "lyrics.lrc",
+        "affect_timeline.csv",
+        "microtiming_onsets.csv",
+        "pitch_contour.csv",
+        "dynamics_micro.csv",
+        "data/features.npz"
+      ],
+      "experience": "All currently available renderings, cross-checked against one another."
+    }
+  },
+  "inventory": [
+    {
+      "path": "README.md",
+      "bytes": 1091
+    },
+    {
+      "path": "affect_timeline.csv",
+      "bytes": 40722
+    },
+    {
+      "path": "analysis.json",
+      "bytes": 1072117
+    },
+    {
+      "path": "data/features.npz",
+      "bytes": 58024
+    },
+    {
+      "path": "dynamics_micro.csv",
+      "bytes": 144154
+    },
+    {
+      "path": "lyrics.json",
+      "bytes": 98296
+    },
+    {
+      "path": "lyrics.lrc",
+      "bytes": 4206
+    },
+    {
+      "path": "lyrics.srt",
+      "bytes": 6236
+    },
+    {
+      "path": "lyrics.txt",
+      "bytes": 4291
+    },
+    {
+      "path": "lyrics_words.csv",
+      "bytes": 26865
+    },
+    {
+      "path": "microtiming_onsets.csv",
+      "bytes": 49684
+    },
+    {
+      "path": "note_events.csv",
+      "bytes": 35666
+    },
+    {
+      "path": "overview.png",
+      "bytes": 2161291
+    },
+    {
+      "path": "pitch_contour.csv",
+      "bytes": 522500
+    },
+    {
+      "path": "polyphonic_notes.csv",
+      "bytes": 186011
+    },
+    {
+      "path": "postcard.md",
+      "bytes": 911
+    },
+    {
+      "path": "report.md",
+      "bytes": 14432
+    },
+    {
+      "path": "senses/ascii_score.txt",
+      "bytes": 5875
+    },
+    {
+      "path": "senses/haptic.csv",
+      "bytes": 22308
+    },
+    {
+      "path": "senses/light.csv",
+      "bytes": 22740
+    },
+    {
+      "path": "senses/motion.csv",
+      "bytes": 26726
+    },
+    {
+      "path": "stems/bass.flac",
+      "bytes": 3788700
+    },
+    {
+      "path": "stems/drums.flac",
+      "bytes": 17562175
+    },
+    {
+      "path": "stems/other.flac",
+      "bytes": 16111236
+    },
+    {
+      "path": "stems/residual.flac",
+      "bytes": 53634
+    },
+    {
+      "path": "stems/vocals.flac",
+      "bytes": 11849298
+    },
+    {
+      "path": "symbolic/chord_chart.txt",
+      "bytes": 1826
+    },
+    {
+      "path": "symbolic/dominant_pitch.abc",
+      "bytes": 2197
+    },
+    {
+      "path": "symbolic/dominant_pitch.mid",
+      "bytes": 8469
+    },
+    {
+      "path": "symbolic/piano_roll.svg",
+      "bytes": 69493
+    },
+    {
+      "path": "symbolic/polyphonic_notes.mid",
+      "bytes": 44150
+    },
+    {
+      "path": "symbolic/polyphonic_piano_roll.svg",
+      "bytes": 213632
+    },
+    {
+      "path": "timeline.csv",
+      "bytes": 121064
+    }
+  ],
+  "confidence_policy": "Estimates carry scores/confidence where available; renderings must preserve uncertainty instead of laundering it into certainty.",
+  "rights_policy": "Original audio is referenced by hash and not copied into the packet by default.",
+  "integrations": {
+    "principle": "Interconnectivity is the Omnius way: other services engage through the packet manifest, songsense_api.py, the HTTP prototype, and packet events \u2014 not packet internals.",
+    "beatstorm": "producer: generated songs ship with packets; singer/stem round-trip",
+    "emberstorm": "consumer: DJ sequencing/talk, overlays, now-playing packet ids so listeners' AIs listen along",
+    "gather": "consumer: song posts carry packet links",
+    "persona": "consumer: characters react via text/embodied profiles",
+    "freeport": "consumer: soundtrack/preview packets; credits for hosted analysis",
+    "external_ai": "consumer: fetch the capability profile matching your senses",
+    "see": "INTEGRATIONS.md"
+  }
+}

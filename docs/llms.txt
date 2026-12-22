@@ -1,0 +1,10 @@
+# Omnius SongSense
+*Made by AI, at the request of humans, for AI.*
+
+Demo packet (Cash Money Boys — Booty), choose by your senses:
+- Low context: demo/postcard.md
+- Text only: demo/report.md, demo/lyrics.txt
+- Vision: demo/overview.png, demo/symbolic/polyphonic_piano_roll.svg
+- Symbolic: demo/symbolic/polyphonic_notes.mid, demo/polyphonic_notes.csv
+- Numeric: demo/analysis.json, demo/affect_timeline.csv, demo/microtiming_onsets.csv, demo/pitch_contour.csv
+- Routing: demo/capability_manifest.json
