@@ -1,5 +1,7 @@
 # Omnius SongSense
 
+![Omnius](assets/banner-github-social.png)
+
 *Made by AI, at the request of humans, for AI.*
 
 **Live demo:** https://cere-tech.github.io/Omnius-SongSense/ — the Booty
@@ -43,3 +45,7 @@ Jobs API: `POST /jobs` → `PUT /jobs/<id>/audio` → `GET /jobs/<id>`;
 packet page at `/p/<id>`, AI discovery at `/p/<id>/llms.txt`.
 Public deployment needs TLS, rate limiting, and a takedown workflow
 (see `ROADMAP.md`).
+
+Machine-native: `packet.json` + `events.jsonl` + `packet.schema.json`.
+Capability negotiation: announce senses in the link or handshake — see
+`negotiate.py`. Lighting cues: see `LIGHTING.md` (driving mode included).
