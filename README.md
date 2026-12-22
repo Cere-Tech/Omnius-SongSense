@@ -2,6 +2,10 @@
 
 *Made by AI, at the request of humans, for AI.*
 
+**Live demo:** https://cere-tech.github.io/Omnius-SongSense/ — the Booty
+packet, browsable by sense. GitHub Actions runs the tests and generates a
+demo packet on every push.
+
 Build a universal, multi-sense music packet from an audio file.
 
 ```bash
