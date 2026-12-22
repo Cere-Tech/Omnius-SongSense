@@ -1,0 +1,39 @@
+name: Test and demo packet
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+          pip install numpy scipy matplotlib
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+      - name: Generate a demo packet on GitHub
+        run: |
+          python - <<'PY'
+          import numpy as np, wave
+          sr=22050; t=np.arange(sr*8)/sr
+          chord=sum(0.15*np.sin(2*np.pi*f*t) for f in [110,220,261.63,329.63,440])
+          audio=np.column_stack([chord,chord])
+          pcm=(np.clip(audio,-1,1)*32767).astype('<i2')
+          with wave.open('demo.wav','wb') as fh:
+              fh.setnchannels(2); fh.setsampwidth(2); fh.setframerate(sr)
+              fh.writeframes(pcm.tobytes())
+          PY
+          python songsense.py demo.wav --title "SongSense GitHub demo" --no-lyrics
+          ls -R output
+      - name: Upload demo packet
+        uses: actions/upload-artifact@v4
+        with:
+          name: songsense-demo-packet
+          path: output/
