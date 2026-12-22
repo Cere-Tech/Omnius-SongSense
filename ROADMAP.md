@@ -17,7 +17,7 @@ text, vision, audio-native, symbolic, embodied, numeric, or senses we have
 not met yet. Emotion/vibe is first-class data, not garnish, because that is
 what music *does* to a listener.
 
-## Where we are (v0.5, 2026-12-22)
+## Where we are (v0.6, 2026-12-22)
 
 - Signal, rhythm, harmony, structure, dynamics, timbre, stereo, repetition
 - Dominant lead/bass pitch events with confidence
@@ -33,6 +33,10 @@ what music *does* to a listener.
 - **Micro-detail / performance layer (v0.5)**: groove microtiming/swing,
   pitch contour in cents with vibrato/bend gestures, fine dynamics,
   space/texture, vocal breath/roughness proxies
+- **Singer identity layer (v0.6)**: voice-feature clustering per lyric
+  line, singer profiles, creator naming, per-singer stems
+- **Public hosting design** (`HOSTING.md`): VPS + Caddy + queue,
+  provider comparison, phases, abuse/rights posture; no spend yet
 - **Drop-a-song service prototype**: upload page, async jobs, privacy
   modes, rights attestation, packet pages, `llms.txt`, delete endpoint
 - **GitHub-ready repo**: Pages static demo, Actions test + demo-packet

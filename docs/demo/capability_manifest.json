@@ -1,6 +1,6 @@
 {
   "format": "omnius-songsense-packet",
-  "version": "0.5",
+  "version": "0.6",
   "title": "Cash Money Boys \u2014 Booty",
   "duration_seconds": 275.84,
   "source_sha256": "24cb42feed50734465fcb8f64a163a11f29fcab51f731cad360986343b92416a",
@@ -16,6 +16,7 @@
     "lyrics_timing",
     "affect",
     "microdetail",
+    "singer_identity",
     "structure",
     "dynamics",
     "timbre",
@@ -23,7 +24,6 @@
     "repetition"
   ],
   "future_layers": [
-    "singer_identity_and_diarization",
     "instrument_identity",
     "neural_stem_separation",
     "neural_polyphonic_transcription",
@@ -151,7 +151,7 @@
     },
     {
       "path": "analysis.json",
-      "bytes": 1072117
+      "bytes": 1114557
     },
     {
       "path": "data/features.npz",
@@ -163,7 +163,7 @@
     },
     {
       "path": "lyrics.json",
-      "bytes": 98296
+      "bytes": 110146
     },
     {
       "path": "lyrics.lrc",
@@ -179,7 +179,7 @@
     },
     {
       "path": "lyrics_words.csv",
-      "bytes": 26865
+      "bytes": 26697
     },
     {
       "path": "microtiming_onsets.csv",
@@ -203,11 +203,11 @@
     },
     {
       "path": "postcard.md",
-      "bytes": 911
+      "bytes": 1116
     },
     {
       "path": "report.md",
-      "bytes": 14432
+      "bytes": 15223
     },
     {
       "path": "senses/ascii_score.txt",
@@ -224,6 +224,38 @@
     {
       "path": "senses/motion.csv",
       "bytes": 26726
+    },
+    {
+      "path": "singers/singer_1.flac",
+      "bytes": 1287809
+    },
+    {
+      "path": "singers/singer_2.flac",
+      "bytes": 1873381
+    },
+    {
+      "path": "singers/singer_3.flac",
+      "bytes": 3472968
+    },
+    {
+      "path": "singers/singer_4.flac",
+      "bytes": 1438961
+    },
+    {
+      "path": "singers/singer_5.flac",
+      "bytes": 1662226
+    },
+    {
+      "path": "singers/singer_6.flac",
+      "bytes": 726353
+    },
+    {
+      "path": "singers/singer_7.flac",
+      "bytes": 471810
+    },
+    {
+      "path": "singers.json",
+      "bytes": 34545
     },
     {
       "path": "stems/bass.flac",

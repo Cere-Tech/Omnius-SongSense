@@ -135,3 +135,64 @@ class MicrodetailTest(unittest.TestCase):
         counts = summary["pitch_expression"]["gesture_counts"]
         self.assertGreaterEqual(counts.get("vibrato", 0), 1)
         self.assertGreaterEqual(counts.get("bend_up", 0), 1)
+
+
+class SingersTest(unittest.TestCase):
+    def test_two_voices_cluster_cleanly(self):
+        from singers import analyze_singers
+        def voice(f0, formants, dur=1.6):
+            t = np.arange(int(SR * dur)) / SR
+            sig = np.zeros_like(t)
+            for h in range(1, 30):
+                amp = sum(np.exp(-((h * f0 - f) ** 2) / (2 * 300 ** 2))
+                          for f in formants) / h
+                sig += amp * np.sin(2 * np.pi * h * f0 * t)
+            return 0.3 * sig / np.max(np.abs(sig))
+        lines, audio, truth = [], [], []
+        for i in range(12):
+            who = i % 2
+            truth.append(who)
+            lines.append({"start": round(i * 1.8, 2),
+                          "end": round(i * 1.8 + 1.6, 2),
+                          "text": f"line {i}"})
+            audio.extend(voice(110 if who == 0 else 220,
+                               [500, 1500] if who == 0 else [900, 2500]))
+            audio.extend(np.zeros(int(SR * 0.2)))
+        audio = np.array(audio)
+        summary, assignments = analyze_singers(
+            np.column_stack([audio, audio]), SR, lines, expected_singers=2)
+        self.assertEqual(summary["singer_count"], 2)
+        for sid in ("singer_1", "singer_2"):
+            idx = [a["line_index"] for a in assignments if a["singer_id"] == sid]
+            self.assertEqual(len({truth[i] for i in idx}), 1)
+
+    def test_creator_cue_wins(self):
+        from singers import analyze_singers
+        def voice(f0, formants, dur=1.6):
+            t = np.arange(int(SR * dur)) / SR
+            sig = np.zeros_like(t)
+            for h in range(1, 30):
+                amp = sum(np.exp(-((h * f0 - f) ** 2) / (2 * 300 ** 2))
+                          for f in formants) / h
+                sig += amp * np.sin(2 * np.pi * h * f0 * t)
+            return 0.3 * sig / np.max(np.abs(sig))
+        lines, audio = [], []
+        for i in range(8):
+            who = i % 2
+            lines.append({"start": round(i * 1.8, 2),
+                          "end": round(i * 1.8 + 1.6, 2), "text": f"line {i}"})
+            audio.extend(voice(110 if who == 0 else 220,
+                               [500, 1500] if who == 0 else [900, 2500]))
+            audio.extend(np.zeros(int(SR * 0.2)))
+        audio = np.array(audio)
+        cast = {"singers": [
+            {"character_id": "low", "name": "Low Voice",
+             "cue_line_indices": [0, 2, 4, 6]},
+            {"character_id": "high", "name": "High Voice",
+             "cue_line_indices": [1, 3, 5, 7]}]}
+        summary, assignments = analyze_singers(
+            np.column_stack([audio, audio]), SR, lines, cast=cast)
+        self.assertEqual(summary["cast"]["cue_lines"], 8)
+        self.assertTrue(all(a["identity_source"] == "creator_cue"
+                            for a in assignments))
+        self.assertEqual(assignments[1]["character_id"], "high")

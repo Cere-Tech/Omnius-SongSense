@@ -24,7 +24,7 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 TAGLINE = "Made by AI, at the request of humans, for AI."
-FORMAT_VERSION = "0.5"
+FORMAT_VERSION = "0.6"
 
 # How each Omnius service is expected to engage SongSense. Kept in code so
 # the manifest, docs, and server all tell the same story.
@@ -78,7 +78,8 @@ def packet_id_for(audio_path: Path) -> str:
 
 
 def analyze_song(audio_path, title=None, out_dir=None, lyrics_path=None,
-                 whisper_model=None, stems=True, lyrics=True) -> dict:
+                 whisper_model=None, stems=True, lyrics=True,
+                 singers=None, singer_names=None, cast_path=None) -> dict:
     """Run the full pipeline; return the packet summary dict."""
     audio_path = Path(audio_path)
     cmd = [sys.executable, str(HERE / "ember_listen.py"), str(audio_path)]
@@ -94,6 +95,12 @@ def analyze_song(audio_path, title=None, out_dir=None, lyrics_path=None,
         cmd.append("--no-stems")
     if not lyrics:
         cmd.append("--no-lyrics")
+    if singers:
+        cmd += ["--singers", str(singers)]
+    if singer_names:
+        cmd += ["--singer-names", ",".join(singer_names)]
+    if cast_path:
+        cmd += ["--cast", str(cast_path)]
     proc = subprocess.run(cmd, text=True, stdout=subprocess.PIPE,
                           stderr=subprocess.PIPE)
     if proc.returncode != 0:

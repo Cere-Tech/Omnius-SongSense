@@ -71,7 +71,7 @@ Stems sum back to the mix; reconstruction residual RMS -192.64 dBFS. Detail may 
 
 ## Lyrics (timed)
 
-607 words in 85 lines, first word at 0:10.52, mean word confidence 0.735. Full word timings in `lyrics.json` / `lyrics_words.csv`; karaoke/subtitle renderings in `lyrics.lrc` / `lyrics.srt`.
+607 words in 85 lines, first word at 0:10.52, mean word confidence 0.75. Full word timings in `lyrics.json` / `lyrics_words.csv`; karaoke/subtitle renderings in `lyrics.lrc` / `lyrics.srt`.
 
 - [0:10.52] She built like a fortress, holdin' it down
 - [0:13.36] Movin' that body like she owns the town
@@ -130,6 +130,17 @@ Dynamics: 10.39 dB range (p5–p95), median crest 9.65 dB, pumping ratio 0.454, 
 Space/texture: large / wet space (RT60 proxy 3.911s), pan movement 0.0199/s, crackle candidates 225.
 Vocal proxies: 0 breath candidates, roughness AM ratio 0.0486 (proxies, not proven breaths/growls).
 
+## Singers
+
+Estimated **7 singer(s)** (silhouette 0.182), 84/85 lines assigned. Profiles in `singers.json`, per-singer stems in `singers/`.
+- **Singer 1** (singer_1): 10 lines, 29.19s, pitch median MIDI 59.41, confidence 0.868
+- **Singer 2** (singer_2): 15 lines, 44.69s, pitch median MIDI 82.44, confidence 0.832
+- **Singer 3** (singer_3): 18 lines, 74.63s, pitch median MIDI 83.21, confidence 0.935
+- **Singer 4** (singer_4): 14 lines, 32.39s, pitch median MIDI 80.54, confidence 0.844
+- **Singer 5** (singer_5): 14 lines, 37.4s, pitch median MIDI 73.28, confidence 0.791
+- **Singer 6** (singer_6): 8 lines, 16.42s, pitch median MIDI 83.38, confidence 0.782
+- **Singer 7** (singer_7): 5 lines, 9.32s, pitch median MIDI 79.85, confidence 0.914
+
 ## Notable moments
 
 - loudest half second: **4:32.00** — {'time': 272.0, 'rms_dbfs': -6.35}
@@ -158,4 +169,4 @@ Vocal proxies: 0 breath candidates, roughness AM ratio 0.0486 (proxies, not prov
 - Chord and key estimates are probabilistic; inversions, extensions, and borrowed chords may be simplified.
 - Tempo may be half/double the felt tempo; candidates are included.
 - Timbre words are translations of spectral measurements, not literal hearing.
-- Singer and instrument identity are not inferred in v0.5; stems/lyrics/affect are estimates with stated limits.
+- Instrument identity is not inferred in v0.6; singer identity is estimated by voice-feature clustering; stems/lyrics/affect are estimates with stated limits.

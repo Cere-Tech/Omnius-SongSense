@@ -243,6 +243,7 @@ The structure breaks into {len(sections)} detected sections. The loudest is sect
 {f"An estimated {analysis['polyphony']['note_count']} polyphonic notes sound a mean of {analysis['polyphony']['mean_simultaneous_notes']} at once; hear them as `symbolic/polyphonic_notes.mid`." if analysis.get('polyphony') else ""}
 {f"Vibe read (interpretive): {analysis['affect']['overall_interpretation']}, peak catharsis potential at {fmt_time(analysis['affect']['peak_catharsis_at'])}." if analysis.get('affect') else ""}
 {f"Timed lyrics: {analysis['lyrics']['word_count']} words; stems in `stems/`." if analysis.get('lyrics') and analysis['lyrics'].get('word_count') else ""}
+{f"Singers: {analysis['singers']['singer_count']} estimated, " + ", ".join(s['name'] + ' (' + str(s['line_count']) + ' lines)' for s in analysis['singers']['singers']) + "." if analysis.get('singers') and analysis['singers'].get('available') else ""}
 {f"Groove: {analysis['microdetail']['microtiming'].get('feel_read')}, swing {analysis['microdetail']['microtiming'].get('swing_odd_minus_even_ms')} ms; pitch gestures {analysis['microdetail']['pitch_expression'].get('gesture_counts', {})}." if analysis.get('microdetail') else ""}
 Read `report.md` for the full narrative, `overview.png` for the visual score, or
 `capability_manifest.json` to choose a rendering for your senses.
@@ -304,17 +305,17 @@ Read `report.md` for the full narrative, `overview.png` for the visual score, or
             inventory.append({"path": str(p.relative_to(packet)), "bytes": p.stat().st_size})
     manifest = {
         "format": "omnius-songsense-packet",
-        "version": "0.5",
+        "version": "0.6",
         "title": title,
         "duration_seconds": duration,
         "source_sha256": analysis.get("sha256"),
         "tagline": "Made by AI, at the request of humans, for AI.",
         "principle": "One canonical, time-aligned musical model; many sense-specific renderings. No consumer must pretend to have human ears.",
         "canonical_layers": ["signal", "rhythm", "harmony", "dominant_pitch",
-                             "polyphonic_notes", "stems", "lyrics_timing", "affect", "microdetail",
+                             "polyphonic_notes", "stems", "lyrics_timing", "affect", "microdetail", "singer_identity",
                              "structure", "dynamics", "timbre", "stereo_space",
                              "repetition"],
-        "future_layers": ["singer_identity_and_diarization", "instrument_identity",
+        "future_layers": ["instrument_identity",
                           "neural_stem_separation", "neural_polyphonic_transcription",
                           "musicxml", "embeddings"],
         "profiles": profiles,

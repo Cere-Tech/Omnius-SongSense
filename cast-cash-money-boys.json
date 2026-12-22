@@ -1,0 +1,64 @@
+{
+  "group": "Cash Money Boys",
+  "singers": [
+    {
+      "character_id": "lil-pro-rappa",
+      "name": "Lil Pro Rappa",
+      "persona_ref": null,
+      "beatstorm_ref": null,
+      "cue_line_indices": [],
+      "cue_text_contains": []
+    },
+    {
+      "character_id": "lil-scapegoat",
+      "name": "Lil scapeGOAT",
+      "persona_ref": null,
+      "beatstorm_ref": null,
+      "cue_line_indices": [],
+      "cue_text_contains": []
+    },
+    {
+      "character_id": "lil-bitta-madnezz",
+      "name": "Lil Bitta Madnezz",
+      "persona_ref": null,
+      "beatstorm_ref": null,
+      "cue_line_indices": [],
+      "cue_text_contains": []
+    },
+    {
+      "character_id": "lil-lowbrowz",
+      "name": "Lil Lowbrowz",
+      "aliases": [
+        "Bonnie Bliss"
+      ],
+      "persona_ref": null,
+      "beatstorm_ref": null,
+      "cue_line_indices": [],
+      "cue_text_contains": []
+    },
+    {
+      "character_id": "lil-adam-bombz",
+      "name": "Lil Adam Bombz",
+      "persona_ref": null,
+      "beatstorm_ref": null,
+      "cue_line_indices": [],
+      "cue_text_contains": []
+    },
+    {
+      "character_id": "lil-phat-stax",
+      "name": "Lil Phat Stax",
+      "persona_ref": null,
+      "beatstorm_ref": null,
+      "cue_line_indices": [],
+      "cue_text_contains": []
+    },
+    {
+      "character_id": "lil-big-mane",
+      "name": "Lil Big Mane",
+      "persona_ref": null,
+      "beatstorm_ref": null,
+      "cue_line_indices": [],
+      "cue_text_contains": []
+    }
+  ]
+}

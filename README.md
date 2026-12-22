@@ -12,6 +12,8 @@ Build a universal, multi-sense music packet from an audio file.
 python3 songsense.py /path/to/song.mp3 --title "Artist — Song"
 # with creator lyrics (aligned to heard timings; creator words win):
 python3 songsense.py /path/to/song.mp3 --lyrics lyrics.txt
+# singer identity (expected count + creator names, first-appearance order):
+python3 songsense.py /path/to/song.mp3 --lyrics lyrics.txt --singers 7
 # lyrics transcription needs the optional faster-whisper package and a model:
 #   pip install faster-whisper   (model via --whisper-model or $SONGSENSE_WHISPER_MODEL)
 ```

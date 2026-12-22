@@ -1,6 +1,6 @@
 {
   "format": "omnius-songsense-packet",
-  "version": "0.5",
+  "version": "0.6",
   "title": "Cash Money Boys \u2014 Booty",
   "tagline": "Made by AI, at the request of humans, for AI.",
   "source_file": "/home/hatch/workspace/user/files/Cash_Money_Boys_-_Booty.mp3",
@@ -40472,12 +40472,12 @@
     "word_count": 607,
     "line_count": 85,
     "first_word_at": 10.52,
-    "last_word_at": 265.92,
-    "mean_word_confidence": 0.735,
+    "last_word_at": 267.38,
+    "mean_word_confidence": 0.75,
     "word_sources": {
-      "supplied_aligned": 427,
-      "supplied_span_aligned": 165,
-      "supplied_interpolated": 15
+      "supplied_aligned": 454,
+      "supplied_span_aligned": 132,
+      "supplied_interpolated": 21
     },
     "limitations": [
       "Sung/rapped lyrics over a beat cause mishears; low-confidence words are flagged, not hidden.",
@@ -41279,16 +41279,16 @@
     },
     {
       "start": 62.58,
-      "end": 63.46,
+      "end": 63.44,
       "text": "Came",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 63.46,
+      "start": 63.44,
       "end": 63.72,
       "text": "for",
-      "confidence": 0.979,
+      "confidence": 0.977,
       "source": "supplied_aligned"
     },
     {
@@ -41302,42 +41302,42 @@
       "start": 63.86,
       "end": 64.16,
       "text": "money,",
-      "confidence": 0.997,
+      "confidence": 0.995,
       "source": "supplied_aligned"
     },
     {
       "start": 64.16,
       "end": 64.42,
       "text": "now",
-      "confidence": 0.442,
+      "confidence": 0.42,
       "source": "supplied_aligned"
     },
     {
       "start": 64.42,
       "end": 64.58,
       "text": "she",
-      "confidence": 0.95,
+      "confidence": 0.947,
       "source": "supplied_aligned"
     },
     {
       "start": 64.58,
       "end": 64.94,
       "text": "own",
-      "confidence": 0.727,
+      "confidence": 0.739,
       "source": "supplied_aligned"
     },
     {
       "start": 64.94,
       "end": 65.18,
       "text": "the",
-      "confidence": 0.783,
+      "confidence": 0.804,
       "source": "supplied_aligned"
     },
     {
       "start": 65.18,
       "end": 65.5,
       "text": "name",
-      "confidence": 0.981,
+      "confidence": 0.984,
       "source": "supplied_aligned"
     },
     {
@@ -41351,7 +41351,7 @@
       "start": 66.0,
       "end": 66.32,
       "text": "over",
-      "confidence": 0.841,
+      "confidence": 0.843,
       "source": "supplied_aligned"
     },
     {
@@ -41372,28 +41372,28 @@
       "start": 67.2,
       "end": 67.4,
       "text": "gonna",
-      "confidence": 0.92,
+      "confidence": 0.911,
       "source": "supplied_aligned"
     },
     {
       "start": 67.4,
       "end": 67.8,
       "text": "be",
-      "confidence": 0.984,
+      "confidence": 0.979,
       "source": "supplied_aligned"
     },
     {
       "start": 67.8,
       "end": 68.08,
       "text": "the",
-      "confidence": 0.998,
+      "confidence": 0.999,
       "source": "supplied_aligned"
     },
     {
       "start": 68.08,
       "end": 68.5,
       "text": "same",
-      "confidence": 0.995,
+      "confidence": 0.996,
       "source": "supplied_aligned"
     },
     {
@@ -41414,14 +41414,14 @@
       "start": 69.98,
       "end": 70.26,
       "text": "and",
-      "confidence": 0.526,
+      "confidence": 0.587,
       "source": "supplied_aligned"
     },
     {
       "start": 70.26,
       "end": 70.46,
       "text": "she's",
-      "confidence": 0.97,
+      "confidence": 0.971,
       "source": "supplied_aligned"
     },
     {
@@ -41435,21 +41435,21 @@
       "start": 70.7,
       "end": 71.0,
       "text": "the",
-      "confidence": 0.925,
+      "confidence": 0.914,
       "source": "supplied_aligned"
     },
     {
       "start": 71.0,
       "end": 71.34,
       "text": "groove",
-      "confidence": 0.877,
+      "confidence": 0.875,
       "source": "supplied_aligned"
     },
     {
       "start": 71.34,
       "end": 71.74,
       "text": "Her",
-      "confidence": 0.816,
+      "confidence": 0.814,
       "source": "supplied_aligned"
     },
     {
@@ -41470,7 +41470,7 @@
       "start": 72.7,
       "end": 72.98,
       "text": "makes",
-      "confidence": 0.98,
+      "confidence": 0.969,
       "source": "supplied_aligned"
     },
     {
@@ -41498,7 +41498,7 @@
       "start": 73.8,
       "end": 74.2,
       "text": "move",
-      "confidence": 0.961,
+      "confidence": 0.958,
       "source": "supplied_aligned"
     },
     {
@@ -41533,21 +41533,21 @@
       "start": 75.2,
       "end": 75.46,
       "text": "ready,",
-      "confidence": 0.914,
+      "confidence": 0.91,
       "source": "supplied_aligned"
     },
     {
-      "start": 75.6,
+      "start": 75.64,
       "end": 75.94,
       "text": "got",
-      "confidence": 0.491,
+      "confidence": 0.493,
       "source": "supplied_aligned"
     },
     {
       "start": 75.94,
       "end": 76.08,
       "text": "us",
-      "confidence": 0.983,
+      "confidence": 0.982,
       "source": "supplied_aligned"
     },
     {
@@ -41559,13 +41559,13 @@
     },
     {
       "start": 76.36,
-      "end": 76.58,
+      "end": 76.6,
       "text": "for",
       "confidence": 0.997,
       "source": "supplied_aligned"
     },
     {
-      "start": 76.58,
+      "start": 76.6,
       "end": 76.94,
       "text": "more",
       "confidence": 0.991,
@@ -41575,7 +41575,7 @@
       "start": 76.94,
       "end": 77.58,
       "text": "She's",
-      "confidence": 0.968,
+      "confidence": 0.966,
       "source": "supplied_aligned"
     },
     {
@@ -41596,42 +41596,42 @@
       "start": 77.94,
       "end": 78.12,
       "text": "we",
-      "confidence": 0.928,
+      "confidence": 0.945,
       "source": "supplied_aligned"
     },
     {
       "start": 78.12,
       "end": 78.34,
       "text": "all",
-      "confidence": 0.993,
+      "confidence": 0.992,
       "source": "supplied_aligned"
     },
     {
       "start": 78.34,
       "end": 78.66,
       "text": "came",
-      "confidence": 0.976,
+      "confidence": 0.981,
       "source": "supplied_aligned"
     },
     {
       "start": 78.66,
       "end": 79.08,
       "text": "here",
-      "confidence": 0.991,
+      "confidence": 0.99,
       "source": "supplied_aligned"
     },
     {
       "start": 79.08,
       "end": 79.4,
       "text": "to",
-      "confidence": 0.992,
+      "confidence": 0.986,
       "source": "supplied_aligned"
     },
     {
       "start": 79.4,
       "end": 80.1,
       "text": "adore",
-      "confidence": 0.967,
+      "confidence": 0.975,
       "source": "supplied_aligned"
     },
     {
@@ -41776,23 +41776,23 @@
     },
     {
       "start": 90.26,
-      "end": 90.74,
+      "end": 91.12,
       "text": "booty",
       "confidence": 0.996,
       "source": "supplied_aligned"
     },
     {
-      "start": 91.34,
+      "start": 91.12,
       "end": 91.92,
       "text": "Shake",
-      "confidence": 0.85,
+      "confidence": 0.723,
       "source": "supplied_aligned"
     },
     {
       "start": 91.92,
       "end": 92.34,
       "text": "it",
-      "confidence": 0.989,
+      "confidence": 0.988,
       "source": "supplied_aligned"
     },
     {
@@ -41811,14 +41811,14 @@
     },
     {
       "start": 93.84,
-      "end": 94.06,
+      "end": 94.08,
       "text": "Booty,",
       "confidence": 0.996,
       "source": "supplied_aligned"
     },
     {
-      "start": 94.2,
-      "end": 94.7,
+      "start": 94.18,
+      "end": 94.72,
       "text": "booty,",
       "confidence": 0.997,
       "source": "supplied_aligned"
@@ -41827,126 +41827,126 @@
       "start": 95.28,
       "end": 95.28,
       "text": "booty,",
-      "confidence": 0.997,
+      "confidence": 0.996,
       "source": "supplied_aligned"
     },
     {
       "start": 95.6,
       "end": 95.6,
       "text": "booty,",
-      "confidence": 0.995,
+      "confidence": 0.993,
       "source": "supplied_aligned"
     },
     {
       "start": 95.6,
-      "end": 95.92,
+      "end": 95.94,
       "text": "booty,",
-      "confidence": 0.994,
+      "confidence": 0.993,
       "source": "supplied_aligned"
     },
     {
-      "start": 95.92,
+      "start": 95.94,
       "end": 96.46,
       "text": "booty,",
-      "confidence": 0.989,
+      "confidence": 0.987,
       "source": "supplied_aligned"
     },
     {
       "start": 96.46,
-      "end": 97.1,
+      "end": 97.12,
       "text": "booty",
-      "confidence": 0.974,
+      "confidence": 0.965,
       "source": "supplied_aligned"
     },
     {
-      "start": 97.1,
+      "start": 97.12,
       "end": 97.48,
       "text": "Spin",
-      "confidence": 0.818,
+      "confidence": 0.813,
       "source": "supplied_aligned"
     },
     {
       "start": 97.48,
       "end": 97.74,
       "text": "it",
-      "confidence": 0.955,
+      "confidence": 0.959,
       "source": "supplied_aligned"
     },
     {
       "start": 97.74,
       "end": 98.28,
       "text": "all",
-      "confidence": 0.642,
+      "confidence": 0.677,
       "source": "supplied_aligned"
     },
     {
       "start": 98.28,
-      "end": 98.46,
+      "end": 98.48,
       "text": "around",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 98.46,
-      "end": 98.78,
+      "start": 98.5,
+      "end": 98.76,
       "text": "That",
-      "confidence": 0.158,
+      "confidence": 0.293,
       "source": "supplied_aligned"
     },
     {
-      "start": 98.78,
-      "end": 99.16,
+      "start": 98.76,
+      "end": 99.147,
       "text": "thang",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 99.16,
-      "end": 99.54,
+      "start": 99.147,
+      "end": 99.533,
       "text": "she",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 99.54,
+      "start": 99.533,
       "end": 99.92,
       "text": "swingin'",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 100.02,
+      "start": 100.0,
       "end": 100.08,
       "text": "is",
-      "confidence": 0.877,
+      "confidence": 0.618,
       "source": "supplied_aligned"
     },
     {
       "start": 100.08,
       "end": 100.26,
       "text": "the",
-      "confidence": 0.946,
+      "confidence": 0.941,
       "source": "supplied_aligned"
     },
     {
       "start": 100.26,
       "end": 100.46,
       "text": "talk",
-      "confidence": 0.944,
+      "confidence": 0.945,
       "source": "supplied_aligned"
     },
     {
       "start": 100.46,
       "end": 100.68,
       "text": "of",
-      "confidence": 0.989,
+      "confidence": 0.99,
       "source": "supplied_aligned"
     },
     {
       "start": 100.68,
       "end": 100.78,
       "text": "the",
-      "confidence": 0.995,
+      "confidence": 0.996,
       "source": "supplied_aligned"
     },
     {
@@ -41960,42 +41960,42 @@
       "start": 101.22,
       "end": 101.62,
       "text": "Every",
-      "confidence": 0.936,
+      "confidence": 0.881,
       "source": "supplied_aligned"
     },
     {
       "start": 101.62,
-      "end": 101.82,
+      "end": 101.84,
       "text": "step",
-      "confidence": 0.946,
+      "confidence": 0.931,
       "source": "supplied_aligned"
     },
     {
-      "start": 101.82,
+      "start": 101.84,
       "end": 102.02,
       "text": "she",
-      "confidence": 0.997,
+      "confidence": 0.996,
       "source": "supplied_aligned"
     },
     {
       "start": 102.02,
-      "end": 102.3,
+      "end": 102.28,
       "text": "takes",
-      "confidence": 0.958,
+      "confidence": 0.942,
       "source": "supplied_aligned"
     },
     {
-      "start": 102.3,
+      "start": 102.28,
       "end": 102.82,
       "text": "makin'",
-      "confidence": 0.909,
+      "confidence": 0.859,
       "source": "supplied_aligned"
     },
     {
       "start": 102.96,
       "end": 103.56,
       "text": "seismic",
-      "confidence": 0.934,
+      "confidence": 0.93,
       "source": "supplied_aligned"
     },
     {
@@ -42009,7 +42009,7 @@
       "start": 104.14,
       "end": 104.56,
       "text": "She",
-      "confidence": 0.981,
+      "confidence": 0.949,
       "source": "supplied_aligned"
     },
     {
@@ -42044,35 +42044,35 @@
       "start": 105.2,
       "end": 105.58,
       "text": "gotta",
-      "confidence": 0.75,
+      "confidence": 0.703,
       "source": "supplied_aligned"
     },
     {
       "start": 105.58,
       "end": 105.94,
       "text": "be",
-      "confidence": 0.995,
+      "confidence": 0.994,
       "source": "supplied_aligned"
     },
     {
       "start": 105.94,
-      "end": 106.08,
+      "end": 106.06,
       "text": "a",
-      "confidence": 0.938,
+      "confidence": 0.933,
       "source": "supplied_aligned"
     },
     {
-      "start": 106.08,
+      "start": 106.06,
       "end": 106.32,
       "text": "global",
-      "confidence": 0.997,
+      "confidence": 0.998,
       "source": "supplied_aligned"
     },
     {
       "start": 106.32,
       "end": 107.08,
       "text": "sensation",
-      "confidence": 0.993,
+      "confidence": 0.992,
       "source": "supplied_aligned"
     },
     {
@@ -42594,196 +42594,196 @@
       "source": "supplied_aligned"
     },
     {
-      "start": 134.46,
-      "end": 134.82,
+      "start": 134.44,
+      "end": 134.76,
       "text": "booty,",
-      "confidence": 0.605,
+      "confidence": 0.669,
       "source": "supplied_aligned"
     },
     {
-      "start": 134.9,
-      "end": 135.56,
+      "start": 134.86,
+      "end": 135.4,
       "text": "booty,",
-      "confidence": 0.99,
+      "confidence": 0.936,
       "source": "supplied_aligned"
     },
     {
-      "start": 135.56,
-      "end": 136.28,
+      "start": 135.58,
+      "end": 136.02,
       "text": "booty,",
-      "confidence": 0.995,
+      "confidence": 0.943,
       "source": "supplied_aligned"
     },
     {
-      "start": 136.28,
-      "end": 136.6,
+      "start": 136.3,
+      "end": 136.62,
       "text": "booty,",
-      "confidence": 0.997,
+      "confidence": 0.946,
       "source": "supplied_aligned"
     },
     {
-      "start": 136.6,
-      "end": 137.18,
+      "start": 136.62,
+      "end": 137.1,
       "text": "booty",
-      "confidence": 0.997,
+      "confidence": 0.961,
       "source": "supplied_aligned"
     },
     {
-      "start": 137.74,
-      "end": 138.5,
+      "start": 138.0,
+      "end": 138.52,
       "text": "Every",
-      "confidence": 0.222,
+      "confidence": 0.095,
       "source": "supplied_aligned"
     },
     {
-      "start": 138.5,
+      "start": 138.52,
       "end": 139.04,
       "text": "move",
-      "confidence": 0.992,
+      "confidence": 0.995,
       "source": "supplied_aligned"
     },
     {
       "start": 139.04,
       "end": 139.38,
       "text": "you",
-      "confidence": 0.971,
+      "confidence": 0.98,
       "source": "supplied_aligned"
     },
     {
       "start": 139.38,
       "end": 139.78,
       "text": "make",
-      "confidence": 0.807,
+      "confidence": 0.777,
       "source": "supplied_aligned"
     },
     {
-      "start": 144.64,
-      "end": 145.2,
+      "start": 144.48,
+      "end": 144.6,
       "text": "Whippin'",
-      "confidence": 0.556,
-      "source": "supplied_aligned"
+      "confidence": 0.45,
+      "source": "supplied_span_aligned"
     },
     {
-      "start": 145.22,
-      "end": 145.32,
+      "start": 144.6,
+      "end": 144.72,
       "text": "them",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 145.32,
-      "end": 145.6,
+      "start": 144.72,
+      "end": 144.84,
       "text": "hips",
-      "confidence": 0.728,
-      "source": "supplied_aligned"
+      "confidence": 0.45,
+      "source": "supplied_span_aligned"
     },
     {
-      "start": 145.6,
-      "end": 145.86,
+      "start": 144.84,
+      "end": 144.96,
       "text": "like",
-      "confidence": 0.75,
-      "source": "supplied_aligned"
+      "confidence": 0.45,
+      "source": "supplied_span_aligned"
     },
     {
-      "start": 145.86,
-      "end": 146.0,
+      "start": 144.96,
+      "end": 145.08,
       "text": "she",
-      "confidence": 0.869,
-      "source": "supplied_aligned"
+      "confidence": 0.45,
+      "source": "supplied_span_aligned"
     },
     {
-      "start": 146.0,
-      "end": 146.44,
+      "start": 145.08,
+      "end": 145.2,
       "text": "runnin'",
-      "confidence": 0.929,
-      "source": "supplied_aligned"
+      "confidence": 0.45,
+      "source": "supplied_span_aligned"
     },
     {
-      "start": 146.46,
-      "end": 146.56,
+      "start": 145.2,
+      "end": 145.3,
       "text": "the",
-      "confidence": 0.31,
+      "confidence": 0.278,
       "source": "supplied_aligned"
     },
     {
-      "start": 146.56,
-      "end": 147.18,
+      "start": 145.3,
+      "end": 146.84,
       "text": "street",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 147.18,
-      "end": 147.78,
+      "start": 146.84,
+      "end": 147.8,
       "text": "Booty",
-      "confidence": 0.923,
+      "confidence": 0.687,
       "source": "supplied_aligned"
     },
     {
-      "start": 147.78,
+      "start": 147.8,
       "end": 148.06,
       "text": "bring",
-      "confidence": 0.852,
+      "confidence": 0.774,
       "source": "supplied_aligned"
     },
     {
       "start": 148.06,
       "end": 148.24,
       "text": "the",
-      "confidence": 0.917,
+      "confidence": 0.937,
       "source": "supplied_aligned"
     },
     {
       "start": 148.24,
-      "end": 148.52,
+      "end": 148.54,
       "text": "fire,",
-      "confidence": 0.975,
+      "confidence": 0.966,
       "source": "supplied_aligned"
     },
     {
-      "start": 148.52,
-      "end": 148.76,
+      "start": 148.76,
+      "end": 148.78,
       "text": "they",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.716,
+      "source": "supplied_aligned"
     },
     {
-      "start": 148.76,
+      "start": 148.78,
       "end": 149.02,
       "text": "can't",
-      "confidence": 0.946,
+      "confidence": 0.978,
       "source": "supplied_aligned"
     },
     {
       "start": 149.02,
       "end": 149.3,
       "text": "handle",
-      "confidence": 0.998,
+      "confidence": 0.997,
       "source": "supplied_aligned"
     },
     {
       "start": 149.3,
       "end": 149.52,
       "text": "the",
-      "confidence": 0.991,
+      "confidence": 0.989,
       "source": "supplied_aligned"
     },
     {
       "start": 149.52,
-      "end": 149.76,
+      "end": 149.78,
       "text": "heat",
       "confidence": 0.998,
       "source": "supplied_aligned"
     },
     {
-      "start": 149.76,
-      "end": 150.27,
+      "start": 149.78,
+      "end": 150.28,
       "text": "She's",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 150.27,
+      "start": 150.28,
       "end": 150.78,
       "text": "outta",
       "confidence": 0.45,
@@ -42791,76 +42791,76 @@
     },
     {
       "start": 150.78,
-      "end": 151.14,
+      "end": 151.16,
       "text": "control,",
-      "confidence": 0.993,
+      "confidence": 0.995,
       "source": "supplied_aligned"
     },
     {
-      "start": 151.14,
+      "start": 151.36,
       "end": 151.92,
       "text": "takin'",
-      "confidence": 0.63,
-      "source": "supplied_aligned"
-    },
-    {
-      "start": 151.94,
-      "end": 152.64,
-      "text": "all",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
-    },
-    {
-      "start": 152.64,
-      "end": 152.98,
-      "text": "the",
-      "confidence": 0.04,
-      "source": "supplied_aligned"
-    },
-    {
-      "start": 152.98,
-      "end": 152.98,
-      "text": "seats",
-      "confidence": 0.3,
-      "source": "supplied_interpolated"
-    },
-    {
-      "start": 152.98,
-      "end": 152.98,
-      "text": "A",
-      "confidence": 0.3,
-      "source": "supplied_interpolated"
-    },
-    {
-      "start": 152.98,
-      "end": 153.22,
-      "text": "real",
-      "confidence": 0.794,
+      "confidence": 0.684,
       "source": "supplied_aligned"
     },
     {
       "start": 153.22,
-      "end": 153.64,
-      "text": "boss",
-      "confidence": 0.629,
+      "end": 153.58,
+      "text": "all",
+      "confidence": 0.032,
       "source": "supplied_aligned"
     },
     {
-      "start": 153.64,
-      "end": 153.9,
-      "text": "in",
-      "confidence": 0.587,
-      "source": "supplied_aligned"
-    },
-    {
-      "start": 153.9,
-      "end": 154.02,
+      "start": 153.94,
+      "end": 154.0,
       "text": "the",
-      "confidence": 0.929,
+      "confidence": 0.756,
       "source": "supplied_aligned"
     },
     {
-      "start": 154.02,
+      "start": 154.0,
+      "end": 154.04,
+      "text": "seats",
+      "confidence": 0.45,
+      "source": "supplied_span_aligned"
+    },
+    {
+      "start": 154.04,
+      "end": 154.08,
+      "text": "A",
+      "confidence": 0.45,
+      "source": "supplied_span_aligned"
+    },
+    {
+      "start": 154.08,
+      "end": 154.12,
+      "text": "real",
+      "confidence": 0.45,
+      "source": "supplied_span_aligned"
+    },
+    {
+      "start": 154.12,
+      "end": 154.16,
+      "text": "boss",
+      "confidence": 0.45,
+      "source": "supplied_span_aligned"
+    },
+    {
+      "start": 154.16,
+      "end": 154.2,
+      "text": "in",
+      "confidence": 0.45,
+      "source": "supplied_span_aligned"
+    },
+    {
+      "start": 154.2,
+      "end": 154.24,
+      "text": "the",
+      "confidence": 0.45,
+      "source": "supplied_span_aligned"
+    },
+    {
+      "start": 154.24,
       "end": 154.28,
       "text": "dance,",
       "confidence": 0.45,
@@ -42870,7 +42870,7 @@
       "start": 154.28,
       "end": 154.46,
       "text": "ain't",
-      "confidence": 0.987,
+      "confidence": 0.91,
       "source": "supplied_aligned"
     },
     {
@@ -42881,38 +42881,38 @@
       "source": "supplied_span_aligned"
     },
     {
-      "start": 154.68,
-      "end": 154.92,
+      "start": 154.7,
+      "end": 154.9,
       "text": "be",
-      "confidence": 0.452,
+      "confidence": 0.392,
       "source": "supplied_aligned"
     },
     {
-      "start": 154.92,
+      "start": 154.9,
       "end": 155.14,
       "text": "no",
-      "confidence": 0.979,
+      "confidence": 0.972,
       "source": "supplied_aligned"
     },
     {
       "start": 155.14,
-      "end": 155.9,
+      "end": 155.83,
       "text": "defeat",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 155.9,
-      "end": 156.68,
+      "start": 155.83,
+      "end": 156.52,
       "text": "Stackin'",
-      "confidence": 0.495,
-      "source": "supplied_aligned"
+      "confidence": 0.45,
+      "source": "supplied_span_aligned"
     },
     {
-      "start": 156.8,
+      "start": 156.52,
       "end": 156.84,
       "text": "that",
-      "confidence": 0.951,
+      "confidence": 0.956,
       "source": "supplied_aligned"
     },
     {
@@ -42933,585 +42933,585 @@
       "start": 157.48,
       "end": 157.64,
       "text": "she",
-      "confidence": 0.992,
+      "confidence": 0.996,
       "source": "supplied_aligned"
     },
     {
       "start": 157.64,
-      "end": 157.94,
+      "end": 157.95,
       "text": "put",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 157.94,
-      "end": 158.24,
+      "start": 157.95,
+      "end": 158.26,
       "text": "in",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 158.24,
+      "start": 158.26,
       "end": 158.52,
       "text": "work",
-      "confidence": 0.978,
+      "confidence": 0.805,
       "source": "supplied_aligned"
     },
     {
       "start": 158.52,
       "end": 159.42,
       "text": "Booty",
-      "confidence": 0.923,
+      "confidence": 0.901,
       "source": "supplied_aligned"
     },
     {
       "start": 159.42,
       "end": 159.72,
       "text": "so",
-      "confidence": 0.806,
+      "confidence": 0.827,
       "source": "supplied_aligned"
     },
     {
       "start": 159.72,
-      "end": 160.16,
+      "end": 160.12,
       "text": "good,",
-      "confidence": 0.995,
+      "confidence": 0.997,
       "source": "supplied_aligned"
     },
     {
-      "start": 160.16,
+      "start": 160.28,
       "end": 160.44,
       "text": "got",
-      "confidence": 0.735,
+      "confidence": 0.961,
       "source": "supplied_aligned"
     },
     {
       "start": 160.44,
-      "end": 161.113,
+      "end": 161.087,
       "text": "'em",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 161.113,
-      "end": 161.787,
+      "start": 161.087,
+      "end": 161.733,
       "text": "shook",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 161.787,
-      "end": 162.46,
+      "start": 161.733,
+      "end": 162.38,
       "text": "Twerk,",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 162.46,
-      "end": 163.133,
+      "start": 162.38,
+      "end": 163.027,
       "text": "twerk,",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 163.133,
-      "end": 163.807,
+      "start": 163.027,
+      "end": 163.673,
       "text": "twerk,",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 163.807,
-      "end": 164.48,
+      "start": 163.673,
+      "end": 164.32,
       "text": "twerk",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 164.48,
+      "start": 164.32,
       "end": 165.14,
       "text": "Make",
-      "confidence": 0.76,
+      "confidence": 0.81,
       "source": "supplied_aligned"
     },
     {
       "start": 165.14,
       "end": 165.34,
       "text": "a",
-      "confidence": 0.846,
+      "confidence": 0.866,
       "source": "supplied_aligned"
     },
     {
       "start": 165.34,
-      "end": 165.633,
+      "end": 165.54,
       "text": "man",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.464,
+      "source": "supplied_aligned"
     },
     {
-      "start": 165.633,
-      "end": 165.927,
+      "start": 165.54,
+      "end": 165.94,
       "text": "stutter",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.694,
+      "source": "supplied_aligned"
     },
     {
-      "start": 165.927,
-      "end": 166.22,
+      "start": 166.08,
+      "end": 166.25,
       "text": "when",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 166.22,
-      "end": 166.34,
+      "start": 166.25,
+      "end": 166.42,
       "text": "she",
-      "confidence": 0.962,
-      "source": "supplied_aligned"
+      "confidence": 0.45,
+      "source": "supplied_span_aligned"
     },
     {
-      "start": 166.34,
-      "end": 166.64,
+      "start": 166.42,
+      "end": 166.62,
       "text": "put",
-      "confidence": 0.912,
+      "confidence": 0.833,
       "source": "supplied_aligned"
     },
     {
-      "start": 166.64,
-      "end": 166.84,
+      "start": 166.62,
+      "end": 166.82,
       "text": "in",
-      "confidence": 0.896,
+      "confidence": 0.723,
       "source": "supplied_aligned"
     },
     {
-      "start": 166.96,
-      "end": 167.2,
+      "start": 166.82,
+      "end": 166.82,
       "text": "work,",
-      "confidence": 0.441,
+      "confidence": 0.3,
+      "source": "supplied_interpolated"
+    },
+    {
+      "start": 166.82,
+      "end": 167.22,
+      "text": "work,",
+      "confidence": 0.442,
       "source": "supplied_aligned"
     },
     {
-      "start": 167.38,
-      "end": 167.62,
+      "start": 167.32,
+      "end": 167.56,
       "text": "work,",
-      "confidence": 0.979,
+      "confidence": 0.895,
       "source": "supplied_aligned"
     },
     {
-      "start": 167.62,
-      "end": 167.98,
+      "start": 167.68,
+      "end": 167.96,
       "text": "work,",
-      "confidence": 0.983,
+      "confidence": 0.976,
       "source": "supplied_aligned"
     },
     {
-      "start": 168.18,
-      "end": 168.22,
+      "start": 168.08,
+      "end": 168.1,
       "text": "work,",
-      "confidence": 0.856,
+      "confidence": 0.456,
       "source": "supplied_aligned"
     },
     {
       "start": 168.22,
-      "end": 168.664,
-      "text": "work,",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
-    },
-    {
-      "start": 168.664,
-      "end": 169.109,
+      "end": 168.22,
       "text": "work",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.606,
+      "source": "supplied_aligned"
     },
     {
-      "start": 169.109,
-      "end": 169.553,
+      "start": 168.22,
+      "end": 168.24,
       "text": "Booty,",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.041,
+      "source": "supplied_aligned"
     },
     {
-      "start": 169.553,
-      "end": 169.997,
+      "start": 168.72,
+      "end": 168.72,
       "text": "booty,",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.889,
+      "source": "supplied_aligned"
     },
     {
-      "start": 169.997,
-      "end": 170.442,
+      "start": 169.32,
+      "end": 169.6,
       "text": "booty,",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.975,
+      "source": "supplied_aligned"
     },
     {
-      "start": 170.442,
-      "end": 170.886,
+      "start": 169.72,
+      "end": 170.44,
       "text": "booty,",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.932,
+      "source": "supplied_aligned"
     },
     {
-      "start": 170.886,
-      "end": 171.33,
+      "start": 170.44,
+      "end": 171.04,
       "text": "booty,",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.947,
+      "source": "supplied_aligned"
     },
     {
-      "start": 171.33,
-      "end": 171.775,
+      "start": 171.24,
+      "end": 171.5,
       "text": "booty,",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.987,
+      "source": "supplied_aligned"
     },
     {
-      "start": 171.775,
-      "end": 172.219,
+      "start": 171.5,
+      "end": 172.52,
       "text": "booty,",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.989,
+      "source": "supplied_aligned"
     },
     {
-      "start": 172.219,
-      "end": 172.663,
+      "start": 173.72,
+      "end": 173.96,
       "text": "booty,",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.963,
+      "source": "supplied_aligned"
     },
     {
-      "start": 172.663,
-      "end": 173.108,
+      "start": 174.0,
+      "end": 174.04,
       "text": "booty",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.3,
+      "source": "supplied_interpolated"
     },
     {
-      "start": 173.108,
-      "end": 173.552,
+      "start": 174.04,
+      "end": 174.08,
       "text": "Make",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.3,
+      "source": "supplied_interpolated"
     },
     {
-      "start": 173.552,
-      "end": 173.997,
+      "start": 174.08,
+      "end": 174.12,
       "text": "it",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.3,
+      "source": "supplied_interpolated"
     },
     {
-      "start": 173.997,
-      "end": 174.441,
+      "start": 174.12,
+      "end": 174.16,
       "text": "clap",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.3,
+      "source": "supplied_interpolated"
     },
     {
-      "start": 174.441,
-      "end": 174.885,
+      "start": 174.16,
+      "end": 174.44,
       "text": "Booty,",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.997,
+      "source": "supplied_aligned"
     },
     {
-      "start": 174.885,
-      "end": 175.33,
+      "start": 174.44,
+      "end": 175.18,
       "text": "booty,",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.997,
+      "source": "supplied_aligned"
     },
     {
-      "start": 175.33,
-      "end": 175.774,
+      "start": 175.18,
+      "end": 175.96,
       "text": "booty,",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.984,
+      "source": "supplied_aligned"
     },
     {
-      "start": 175.774,
-      "end": 176.218,
+      "start": 175.96,
+      "end": 176.62,
       "text": "booty,",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.892,
+      "source": "supplied_aligned"
     },
     {
-      "start": 176.218,
-      "end": 176.663,
+      "start": 176.62,
+      "end": 176.96,
       "text": "booty,",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.65,
+      "source": "supplied_aligned"
     },
     {
-      "start": 176.663,
-      "end": 177.107,
+      "start": 176.96,
+      "end": 177.32,
       "text": "booty,",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.991,
+      "source": "supplied_aligned"
     },
     {
-      "start": 177.107,
-      "end": 177.551,
+      "start": 177.42,
+      "end": 177.84,
       "text": "booty,",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.994,
+      "source": "supplied_aligned"
     },
     {
-      "start": 177.551,
-      "end": 177.996,
+      "start": 178.1,
+      "end": 178.16,
       "text": "booty,",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.98,
+      "source": "supplied_aligned"
     },
     {
-      "start": 177.996,
+      "start": 178.16,
       "end": 178.44,
       "text": "booty",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.908,
+      "source": "supplied_aligned"
     },
     {
       "start": 178.44,
       "end": 178.6,
       "text": "Wanna",
-      "confidence": 0.027,
+      "confidence": 0.347,
       "source": "supplied_aligned"
     },
     {
       "start": 178.6,
       "end": 179.06,
       "text": "try",
-      "confidence": 0.973,
+      "confidence": 0.925,
       "source": "supplied_aligned"
     },
     {
       "start": 179.06,
-      "end": 179.44,
+      "end": 179.42,
       "text": "it",
-      "confidence": 0.911,
+      "confidence": 0.898,
       "source": "supplied_aligned"
     },
     {
-      "start": 179.44,
-      "end": 179.886,
+      "start": 179.5,
+      "end": 179.84,
       "text": "Booty,",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.974,
+      "source": "supplied_aligned"
     },
     {
-      "start": 179.886,
-      "end": 180.332,
+      "start": 179.94,
+      "end": 180.36,
       "text": "booty,",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.998,
+      "source": "supplied_aligned"
     },
     {
-      "start": 180.332,
-      "end": 180.778,
+      "start": 180.36,
+      "end": 181.36,
       "text": "booty,",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.998,
+      "source": "supplied_aligned"
     },
     {
-      "start": 180.778,
-      "end": 181.225,
+      "start": 181.42,
+      "end": 182.08,
       "text": "booty,",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.994,
+      "source": "supplied_aligned"
     },
     {
-      "start": 181.225,
-      "end": 181.671,
+      "start": 182.08,
+      "end": 183.02,
       "text": "booty,",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.976,
+      "source": "supplied_aligned"
     },
     {
-      "start": 181.671,
-      "end": 182.117,
+      "start": 183.2,
+      "end": 183.38,
       "text": "booty,",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.3,
+      "source": "supplied_interpolated"
     },
     {
-      "start": 182.117,
-      "end": 182.563,
+      "start": 183.38,
+      "end": 183.56,
       "text": "booty,",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.3,
+      "source": "supplied_interpolated"
     },
     {
-      "start": 182.563,
-      "end": 183.009,
+      "start": 183.56,
+      "end": 183.74,
       "text": "booty,",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.3,
+      "source": "supplied_interpolated"
     },
     {
-      "start": 183.009,
-      "end": 183.455,
+      "start": 183.74,
+      "end": 183.92,
       "text": "booty,",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.3,
+      "source": "supplied_interpolated"
     },
     {
-      "start": 183.455,
-      "end": 183.902,
+      "start": 183.92,
+      "end": 184.1,
       "text": "booty",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.3,
+      "source": "supplied_interpolated"
     },
     {
-      "start": 183.902,
-      "end": 184.348,
+      "start": 184.1,
+      "end": 184.66,
       "text": "Can't",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.493,
+      "source": "supplied_aligned"
     },
     {
-      "start": 184.348,
-      "end": 184.794,
+      "start": 184.66,
+      "end": 184.74,
       "text": "resist",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.996,
+      "source": "supplied_aligned"
     },
     {
-      "start": 184.794,
-      "end": 185.24,
+      "start": 184.74,
+      "end": 185.22,
       "text": "it,",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.885,
+      "source": "supplied_aligned"
     },
     {
       "start": 185.38,
-      "end": 185.5,
+      "end": 185.48,
       "text": "got",
-      "confidence": 0.968,
+      "confidence": 0.958,
       "source": "supplied_aligned"
     },
     {
-      "start": 185.5,
-      "end": 185.5,
+      "start": 185.48,
+      "end": 185.48,
       "text": "that",
       "confidence": 0.3,
       "source": "supplied_interpolated"
     },
     {
-      "start": 185.5,
-      "end": 185.5,
+      "start": 185.48,
+      "end": 185.48,
       "text": "thang",
       "confidence": 0.3,
       "source": "supplied_interpolated"
     },
     {
-      "start": 185.5,
-      "end": 185.5,
+      "start": 185.48,
+      "end": 185.48,
       "text": "gift-wrapped",
       "confidence": 0.3,
       "source": "supplied_interpolated"
     },
     {
-      "start": 185.5,
-      "end": 185.5,
+      "start": 185.48,
+      "end": 185.48,
       "text": "Wearin'",
       "confidence": 0.3,
       "source": "supplied_interpolated"
     },
     {
-      "start": 185.5,
+      "start": 185.48,
       "end": 185.66,
       "text": "the",
-      "confidence": 0.79,
+      "confidence": 0.847,
       "source": "supplied_aligned"
     },
     {
       "start": 185.66,
-      "end": 187.38,
+      "end": 187.26,
       "text": "crown",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 187.38,
-      "end": 187.9,
+      "start": 187.26,
+      "end": 187.86,
       "text": "on",
-      "confidence": 0.912,
+      "confidence": 0.907,
       "source": "supplied_aligned"
     },
     {
-      "start": 187.9,
+      "start": 187.86,
       "end": 188.26,
       "text": "top",
-      "confidence": 0.855,
+      "confidence": 0.9,
       "source": "supplied_aligned"
     },
     {
-      "start": 188.36,
-      "end": 188.54,
+      "start": 188.42,
+      "end": 188.6,
       "text": "She",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
-    },
-    {
-      "start": 188.54,
-      "end": 188.78,
-      "text": "keep",
-      "confidence": 0.991,
+      "confidence": 0.61,
       "source": "supplied_aligned"
     },
     {
-      "start": 188.78,
+      "start": 188.6,
+      "end": 188.8,
+      "text": "keep",
+      "confidence": 0.976,
+      "source": "supplied_aligned"
+    },
+    {
+      "start": 188.8,
       "end": 189.02,
       "text": "it",
-      "confidence": 0.996,
+      "confidence": 0.997,
       "source": "supplied_aligned"
     },
     {
       "start": 189.02,
       "end": 189.22,
       "text": "all",
-      "confidence": 0.549,
+      "confidence": 0.704,
       "source": "supplied_aligned"
     },
     {
       "start": 189.22,
-      "end": 189.4,
+      "end": 189.72,
       "text": "movin',",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.793,
+      "source": "supplied_aligned"
     },
     {
-      "start": 189.4,
-      "end": 189.58,
+      "start": 189.72,
+      "end": 189.92,
       "text": "ain't",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.509,
+      "source": "supplied_aligned"
     },
     {
-      "start": 189.58,
-      "end": 190.3,
+      "start": 189.92,
+      "end": 190.32,
       "text": "never",
-      "confidence": 0.119,
+      "confidence": 0.875,
       "source": "supplied_aligned"
     },
     {
-      "start": 190.3,
-      "end": 190.7,
+      "start": 190.32,
+      "end": 190.74,
       "text": "gonna",
-      "confidence": 0.822,
+      "confidence": 0.775,
       "source": "supplied_aligned"
     },
     {
-      "start": 190.7,
-      "end": 191.2,
+      "start": 190.74,
+      "end": 191.18,
       "text": "stop",
-      "confidence": 0.97,
+      "confidence": 0.98,
       "source": "supplied_aligned"
     },
     {
-      "start": 191.54,
+      "start": 191.32,
       "end": 191.78,
       "text": "Catch",
       "confidence": 0.45,
@@ -43519,170 +43519,170 @@
     },
     {
       "start": 191.78,
-      "end": 191.88,
+      "end": 191.86,
       "text": "the",
-      "confidence": 0.441,
+      "confidence": 0.491,
       "source": "supplied_aligned"
     },
     {
-      "start": 191.88,
+      "start": 191.86,
       "end": 192.1,
       "text": "whole",
-      "confidence": 0.974,
+      "confidence": 0.972,
       "source": "supplied_aligned"
     },
     {
       "start": 192.1,
       "end": 192.5,
       "text": "club",
-      "confidence": 0.969,
+      "confidence": 0.977,
       "source": "supplied_aligned"
     },
     {
       "start": 192.5,
-      "end": 192.76,
+      "end": 192.78,
       "text": "with",
-      "confidence": 0.593,
+      "confidence": 0.584,
       "source": "supplied_aligned"
     },
     {
-      "start": 192.76,
+      "start": 192.78,
       "end": 192.96,
       "text": "that",
-      "confidence": 0.833,
+      "confidence": 0.841,
       "source": "supplied_aligned"
     },
     {
       "start": 192.96,
       "end": 193.18,
       "text": "bubble",
-      "confidence": 0.492,
-      "source": "supplied_aligned"
-    },
-    {
-      "start": 193.18,
-      "end": 193.8,
-      "text": "butt",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 193.8,
-      "end": 194.42,
+      "start": 193.18,
+      "end": 193.64,
+      "text": "butt",
+      "confidence": 0.6,
+      "source": "supplied_aligned"
+    },
+    {
+      "start": 193.64,
+      "end": 193.97,
       "text": "Hot",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 194.42,
-      "end": 194.58,
+      "start": 193.97,
+      "end": 194.3,
       "text": "in",
-      "confidence": 0.525,
-      "source": "supplied_aligned"
+      "confidence": 0.45,
+      "source": "supplied_span_aligned"
     },
     {
-      "start": 194.58,
-      "end": 194.76,
+      "start": 194.3,
+      "end": 194.63,
       "text": "the",
-      "confidence": 0.893,
-      "source": "supplied_aligned"
+      "confidence": 0.45,
+      "source": "supplied_span_aligned"
     },
     {
-      "start": 194.76,
+      "start": 194.63,
       "end": 194.96,
       "text": "zone,",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 195.0,
-      "end": 195.12,
+      "start": 194.96,
+      "end": 195.14,
       "text": "the",
-      "confidence": 0.725,
+      "confidence": 0.933,
       "source": "supplied_aligned"
     },
     {
-      "start": 195.12,
-      "end": 195.44,
+      "start": 195.14,
+      "end": 195.34,
       "text": "main",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.982,
+      "source": "supplied_aligned"
     },
     {
-      "start": 195.44,
-      "end": 195.76,
+      "start": 195.34,
+      "end": 195.62,
       "text": "stage",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.65,
+      "source": "supplied_aligned"
     },
     {
-      "start": 195.76,
+      "start": 195.62,
       "end": 196.02,
       "text": "like",
-      "confidence": 0.681,
+      "confidence": 0.9,
       "source": "supplied_aligned"
     },
     {
       "start": 196.02,
       "end": 196.16,
       "text": "she",
-      "confidence": 0.884,
+      "confidence": 0.945,
       "source": "supplied_aligned"
     },
     {
       "start": 196.16,
-      "end": 196.52,
+      "end": 196.62,
       "text": "ownin'",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 196.52,
+      "start": 196.64,
       "end": 196.76,
       "text": "the...",
-      "confidence": 0.872,
+      "confidence": 0.743,
       "source": "supplied_aligned"
     },
     {
-      "start": 197.04,
-      "end": 197.36,
+      "start": 197.06,
+      "end": 197.38,
       "text": "All",
-      "confidence": 0.714,
+      "confidence": 0.616,
       "source": "supplied_aligned"
     },
     {
-      "start": 197.36,
-      "end": 197.66,
+      "start": 197.38,
+      "end": 197.64,
       "text": "eyes",
-      "confidence": 0.966,
+      "confidence": 0.961,
       "source": "supplied_aligned"
     },
     {
-      "start": 197.66,
+      "start": 197.64,
       "end": 197.94,
       "text": "locked",
-      "confidence": 0.982,
+      "confidence": 0.978,
       "source": "supplied_aligned"
     },
     {
       "start": 197.94,
       "end": 198.26,
       "text": "on",
-      "confidence": 0.913,
+      "confidence": 0.891,
       "source": "supplied_aligned"
     },
     {
       "start": 198.26,
-      "end": 198.38,
+      "end": 198.4,
       "text": "the",
-      "confidence": 0.95,
+      "confidence": 0.949,
       "source": "supplied_aligned"
     },
     {
-      "start": 198.38,
+      "start": 198.4,
       "end": 198.6,
       "text": "way",
-      "confidence": 0.76,
+      "confidence": 0.443,
       "source": "supplied_aligned"
     },
     {
@@ -43701,16 +43701,16 @@
     },
     {
       "start": 198.94,
-      "end": 199.4,
+      "end": 199.34,
       "text": "curves",
-      "confidence": 0.888,
+      "confidence": 0.88,
       "source": "supplied_aligned"
     },
     {
-      "start": 199.4,
+      "start": 199.48,
       "end": 199.74,
       "text": "move",
-      "confidence": 0.188,
+      "confidence": 0.302,
       "source": "supplied_aligned"
     },
     {
@@ -43722,104 +43722,104 @@
     },
     {
       "start": 200.52,
-      "end": 200.74,
+      "end": 200.76,
       "text": "the",
-      "confidence": 0.952,
+      "confidence": 0.962,
       "source": "supplied_aligned"
     },
     {
-      "start": 200.74,
+      "start": 200.76,
       "end": 200.94,
       "text": "club",
-      "confidence": 0.931,
+      "confidence": 0.96,
       "source": "supplied_aligned"
     },
     {
       "start": 200.94,
       "end": 201.14,
       "text": "when",
-      "confidence": 0.801,
+      "confidence": 0.793,
       "source": "supplied_aligned"
     },
     {
       "start": 201.14,
       "end": 201.24,
       "text": "she",
-      "confidence": 0.995,
+      "confidence": 0.996,
       "source": "supplied_aligned"
     },
     {
       "start": 201.24,
-      "end": 201.5,
+      "end": 201.48,
       "text": "shakes",
-      "confidence": 0.912,
+      "confidence": 0.935,
       "source": "supplied_aligned"
     },
     {
-      "start": 201.5,
-      "end": 201.5,
+      "start": 201.48,
+      "end": 201.48,
       "text": "to",
       "confidence": 0.3,
       "source": "supplied_interpolated"
     },
     {
-      "start": 201.5,
+      "start": 201.48,
       "end": 201.7,
       "text": "the",
-      "confidence": 0.889,
+      "confidence": 0.914,
       "source": "supplied_aligned"
     },
     {
       "start": 201.7,
-      "end": 202.2,
+      "end": 202.18,
       "text": "groove",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 202.2,
-      "end": 202.78,
+      "start": 202.18,
+      "end": 202.66,
       "text": "Her",
-      "confidence": 0.286,
-      "source": "supplied_aligned"
+      "confidence": 0.45,
+      "source": "supplied_span_aligned"
     },
     {
-      "start": 202.78,
-      "end": 203.16,
+      "start": 202.66,
+      "end": 203.14,
       "text": "booty",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 203.16,
+      "start": 203.14,
       "end": 203.28,
       "text": "is",
-      "confidence": 0.966,
+      "confidence": 0.954,
       "source": "supplied_aligned"
     },
     {
       "start": 203.28,
-      "end": 203.6,
+      "end": 203.72,
       "text": "callin'",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
-    },
-    {
-      "start": 203.6,
-      "end": 203.88,
-      "text": "and",
-      "confidence": 0.665,
+      "confidence": 0.8,
       "source": "supplied_aligned"
     },
     {
-      "start": 203.88,
-      "end": 204.38,
-      "text": "pullin'",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "start": 203.74,
+      "end": 203.84,
+      "text": "and",
+      "confidence": 0.645,
+      "source": "supplied_aligned"
     },
     {
-      "start": 204.38,
+      "start": 203.84,
+      "end": 204.28,
+      "text": "pullin'",
+      "confidence": 0.93,
+      "source": "supplied_aligned"
+    },
+    {
+      "start": 204.3,
       "end": 204.88,
       "text": "everyone",
       "confidence": 0.45,
@@ -43827,23 +43827,23 @@
     },
     {
       "start": 204.88,
-      "end": 205.22,
+      "end": 205.2,
       "text": "in",
-      "confidence": 0.991,
+      "confidence": 0.987,
       "source": "supplied_aligned"
     },
     {
-      "start": 205.22,
-      "end": 205.72,
+      "start": 205.2,
+      "end": 205.74,
       "text": "She's",
-      "confidence": 0.958,
+      "confidence": 0.939,
       "source": "supplied_aligned"
     },
     {
-      "start": 205.72,
+      "start": 205.74,
       "end": 205.88,
       "text": "ready",
-      "confidence": 0.987,
+      "confidence": 0.98,
       "source": "supplied_aligned"
     },
     {
@@ -43857,7 +43857,7 @@
       "start": 206.12,
       "end": 206.46,
       "text": "go,",
-      "confidence": 0.995,
+      "confidence": 0.993,
       "source": "supplied_aligned"
     },
     {
@@ -43876,177 +43876,177 @@
     },
     {
       "start": 207.1,
-      "end": 207.71,
+      "end": 207.513,
       "text": "games",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 207.71,
-      "end": 208.32,
+      "start": 207.513,
+      "end": 207.927,
       "text": "begin",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 208.32,
-      "end": 208.9,
+      "start": 207.927,
+      "end": 208.34,
       "text": "Booty,",
-      "confidence": 0.224,
+      "confidence": 0.45,
+      "source": "supplied_span_aligned"
+    },
+    {
+      "start": 208.34,
+      "end": 208.9,
+      "text": "booty,",
+      "confidence": 0.311,
       "source": "supplied_aligned"
     },
     {
       "start": 209.02,
       "end": 209.2,
       "text": "booty,",
-      "confidence": 0.821,
+      "confidence": 0.887,
       "source": "supplied_aligned"
     },
     {
-      "start": 209.4,
-      "end": 210.28,
+      "start": 209.38,
+      "end": 210.16,
       "text": "booty,",
-      "confidence": 0.964,
+      "confidence": 0.974,
       "source": "supplied_aligned"
     },
     {
-      "start": 210.42,
-      "end": 211.2,
+      "start": 210.16,
+      "end": 211.02,
       "text": "booty,",
-      "confidence": 0.922,
-      "source": "supplied_aligned"
-    },
-    {
-      "start": 211.2,
-      "end": 212.04,
-      "text": "booty,",
-      "confidence": 0.807,
-      "source": "supplied_aligned"
-    },
-    {
-      "start": 212.04,
-      "end": 212.68,
-      "text": "booty,",
-      "confidence": 0.919,
-      "source": "supplied_aligned"
-    },
-    {
-      "start": 212.68,
-      "end": 213.2,
-      "text": "booty,",
-      "confidence": 0.899,
-      "source": "supplied_aligned"
-    },
-    {
-      "start": 213.2,
-      "end": 213.3,
-      "text": "booty",
-      "confidence": 0.747,
-      "source": "supplied_aligned"
-    },
-    {
-      "start": 213.3,
-      "end": 213.54,
-      "text": "Gotta",
-      "confidence": 0.351,
-      "source": "supplied_aligned"
-    },
-    {
-      "start": 213.54,
-      "end": 213.9,
-      "text": "grip",
-      "confidence": 0.959,
-      "source": "supplied_aligned"
-    },
-    {
-      "start": 213.9,
-      "end": 214.3,
-      "text": "it",
       "confidence": 0.955,
       "source": "supplied_aligned"
     },
     {
-      "start": 214.38,
-      "end": 214.68,
-      "text": "Booty,",
-      "confidence": 0.94,
+      "start": 211.14,
+      "end": 211.94,
+      "text": "booty,",
+      "confidence": 0.942,
       "source": "supplied_aligned"
     },
     {
-      "start": 215.18,
-      "end": 215.18,
+      "start": 211.94,
+      "end": 212.26,
       "text": "booty,",
-      "confidence": 0.993,
+      "confidence": 0.959,
+      "source": "supplied_aligned"
+    },
+    {
+      "start": 212.26,
+      "end": 213.16,
+      "text": "booty",
+      "confidence": 0.966,
+      "source": "supplied_aligned"
+    },
+    {
+      "start": 213.16,
+      "end": 213.52,
+      "text": "Gotta",
+      "confidence": 0.415,
+      "source": "supplied_aligned"
+    },
+    {
+      "start": 213.52,
+      "end": 213.9,
+      "text": "grip",
+      "confidence": 0.951,
+      "source": "supplied_aligned"
+    },
+    {
+      "start": 213.9,
+      "end": 214.28,
+      "text": "it",
+      "confidence": 0.92,
+      "source": "supplied_aligned"
+    },
+    {
+      "start": 214.42,
+      "end": 214.68,
+      "text": "Booty,",
+      "confidence": 0.954,
       "source": "supplied_aligned"
     },
     {
       "start": 215.22,
-      "end": 215.94,
+      "end": 215.22,
+      "text": "booty,",
+      "confidence": 0.994,
+      "source": "supplied_aligned"
+    },
+    {
+      "start": 215.22,
+      "end": 216.18,
       "text": "booty,",
       "confidence": 0.995,
       "source": "supplied_aligned"
     },
     {
-      "start": 215.94,
-      "end": 216.78,
+      "start": 216.24,
+      "end": 216.9,
       "text": "booty,",
-      "confidence": 0.99,
+      "confidence": 0.988,
       "source": "supplied_aligned"
     },
     {
-      "start": 216.94,
-      "end": 217.36,
+      "start": 216.9,
+      "end": 217.5,
       "text": "booty,",
-      "confidence": 0.985,
+      "confidence": 0.977,
       "source": "supplied_aligned"
     },
     {
-      "start": 217.76,
-      "end": 219.04,
+      "start": 217.74,
+      "end": 219.08,
       "text": "booty,",
-      "confidence": 0.985,
+      "confidence": 0.978,
       "source": "supplied_aligned"
     },
     {
-      "start": 219.04,
-      "end": 219.04,
+      "start": 219.08,
+      "end": 219.08,
       "text": "booty,",
       "confidence": 0.3,
       "source": "supplied_interpolated"
     },
     {
-      "start": 219.04,
-      "end": 219.04,
+      "start": 219.08,
+      "end": 219.08,
       "text": "booty,",
       "confidence": 0.3,
       "source": "supplied_interpolated"
     },
     {
-      "start": 219.04,
-      "end": 219.04,
+      "start": 219.08,
+      "end": 219.08,
       "text": "booty,",
       "confidence": 0.3,
       "source": "supplied_interpolated"
     },
     {
-      "start": 219.04,
-      "end": 219.04,
+      "start": 219.08,
+      "end": 219.08,
       "text": "booty",
       "confidence": 0.3,
       "source": "supplied_interpolated"
     },
     {
-      "start": 219.04,
-      "end": 219.4,
+      "start": 219.08,
+      "end": 219.42,
       "text": "Gotta",
-      "confidence": 0.059,
+      "confidence": 0.051,
       "source": "supplied_aligned"
     },
     {
-      "start": 219.4,
+      "start": 219.42,
       "end": 219.92,
       "text": "have",
-      "confidence": 0.908,
+      "confidence": 0.904,
       "source": "supplied_aligned"
     },
     {
@@ -44058,240 +44058,240 @@
     },
     {
       "start": 220.08,
-      "end": 221.14,
+      "end": 220.56,
       "text": "Booty,",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.086,
+      "source": "supplied_aligned"
     },
     {
-      "start": 221.14,
-      "end": 222.2,
+      "start": 220.66,
+      "end": 220.82,
       "text": "booty,",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.866,
+      "source": "supplied_aligned"
     },
     {
-      "start": 222.2,
-      "end": 223.26,
+      "start": 220.96,
+      "end": 221.66,
       "text": "booty...",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.983,
+      "source": "supplied_aligned"
     },
     {
-      "start": 223.26,
-      "end": 224.32,
+      "start": 221.66,
+      "end": 224.06,
       "text": "(chant)",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 224.32,
-      "end": 225.38,
+      "start": 224.06,
+      "end": 226.46,
       "text": "Come",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 225.38,
-      "end": 225.6,
+      "start": 226.46,
+      "end": 228.86,
       "text": "grab",
-      "confidence": 0.918,
-      "source": "supplied_aligned"
+      "confidence": 0.45,
+      "source": "supplied_span_aligned"
     },
     {
-      "start": 225.6,
-      "end": 225.9,
+      "start": 228.86,
+      "end": 231.26,
       "text": "it",
-      "confidence": 0.946,
-      "source": "supplied_aligned"
+      "confidence": 0.45,
+      "source": "supplied_span_aligned"
     },
     {
       "start": 231.26,
-      "end": 231.74,
+      "end": 231.72,
       "text": "She",
-      "confidence": 0.62,
+      "confidence": 0.441,
       "source": "supplied_aligned"
     },
     {
-      "start": 231.74,
-      "end": 232.14,
+      "start": 231.72,
+      "end": 232.12,
       "text": "drivin'",
-      "confidence": 0.649,
+      "confidence": 0.596,
       "source": "supplied_aligned"
     },
     {
-      "start": 232.26,
-      "end": 233.087,
+      "start": 232.12,
+      "end": 232.987,
       "text": "'em",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 233.087,
-      "end": 233.913,
+      "start": 232.987,
+      "end": 233.853,
       "text": "wild...",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 233.913,
-      "end": 234.74,
+      "start": 233.853,
+      "end": 234.72,
       "text": "shakin'...",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 234.74,
+      "start": 234.72,
       "end": 235.04,
       "text": "She",
-      "confidence": 0.931,
+      "confidence": 0.902,
       "source": "supplied_aligned"
     },
     {
       "start": 235.04,
       "end": 235.28,
       "text": "got",
-      "confidence": 0.87,
+      "confidence": 0.892,
       "source": "supplied_aligned"
     },
     {
       "start": 235.28,
       "end": 235.46,
       "text": "the",
-      "confidence": 0.983,
+      "confidence": 0.984,
       "source": "supplied_aligned"
     },
     {
       "start": 235.46,
       "end": 235.7,
       "text": "whole",
-      "confidence": 0.969,
+      "confidence": 0.978,
       "source": "supplied_aligned"
     },
     {
       "start": 235.7,
       "end": 236.1,
       "text": "club",
-      "confidence": 0.778,
+      "confidence": 0.782,
       "source": "supplied_aligned"
     },
     {
       "start": 236.1,
-      "end": 236.46,
+      "end": 236.48,
       "text": "lookin'",
-      "confidence": 0.665,
+      "confidence": 0.717,
       "source": "supplied_aligned"
     },
     {
       "start": 236.56,
       "end": 236.72,
       "text": "for",
-      "confidence": 0.973,
+      "confidence": 0.98,
       "source": "supplied_aligned"
     },
     {
       "start": 236.72,
       "end": 236.92,
       "text": "the",
-      "confidence": 0.983,
+      "confidence": 0.982,
       "source": "supplied_aligned"
     },
     {
       "start": 236.92,
-      "end": 237.24,
+      "end": 237.26,
       "text": "main",
-      "confidence": 0.803,
+      "confidence": 0.873,
       "source": "supplied_aligned"
     },
     {
-      "start": 237.24,
-      "end": 237.66,
+      "start": 237.26,
+      "end": 237.68,
       "text": "attraction",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 237.66,
-      "end": 237.98,
+      "start": 237.68,
+      "end": 237.94,
       "text": "She",
       "confidence": 0.961,
       "source": "supplied_aligned"
     },
     {
-      "start": 237.98,
+      "start": 237.94,
       "end": 238.36,
       "text": "makin'",
-      "confidence": 0.906,
+      "confidence": 0.865,
       "source": "supplied_aligned"
     },
     {
-      "start": 238.4,
+      "start": 238.46,
       "end": 238.62,
       "text": "big",
-      "confidence": 0.666,
+      "confidence": 0.629,
       "source": "supplied_aligned"
     },
     {
       "start": 238.62,
-      "end": 238.96,
+      "end": 238.98,
       "text": "bank",
-      "confidence": 0.37,
+      "confidence": 0.605,
       "source": "supplied_aligned"
     },
     {
-      "start": 238.96,
+      "start": 238.98,
       "end": 239.4,
       "text": "moves",
-      "confidence": 0.991,
+      "confidence": 0.992,
       "source": "supplied_aligned"
     },
     {
       "start": 239.4,
       "end": 239.7,
       "text": "with",
-      "confidence": 0.858,
+      "confidence": 0.924,
       "source": "supplied_aligned"
     },
     {
       "start": 239.7,
       "end": 239.86,
       "text": "a",
-      "confidence": 0.7,
+      "confidence": 0.663,
       "source": "supplied_aligned"
     },
     {
       "start": 239.86,
-      "end": 240.43,
+      "end": 240.08,
       "text": "massive",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
-    },
-    {
-      "start": 240.43,
-      "end": 241.0,
-      "text": "transaction",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
-    },
-    {
-      "start": 241.0,
-      "end": 241.1,
-      "text": "She",
-      "confidence": 0.557,
+      "confidence": 0.193,
       "source": "supplied_aligned"
     },
     {
-      "start": 241.1,
+      "start": 240.08,
+      "end": 240.76,
+      "text": "transaction",
+      "confidence": 0.213,
+      "source": "supplied_aligned"
+    },
+    {
+      "start": 240.76,
+      "end": 241.2,
+      "text": "She",
+      "confidence": 0.964,
+      "source": "supplied_aligned"
+    },
+    {
+      "start": 241.2,
       "end": 241.68,
       "text": "killin'",
-      "confidence": 0.777,
+      "confidence": 0.892,
       "source": "supplied_aligned"
     },
     {
-      "start": 241.68,
+      "start": 241.72,
       "end": 241.82,
       "text": "the",
-      "confidence": 0.573,
+      "confidence": 0.7,
       "source": "supplied_aligned"
     },
     {
@@ -44303,27 +44303,27 @@
     },
     {
       "start": 242.1,
-      "end": 242.913,
+      "end": 242.92,
       "text": "damn...",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 242.913,
-      "end": 243.727,
+      "start": 242.92,
+      "end": 243.74,
       "text": "satisfaction",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 243.727,
-      "end": 244.54,
+      "start": 243.74,
+      "end": 244.56,
       "text": "Booty",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 244.54,
+      "start": 244.56,
       "end": 244.76,
       "text": "in",
       "confidence": 0.989,
@@ -44333,407 +44333,407 @@
       "start": 244.76,
       "end": 244.88,
       "text": "the",
-      "confidence": 0.985,
+      "confidence": 0.99,
       "source": "supplied_aligned"
     },
     {
       "start": 244.88,
-      "end": 245.14,
+      "end": 245.12,
       "text": "street,",
-      "confidence": 0.98,
+      "confidence": 0.985,
       "source": "supplied_aligned"
     },
     {
       "start": 245.28,
-      "end": 245.44,
+      "end": 245.46,
       "text": "make",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.902,
+      "source": "supplied_aligned"
     },
     {
-      "start": 245.44,
-      "end": 245.6,
+      "start": 245.46,
+      "end": 245.62,
       "text": "it",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.991,
+      "source": "supplied_aligned"
     },
     {
-      "start": 245.64,
+      "start": 245.62,
       "end": 245.88,
       "text": "pop",
-      "confidence": 0.925,
+      "confidence": 0.996,
       "source": "supplied_aligned"
     },
     {
       "start": 245.88,
       "end": 246.18,
       "text": "like",
-      "confidence": 0.63,
+      "confidence": 0.598,
       "source": "supplied_aligned"
     },
     {
       "start": 246.18,
-      "end": 246.4,
+      "end": 246.36,
       "text": "a",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.735,
+      "source": "supplied_aligned"
     },
     {
-      "start": 246.4,
-      "end": 246.62,
+      "start": 246.36,
+      "end": 246.64,
       "text": "Glock",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 246.62,
+      "start": 246.64,
       "end": 246.96,
       "text": "Bend",
-      "confidence": 0.796,
+      "confidence": 0.25,
       "source": "supplied_aligned"
     },
     {
       "start": 246.96,
-      "end": 247.08,
+      "end": 246.96,
       "text": "it",
-      "confidence": 0.942,
-      "source": "supplied_aligned"
+      "confidence": 0.3,
+      "source": "supplied_interpolated"
     },
     {
-      "start": 247.08,
-      "end": 247.38,
+      "start": 246.96,
+      "end": 246.96,
       "text": "low,",
-      "confidence": 0.994,
-      "source": "supplied_aligned"
+      "confidence": 0.3,
+      "source": "supplied_interpolated"
     },
     {
-      "start": 247.5,
-      "end": 247.66,
+      "start": 246.96,
+      "end": 247.64,
       "text": "let",
-      "confidence": 0.988,
+      "confidence": 0.039,
       "source": "supplied_aligned"
     },
     {
-      "start": 247.66,
+      "start": 247.64,
       "end": 247.82,
       "text": "it",
-      "confidence": 0.997,
+      "confidence": 0.944,
       "source": "supplied_aligned"
     },
     {
       "start": 247.82,
       "end": 248.08,
       "text": "go,",
-      "confidence": 0.986,
+      "confidence": 0.98,
       "source": "supplied_aligned"
     },
     {
-      "start": 248.08,
+      "start": 248.2,
       "end": 248.38,
       "text": "got",
-      "confidence": 0.5,
+      "confidence": 0.921,
       "source": "supplied_aligned"
     },
     {
       "start": 248.38,
       "end": 248.52,
       "text": "the",
-      "confidence": 0.946,
+      "confidence": 0.953,
       "source": "supplied_aligned"
     },
     {
       "start": 248.52,
-      "end": 248.8,
+      "end": 248.78,
       "text": "whole",
-      "confidence": 0.963,
+      "confidence": 0.976,
       "source": "supplied_aligned"
     },
     {
-      "start": 248.8,
-      "end": 249.12,
+      "start": 248.78,
+      "end": 249.14,
       "text": "block",
-      "confidence": 0.428,
+      "confidence": 0.361,
       "source": "supplied_aligned"
     },
     {
-      "start": 249.12,
-      "end": 249.94,
+      "start": 249.14,
+      "end": 249.96,
       "text": "Shakin'",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 249.94,
-      "end": 250.28,
+      "start": 249.96,
+      "end": 250.24,
       "text": "it,",
-      "confidence": 0.808,
+      "confidence": 0.78,
       "source": "supplied_aligned"
     },
     {
-      "start": 250.36,
-      "end": 250.64,
+      "start": 250.44,
+      "end": 250.66,
       "text": "breakin'",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 250.64,
-      "end": 250.94,
+      "start": 250.66,
+      "end": 250.92,
       "text": "it,",
-      "confidence": 0.699,
+      "confidence": 0.878,
       "source": "supplied_aligned"
     },
     {
-      "start": 250.94,
+      "start": 250.96,
       "end": 251.08,
       "text": "she",
-      "confidence": 0.413,
+      "confidence": 0.885,
       "source": "supplied_aligned"
     },
     {
       "start": 251.08,
-      "end": 251.32,
+      "end": 251.34,
       "text": "own",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 251.32,
+      "start": 251.34,
       "end": 251.5,
       "text": "the",
-      "confidence": 0.505,
+      "confidence": 0.407,
       "source": "supplied_aligned"
     },
     {
       "start": 251.5,
-      "end": 251.78,
+      "end": 251.76,
       "text": "whole",
-      "confidence": 0.866,
+      "confidence": 0.868,
       "source": "supplied_aligned"
     },
     {
-      "start": 251.78,
-      "end": 252.16,
+      "start": 251.76,
+      "end": 252.24,
       "text": "spot",
-      "confidence": 0.959,
+      "confidence": 0.964,
       "source": "supplied_aligned"
     },
     {
-      "start": 252.16,
-      "end": 252.8,
+      "start": 252.24,
+      "end": 252.88,
       "text": "Booty",
-      "confidence": 0.108,
-      "source": "supplied_aligned"
+      "confidence": 0.45,
+      "source": "supplied_span_aligned"
     },
     {
-      "start": 252.8,
+      "start": 252.88,
       "end": 253.14,
       "text": "so",
-      "confidence": 0.94,
+      "confidence": 0.611,
       "source": "supplied_aligned"
     },
     {
       "start": 253.14,
-      "end": 253.54,
+      "end": 253.52,
       "text": "fly,",
-      "confidence": 0.929,
+      "confidence": 0.974,
       "source": "supplied_aligned"
     },
     {
-      "start": 253.54,
+      "start": 253.7,
       "end": 253.82,
       "text": "yeah,",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 253.88,
+      "start": 253.9,
       "end": 253.98,
       "text": "she",
-      "confidence": 0.951,
+      "confidence": 0.932,
       "source": "supplied_aligned"
     },
     {
       "start": 253.98,
-      "end": 254.125,
+      "end": 254.26,
       "text": "make",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 254.125,
-      "end": 254.27,
+      "start": 254.26,
+      "end": 254.7,
       "text": "jaws",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.273,
+      "source": "supplied_aligned"
     },
     {
-      "start": 254.27,
-      "end": 254.415,
+      "start": 254.7,
+      "end": 255.14,
       "text": "drop",
-      "confidence": 0.45,
-      "source": "supplied_span_aligned"
+      "confidence": 0.634,
+      "source": "supplied_aligned"
     },
     {
-      "start": 254.415,
-      "end": 254.56,
+      "start": 255.14,
+      "end": 255.68,
       "text": "Booty,",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 254.56,
-      "end": 254.705,
+      "start": 255.68,
+      "end": 256.22,
       "text": "booty,",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 254.705,
-      "end": 254.85,
+      "start": 256.22,
+      "end": 256.76,
       "text": "booty,",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 254.85,
-      "end": 254.995,
+      "start": 256.76,
+      "end": 257.3,
       "text": "booty,",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 254.995,
-      "end": 255.14,
+      "start": 257.3,
+      "end": 257.84,
       "text": "booty",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 257.2,
-      "end": 257.76,
+      "start": 257.84,
+      "end": 258.16,
       "text": "Take",
-      "confidence": 0.218,
+      "confidence": 0.848,
       "source": "supplied_aligned"
     },
     {
-      "start": 257.76,
+      "start": 258.16,
       "end": 258.32,
       "text": "my",
-      "confidence": 0.992,
+      "confidence": 0.995,
       "source": "supplied_aligned"
     },
     {
       "start": 258.32,
       "end": 258.56,
       "text": "breath",
-      "confidence": 0.983,
+      "confidence": 0.99,
       "source": "supplied_aligned"
     },
     {
       "start": 258.56,
-      "end": 259.18,
+      "end": 259.04,
       "text": "away",
-      "confidence": 0.993,
+      "confidence": 0.995,
       "source": "supplied_aligned"
     },
     {
-      "start": 259.627,
-      "end": 260.073,
+      "start": 259.08,
+      "end": 259.98,
       "text": "Booty,",
-      "confidence": 0.3,
-      "source": "supplied_interpolated"
+      "confidence": 0.45,
+      "source": "supplied_span_aligned"
     },
     {
-      "start": 260.073,
-      "end": 260.52,
+      "start": 259.98,
+      "end": 260.88,
       "text": "booty",
-      "confidence": 0.3,
-      "source": "supplied_interpolated"
+      "confidence": 0.45,
+      "source": "supplied_span_aligned"
     },
     {
-      "start": 260.52,
+      "start": 260.88,
       "end": 261.08,
       "text": "Got",
-      "confidence": 0.887,
+      "confidence": 0.925,
       "source": "supplied_aligned"
     },
     {
       "start": 261.08,
-      "end": 261.24,
+      "end": 261.26,
       "text": "that",
-      "confidence": 0.816,
+      "confidence": 0.855,
       "source": "supplied_aligned"
     },
     {
-      "start": 261.24,
-      "end": 261.455,
+      "start": 261.26,
+      "end": 261.86,
       "text": "twerky",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 261.455,
-      "end": 261.67,
+      "start": 261.86,
+      "end": 262.46,
       "text": "sway",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 261.67,
-      "end": 261.885,
+      "start": 262.46,
+      "end": 263.06,
       "text": "Booty,",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 261.885,
-      "end": 262.1,
+      "start": 263.06,
+      "end": 263.66,
       "text": "booty",
       "confidence": 0.45,
       "source": "supplied_span_aligned"
     },
     {
-      "start": 263.4,
+      "start": 263.66,
       "end": 263.96,
       "text": "Set",
-      "confidence": 0.886,
+      "confidence": 0.865,
       "source": "supplied_aligned"
     },
     {
       "start": 263.96,
       "end": 264.14,
       "text": "the",
-      "confidence": 0.94,
+      "confidence": 0.938,
       "source": "supplied_aligned"
     },
     {
       "start": 264.14,
       "end": 264.4,
       "text": "night",
-      "confidence": 0.938,
+      "confidence": 0.754,
       "source": "supplied_aligned"
     },
     {
       "start": 264.4,
-      "end": 265.32,
+      "end": 264.96,
       "text": "ablaze",
-      "confidence": 0.758,
+      "confidence": 0.709,
       "source": "supplied_aligned"
     },
     {
-      "start": 265.32,
-      "end": 265.62,
+      "start": 265.08,
+      "end": 266.23,
       "text": "Booty,",
-      "confidence": 0.3,
-      "source": "supplied_interpolated"
+      "confidence": 0.45,
+      "source": "supplied_span_aligned"
     },
     {
-      "start": 265.62,
-      "end": 265.92,
+      "start": 266.23,
+      "end": 267.38,
       "text": "booty",
-      "confidence": 0.3,
-      "source": "supplied_interpolated"
+      "confidence": 0.45,
+      "source": "supplied_span_aligned"
     }
   ],
   "lyric_lines": [
@@ -44741,511 +44741,679 @@
       "start": 10.52,
       "end": 13.36,
       "text": "She built like a fortress, holdin' it down",
-      "word_count": 8
+      "word_count": 8,
+      "singer_id": "singer_1",
+      "singer_confidence": 0.676
     },
     {
       "start": 13.36,
       "end": 16.26,
       "text": "Movin' that body like she owns the town",
-      "word_count": 8
+      "word_count": 8,
+      "singer_id": "singer_1",
+      "singer_confidence": 0.668
     },
     {
       "start": 16.26,
       "end": 19.14,
       "text": "Booty so smooth, got 'em gather 'round",
-      "word_count": 7
+      "word_count": 7,
+      "singer_id": "singer_2",
+      "singer_confidence": 0.707
     },
     {
       "start": 19.14,
       "end": 22.22,
       "text": "Respect on the name, wearin' that crown",
-      "word_count": 7
+      "word_count": 7,
+      "singer_id": "singer_1",
+      "singer_confidence": 0.97
     },
     {
       "start": 22.22,
       "end": 24.76,
       "text": "She got that back porch with a view for days",
-      "word_count": 10
+      "word_count": 10,
+      "singer_id": "singer_1",
+      "singer_confidence": 0.963
     },
     {
       "start": 24.76,
       "end": 27.8,
       "text": "She settin' the pavement, that whole world ablaze",
-      "word_count": 8
+      "word_count": 8,
+      "singer_id": "singer_1",
+      "singer_confidence": 0.97
     },
     {
       "start": 27.8,
       "end": 30.68,
       "text": "She got 'em all lost in the hypnotic maze",
-      "word_count": 9
+      "word_count": 9,
+      "singer_id": "singer_1",
+      "singer_confidence": 0.97
     },
     {
       "start": 30.68,
       "end": 34.72,
       "text": "She keepin' 'em stuck with a permanent daze",
-      "word_count": 8
+      "word_count": 8,
+      "singer_id": "singer_1",
+      "singer_confidence": 0.97
     },
     {
       "start": 34.86,
       "end": 38.74,
       "text": "Booty, booty, booty, booty, booty, booty",
-      "word_count": 6
+      "word_count": 6,
+      "singer_id": "singer_3",
+      "singer_confidence": 0.97
     },
     {
       "start": 38.74,
       "end": 40.6,
       "text": "Shake it all around",
-      "word_count": 4
+      "word_count": 4,
+      "singer_id": "singer_4",
+      "singer_confidence": 0.97
     },
     {
       "start": 40.6,
       "end": 43.58,
       "text": "Booty, booty, booty, booty, booty, booty",
-      "word_count": 6
+      "word_count": 6,
+      "singer_id": "singer_3",
+      "singer_confidence": 0.97
     },
     {
       "start": 43.66,
       "end": 46.46,
       "text": "Rockin' to the ground",
-      "word_count": 4
+      "word_count": 4,
+      "singer_id": "singer_4",
+      "singer_confidence": 0.918
     },
     {
       "start": 47.58,
       "end": 50.92,
       "text": "Booty, booty, booty, booty, booty, booty",
-      "word_count": 6
+      "word_count": 6,
+      "singer_id": "singer_3",
+      "singer_confidence": 0.97
     },
     {
       "start": 50.92,
       "end": 52.7,
       "text": "Makes the world go round",
-      "word_count": 5
+      "word_count": 5,
+      "singer_id": "singer_4",
+      "singer_confidence": 0.97
     },
     {
       "start": 57.16,
       "end": 59.84,
       "text": "Lookin' so cold, but she hot like a flame",
-      "word_count": 9
+      "word_count": 9,
+      "singer_id": "singer_5",
+      "singer_confidence": 0.493
     },
     {
       "start": 59.84,
       "end": 62.58,
       "text": "Booty game strong, put the rest to shame",
-      "word_count": 8
+      "word_count": 8,
+      "singer_id": "singer_2",
+      "singer_confidence": 0.97
     },
     {
       "start": 62.58,
       "end": 65.5,
       "text": "Came for the money, now she own the name",
-      "word_count": 9
+      "word_count": 9,
+      "singer_id": "singer_1",
+      "singer_confidence": 0.819
     },
     {
       "start": 65.5,
       "end": 68.5,
       "text": "Takin' over fast, nothin's gonna be the same",
-      "word_count": 8
+      "word_count": 8,
+      "singer_id": "singer_2",
+      "singer_confidence": 0.87
     },
     {
       "start": 68.5,
       "end": 71.34,
       "text": "Rockin', spinnin', and she's catchin' the groove",
-      "word_count": 7
+      "word_count": 7,
+      "singer_id": "singer_5",
+      "singer_confidence": 0.506
     },
     {
       "start": 71.34,
       "end": 74.2,
       "text": "Her contagious energy makes the whole room move",
-      "word_count": 8
+      "word_count": 8,
+      "singer_id": "singer_4",
+      "singer_confidence": 0.97
     },
     {
       "start": 74.2,
       "end": 76.94,
       "text": "Stage is set and ready, got us waitin' for more",
-      "word_count": 10
+      "word_count": 10,
+      "singer_id": "singer_4",
+      "singer_confidence": 0.745
     },
     {
       "start": 76.94,
       "end": 80.1,
       "text": "She's the one we all came here to adore",
-      "word_count": 9
+      "word_count": 9,
+      "singer_id": "singer_1",
+      "singer_confidence": 0.707
     },
     {
       "start": 80.1,
       "end": 85.3,
       "text": "Booty, booty, booty, booty, booty, booty, booty, booty, booty",
-      "word_count": 9
+      "word_count": 9,
+      "singer_id": "singer_3",
+      "singer_confidence": 0.97
     },
     {
       "start": 85.3,
       "end": 87.14,
       "text": "Work it up and down",
-      "word_count": 5
+      "word_count": 5,
+      "singer_id": "singer_4",
+      "singer_confidence": 0.661
     },
     {
       "start": 87.14,
-      "end": 90.74,
+      "end": 91.12,
       "text": "Booty, booty, booty, booty, booty, booty, booty",
-      "word_count": 7
+      "word_count": 7,
+      "singer_id": "singer_3",
+      "singer_confidence": 0.97
     },
     {
-      "start": 91.34,
+      "start": 91.12,
       "end": 93.54,
       "text": "Shake it outta bounds",
-      "word_count": 4
+      "word_count": 4,
+      "singer_id": "singer_4",
+      "singer_confidence": 0.963
     },
     {
       "start": 93.84,
-      "end": 97.1,
+      "end": 97.12,
       "text": "Booty, booty, booty, booty, booty, booty, booty",
-      "word_count": 7
+      "word_count": 7,
+      "singer_id": "singer_3",
+      "singer_confidence": 0.97
     },
     {
-      "start": 97.1,
-      "end": 98.46,
+      "start": 97.12,
+      "end": 98.48,
       "text": "Spin it all around",
-      "word_count": 4
+      "word_count": 4,
+      "singer_id": "singer_5",
+      "singer_confidence": 0.739
     },
     {
-      "start": 98.46,
+      "start": 98.5,
       "end": 101.22,
       "text": "That thang she swingin' is the talk of the nation",
-      "word_count": 10
+      "word_count": 10,
+      "singer_id": "singer_2",
+      "singer_confidence": 0.823
     },
     {
       "start": 101.22,
       "end": 104.14,
       "text": "Every step she takes makin' seismic vibration",
-      "word_count": 7
+      "word_count": 7,
+      "singer_id": "singer_2",
+      "singer_confidence": 0.97
     },
     {
       "start": 104.14,
       "end": 107.08,
       "text": "She drop it so low, gotta be a global sensation",
-      "word_count": 10
+      "word_count": 10,
+      "singer_id": "singer_2",
+      "singer_confidence": 0.78
     },
     {
       "start": 107.08,
       "end": 110.0,
       "text": "She got the whole club in a state of starvation",
-      "word_count": 10
+      "word_count": 10,
+      "singer_id": "singer_5",
+      "singer_confidence": 0.97
     },
     {
       "start": 110.0,
       "end": 112.88,
       "text": "Booty in the street, make it pop like a Glock",
-      "word_count": 10
+      "word_count": 10,
+      "singer_id": "singer_2",
+      "singer_confidence": 0.97
     },
     {
       "start": 112.88,
       "end": 115.82,
       "text": "Bend it low, let it go, got the whole block locked",
-      "word_count": 11
+      "word_count": 11,
+      "singer_id": "singer_2",
+      "singer_confidence": 0.97
     },
     {
       "start": 115.82,
       "end": 118.54,
       "text": "Shakin' it, breakin' it, she own the whole spot",
-      "word_count": 9
+      "word_count": 9,
+      "singer_id": "singer_2",
+      "singer_confidence": 0.875
     },
     {
       "start": 118.54,
       "end": 121.36,
       "text": "Booty so fly, yeah, she make a jaw drop",
-      "word_count": 9
+      "word_count": 9,
+      "singer_id": "singer_6",
+      "singer_confidence": 0.468
     },
     {
       "start": 121.36,
       "end": 126.08,
       "text": "Booty, booty, booty, booty, booty, booty, booty, booty",
-      "word_count": 8
+      "word_count": 8,
+      "singer_id": "singer_3",
+      "singer_confidence": 0.97
     },
     {
       "start": 126.08,
       "end": 127.88,
       "text": "Got me hittin' the top",
-      "word_count": 5
+      "word_count": 5,
+      "singer_id": "singer_7",
+      "singer_confidence": 0.809
     },
     {
       "start": 127.88,
       "end": 131.96,
       "text": "Booty, booty, booty, booty, booty, booty, booty",
-      "word_count": 7
+      "word_count": 7,
+      "singer_id": "singer_3",
+      "singer_confidence": 0.97
     },
     {
       "start": 131.96,
       "end": 133.6,
       "text": "I can't look away",
-      "word_count": 4
+      "word_count": 4,
+      "singer_id": "singer_7",
+      "singer_confidence": 0.97
     },
     {
       "start": 133.6,
-      "end": 137.18,
+      "end": 137.1,
       "text": "Booty, booty, booty, booty, booty, booty",
-      "word_count": 6
+      "word_count": 6,
+      "singer_id": "singer_3",
+      "singer_confidence": 0.97
     },
     {
-      "start": 137.74,
+      "start": 138.0,
       "end": 139.78,
       "text": "Every move you make",
-      "word_count": 4
+      "word_count": 4,
+      "singer_id": "singer_7",
+      "singer_confidence": 0.852
     },
     {
-      "start": 144.64,
-      "end": 147.18,
+      "start": 144.48,
+      "end": 146.84,
       "text": "Whippin' them hips like she runnin' the street",
-      "word_count": 8
+      "word_count": 8,
+      "singer_id": "singer_5",
+      "singer_confidence": 0.825
     },
     {
-      "start": 147.18,
-      "end": 149.76,
+      "start": 146.84,
+      "end": 149.78,
       "text": "Booty bring the fire, they can't handle the heat",
-      "word_count": 9
+      "word_count": 9,
+      "singer_id": "singer_2",
+      "singer_confidence": 0.97
     },
     {
-      "start": 149.76,
-      "end": 152.98,
+      "start": 149.78,
+      "end": 154.04,
       "text": "She's outta control, takin' all the seats",
-      "word_count": 7
+      "word_count": 7,
+      "singer_id": "singer_2",
+      "singer_confidence": 0.97
     },
     {
-      "start": 152.98,
-      "end": 155.9,
+      "start": 154.04,
+      "end": 155.83,
       "text": "A real boss in the dance, ain't gonna be no defeat",
-      "word_count": 11
+      "word_count": 11,
+      "singer_id": "singer_1",
+      "singer_confidence": 0.97
     },
     {
-      "start": 155.9,
+      "start": 155.83,
       "end": 158.52,
       "text": "Stackin' that paper, know she put in work",
-      "word_count": 8
+      "word_count": 8,
+      "singer_id": "singer_5",
+      "singer_confidence": 0.97
     },
     {
       "start": 158.52,
-      "end": 161.787,
+      "end": 161.733,
       "text": "Booty so good, got 'em shook",
-      "word_count": 6
+      "word_count": 6,
+      "singer_id": "singer_4",
+      "singer_confidence": 0.765
     },
     {
-      "start": 161.787,
-      "end": 164.48,
+      "start": 161.733,
+      "end": 164.32,
       "text": "Twerk, twerk, twerk, twerk",
-      "word_count": 4
+      "word_count": 4,
+      "singer_id": "singer_2",
+      "singer_confidence": 0.507
     },
     {
-      "start": 164.48,
-      "end": 169.109,
+      "start": 164.32,
+      "end": 168.22,
       "text": "Make a man stutter when she put in work, work, work, work, work, work",
-      "word_count": 14
+      "word_count": 14,
+      "singer_id": "singer_5",
+      "singer_confidence": 0.541
     },
     {
-      "start": 169.109,
-      "end": 173.108,
+      "start": 168.22,
+      "end": 174.04,
       "text": "Booty, booty, booty, booty, booty, booty, booty, booty, booty",
-      "word_count": 9
+      "word_count": 9,
+      "singer_id": "singer_3",
+      "singer_confidence": 0.97
     },
     {
-      "start": 173.108,
-      "end": 174.441,
+      "start": 174.04,
+      "end": 174.16,
       "text": "Make it clap",
       "word_count": 3
     },
     {
-      "start": 174.441,
+      "start": 174.16,
       "end": 178.44,
       "text": "Booty, booty, booty, booty, booty, booty, booty, booty, booty",
-      "word_count": 9
+      "word_count": 9,
+      "singer_id": "singer_3",
+      "singer_confidence": 0.97
     },
     {
       "start": 178.44,
-      "end": 179.44,
+      "end": 179.42,
       "text": "Wanna try it",
-      "word_count": 3
+      "word_count": 3,
+      "singer_id": "singer_4",
+      "singer_confidence": 0.739
     },
     {
-      "start": 179.44,
-      "end": 183.902,
+      "start": 179.5,
+      "end": 184.1,
       "text": "Booty, booty, booty, booty, booty, booty, booty, booty, booty, booty",
-      "word_count": 10
+      "word_count": 10,
+      "singer_id": "singer_3",
+      "singer_confidence": 0.97
     },
     {
-      "start": 183.902,
-      "end": 185.5,
+      "start": 184.1,
+      "end": 185.48,
       "text": "Can't resist it, got that thang gift-wrapped",
-      "word_count": 7
+      "word_count": 7,
+      "singer_id": "singer_5",
+      "singer_confidence": 0.882
     },
     {
-      "start": 185.5,
+      "start": 185.48,
       "end": 188.26,
       "text": "Wearin' the crown on top",
-      "word_count": 5
+      "word_count": 5,
+      "singer_id": "singer_5",
+      "singer_confidence": 0.595
     },
     {
-      "start": 188.36,
-      "end": 191.2,
+      "start": 188.42,
+      "end": 191.18,
       "text": "She keep it all movin', ain't never gonna stop",
-      "word_count": 9
+      "word_count": 9,
+      "singer_id": "singer_4",
+      "singer_confidence": 0.844
     },
     {
-      "start": 191.54,
-      "end": 193.8,
+      "start": 191.32,
+      "end": 193.64,
       "text": "Catch the whole club with that bubble butt",
-      "word_count": 8
+      "word_count": 8,
+      "singer_id": "singer_4",
+      "singer_confidence": 0.923
     },
     {
-      "start": 193.8,
+      "start": 193.64,
       "end": 196.76,
       "text": "Hot in the zone, the main stage like she ownin' the...",
-      "word_count": 11
+      "word_count": 11,
+      "singer_id": "singer_2",
+      "singer_confidence": 0.696
     },
     {
-      "start": 197.04,
+      "start": 197.06,
       "end": 199.74,
       "text": "All eyes locked on the way that her curves move",
-      "word_count": 10
+      "word_count": 10,
+      "singer_id": "singer_4",
+      "singer_confidence": 0.86
     },
     {
       "start": 199.74,
-      "end": 202.2,
+      "end": 202.18,
       "text": "Mesmerizin' the club when she shakes to the groove",
-      "word_count": 9
+      "word_count": 9,
+      "singer_id": "singer_6",
+      "singer_confidence": 0.581
     },
     {
-      "start": 202.2,
-      "end": 205.22,
+      "start": 202.18,
+      "end": 205.2,
       "text": "Her booty is callin' and pullin' everyone in",
-      "word_count": 8
+      "word_count": 8,
+      "singer_id": "singer_4",
+      "singer_confidence": 0.89
     },
     {
-      "start": 205.22,
-      "end": 208.32,
+      "start": 205.2,
+      "end": 207.927,
       "text": "She's ready to go, let the games begin",
-      "word_count": 8
+      "word_count": 8,
+      "singer_id": "singer_5",
+      "singer_confidence": 0.766
     },
     {
-      "start": 208.32,
-      "end": 213.3,
+      "start": 207.927,
+      "end": 213.16,
       "text": "Booty, booty, booty, booty, booty, booty, booty, booty",
-      "word_count": 8
+      "word_count": 8,
+      "singer_id": "singer_3",
+      "singer_confidence": 0.97
     },
     {
-      "start": 213.3,
-      "end": 214.3,
+      "start": 213.16,
+      "end": 214.28,
       "text": "Gotta grip it",
-      "word_count": 3
+      "word_count": 3,
+      "singer_id": "singer_4",
+      "singer_confidence": 0.594
     },
     {
-      "start": 214.38,
-      "end": 219.04,
+      "start": 214.42,
+      "end": 219.08,
       "text": "Booty, booty, booty, booty, booty, booty, booty, booty, booty, booty",
-      "word_count": 10
+      "word_count": 10,
+      "singer_id": "singer_3",
+      "singer_confidence": 0.97
     },
     {
-      "start": 219.04,
+      "start": 219.08,
       "end": 220.08,
       "text": "Gotta have it",
-      "word_count": 3
+      "word_count": 3,
+      "singer_id": "singer_6",
+      "singer_confidence": 0.875
     },
     {
       "start": 220.08,
-      "end": 224.32,
+      "end": 224.06,
       "text": "Booty, booty, booty... (chant)",
-      "word_count": 4
+      "word_count": 4,
+      "singer_id": "singer_3",
+      "singer_confidence": 0.97
     },
     {
-      "start": 224.32,
-      "end": 225.9,
+      "start": 224.06,
+      "end": 231.26,
       "text": "Come grab it",
-      "word_count": 3
+      "word_count": 3,
+      "singer_id": "singer_3",
+      "singer_confidence": 0.789
     },
     {
       "start": 231.26,
-      "end": 234.74,
+      "end": 234.72,
       "text": "She drivin' 'em wild... shakin'...",
-      "word_count": 5
+      "word_count": 5,
+      "singer_id": "singer_5",
+      "singer_confidence": 0.97
     },
     {
-      "start": 234.74,
-      "end": 237.66,
+      "start": 234.72,
+      "end": 237.68,
       "text": "She got the whole club lookin' for the main attraction",
-      "word_count": 10
+      "word_count": 10,
+      "singer_id": "singer_2",
+      "singer_confidence": 0.546
     },
     {
-      "start": 237.66,
-      "end": 241.0,
+      "start": 237.68,
+      "end": 240.76,
       "text": "She makin' big bank moves with a massive transaction",
-      "word_count": 9
+      "word_count": 9,
+      "singer_id": "singer_2",
+      "singer_confidence": 0.849
     },
     {
-      "start": 241.0,
-      "end": 243.727,
+      "start": 240.76,
+      "end": 243.74,
       "text": "She killin' the whole damn... satisfaction",
-      "word_count": 6
+      "word_count": 6,
+      "singer_id": "singer_6",
+      "singer_confidence": 0.627
     },
     {
-      "start": 243.727,
-      "end": 246.62,
+      "start": 243.74,
+      "end": 246.64,
       "text": "Booty in the street, make it pop like a Glock",
-      "word_count": 10
+      "word_count": 10,
+      "singer_id": "singer_5",
+      "singer_confidence": 0.97
     },
     {
-      "start": 246.62,
-      "end": 249.12,
+      "start": 246.64,
+      "end": 249.14,
       "text": "Bend it low, let it go, got the whole block",
-      "word_count": 10
+      "word_count": 10,
+      "singer_id": "singer_5",
+      "singer_confidence": 0.944
     },
     {
-      "start": 249.12,
-      "end": 252.16,
+      "start": 249.14,
+      "end": 252.24,
       "text": "Shakin' it, breakin' it, she own the whole spot",
-      "word_count": 9
+      "word_count": 9,
+      "singer_id": "singer_6",
+      "singer_confidence": 0.825
     },
     {
-      "start": 252.16,
-      "end": 254.415,
-      "text": "Booty so fly, yeah, she make jaws drop",
-      "word_count": 8
-    },
-    {
-      "start": 254.415,
+      "start": 252.24,
       "end": 255.14,
+      "text": "Booty so fly, yeah, she make jaws drop",
+      "word_count": 8,
+      "singer_id": "singer_5",
+      "singer_confidence": 0.904
+    },
+    {
+      "start": 255.14,
+      "end": 257.84,
       "text": "Booty, booty, booty, booty, booty",
-      "word_count": 5
+      "word_count": 5,
+      "singer_id": "singer_3",
+      "singer_confidence": 0.97
     },
     {
-      "start": 257.2,
-      "end": 259.18,
+      "start": 257.84,
+      "end": 259.04,
       "text": "Take my breath away",
-      "word_count": 4
+      "word_count": 4,
+      "singer_id": "singer_6",
+      "singer_confidence": 0.97
     },
     {
-      "start": 259.627,
-      "end": 260.52,
+      "start": 259.08,
+      "end": 260.88,
       "text": "Booty, booty",
-      "word_count": 2
+      "word_count": 2,
+      "singer_id": "singer_7",
+      "singer_confidence": 0.97
     },
     {
-      "start": 260.52,
-      "end": 261.67,
+      "start": 260.88,
+      "end": 262.46,
       "text": "Got that twerky sway",
-      "word_count": 4
+      "word_count": 4,
+      "singer_id": "singer_6",
+      "singer_confidence": 0.97
     },
     {
-      "start": 261.67,
-      "end": 262.1,
+      "start": 262.46,
+      "end": 263.66,
       "text": "Booty, booty",
-      "word_count": 2
+      "word_count": 2,
+      "singer_id": "singer_3",
+      "singer_confidence": 0.513
     },
     {
-      "start": 263.4,
-      "end": 265.32,
+      "start": 263.66,
+      "end": 264.96,
       "text": "Set the night ablaze",
-      "word_count": 4
+      "word_count": 4,
+      "singer_id": "singer_6",
+      "singer_confidence": 0.94
     },
     {
-      "start": 265.32,
-      "end": 265.92,
+      "start": 265.08,
+      "end": 267.38,
       "text": "Booty, booty",
-      "word_count": 2
+      "word_count": 2,
+      "singer_id": "singer_7",
+      "singer_confidence": 0.97
     }
   ],
   "affect": {
@@ -49212,13 +49380,1307 @@
       ]
     }
   },
+  "singers": {
+    "available": true,
+    "method": "voice_feature_clustering_v1",
+    "singer_count": 7,
+    "expected_singers": 7,
+    "silhouette": 0.182,
+    "lines_assigned": 84,
+    "lines_total": 85,
+    "singers": [
+      {
+        "singer_id": "singer_1",
+        "name": "Lil Pro Rappa",
+        "named_by_creator": true,
+        "character_id": "lil-pro-rappa",
+        "aliases": [],
+        "persona_ref": null,
+        "beatstorm_ref": null,
+        "cue_line_count": 0,
+        "line_count": 10,
+        "singing_seconds": 29.19,
+        "first_line_at": 10.52,
+        "pitch_median_midi": 59.41,
+        "pitch_range_midi": [
+          58.04,
+          74.48
+        ],
+        "centroid_hz_median": 1015.2,
+        "mean_confidence": 0.868,
+        "voice_centroid": [
+          7.3207,
+          -5.067,
+          3.8781,
+          -2.8796,
+          0.3089,
+          -2.4945,
+          1.1366,
+          -1.364,
+          -0.4523,
+          -1.0138,
+          -0.1388,
+          -0.6051,
+          3.1609,
+          2.2837,
+          2.0025,
+          1.9855,
+          6.913,
+          0.0091,
+          0.0009,
+          63.7846,
+          15.8555
+        ],
+        "example_lines": [
+          "She built like a fortress, holdin' it down",
+          "Movin' that body like she owns the town",
+          "Respect on the name, wearin' that crown"
+        ],
+        "stem": "singers/singer_1.flac"
+      },
+      {
+        "singer_id": "singer_2",
+        "name": "Lil scapeGOAT",
+        "named_by_creator": true,
+        "character_id": "lil-scapegoat",
+        "aliases": [],
+        "persona_ref": null,
+        "beatstorm_ref": null,
+        "cue_line_count": 0,
+        "line_count": 15,
+        "singing_seconds": 44.69,
+        "first_line_at": 16.26,
+        "pitch_median_midi": 82.44,
+        "pitch_range_midi": [
+          59.81,
+          84.89
+        ],
+        "centroid_hz_median": 1159.1,
+        "mean_confidence": 0.832,
+        "voice_centroid": [
+          6.3731,
+          -4.5891,
+          4.6748,
+          -2.2285,
+          1.0819,
+          -1.5697,
+          1.3636,
+          -0.9285,
+          -0.0619,
+          -0.471,
+          0.2494,
+          -0.5554,
+          3.4766,
+          2.761,
+          2.3121,
+          1.784,
+          7.0253,
+          0.0145,
+          0.0015,
+          79.6949,
+          23.9539
+        ],
+        "example_lines": [
+          "Booty so smooth, got 'em gather 'round",
+          "Booty game strong, put the rest to shame",
+          "Takin' over fast, nothin's gonna be the same"
+        ],
+        "stem": "singers/singer_2.flac"
+      },
+      {
+        "singer_id": "singer_3",
+        "name": "Lil Bitta Madnezz",
+        "named_by_creator": true,
+        "character_id": "lil-bitta-madnezz",
+        "aliases": [],
+        "persona_ref": null,
+        "beatstorm_ref": null,
+        "cue_line_count": 0,
+        "line_count": 18,
+        "singing_seconds": 74.63,
+        "first_line_at": 34.86,
+        "pitch_median_midi": 83.21,
+        "pitch_range_midi": [
+          66.8,
+          84.8
+        ],
+        "centroid_hz_median": 620.1,
+        "mean_confidence": 0.935,
+        "voice_centroid": [
+          7.6488,
+          -3.3319,
+          3.885,
+          -2.2905,
+          0.9179,
+          -1.5037,
+          0.504,
+          -1.5743,
+          -0.7931,
+          -2.3729,
+          -0.5798,
+          -0.1483,
+          2.257,
+          2.2743,
+          1.1308,
+          1.9625,
+          6.4441,
+          0.0046,
+          0.0006,
+          82.0083,
+          10.8297
+        ],
+        "example_lines": [
+          "Booty, booty, booty, booty, booty, booty",
+          "Booty, booty, booty, booty, booty, booty",
+          "Booty, booty, booty, booty, booty, booty"
+        ],
+        "stem": "singers/singer_3.flac"
+      },
+      {
+        "singer_id": "singer_4",
+        "name": "Lil Lowbrowz",
+        "named_by_creator": true,
+        "character_id": "lil-lowbrowz",
+        "aliases": [
+          "Bonnie Bliss"
+        ],
+        "persona_ref": null,
+        "beatstorm_ref": null,
+        "cue_line_count": 0,
+        "line_count": 14,
+        "singing_seconds": 32.39,
+        "first_line_at": 38.74,
+        "pitch_median_midi": 80.54,
+        "pitch_range_midi": [
+          71.53,
+          84.92
+        ],
+        "centroid_hz_median": 913.9,
+        "mean_confidence": 0.844,
+        "voice_centroid": [
+          7.2786,
+          -5.0241,
+          3.1506,
+          -3.0754,
+          1.0945,
+          -1.1103,
+          1.5315,
+          -0.2886,
+          0.7816,
+          -0.5941,
+          0.1651,
+          -0.4116,
+          2.346,
+          2.2885,
+          1.9069,
+          1.8854,
+          6.8431,
+          0.0078,
+          0.0008,
+          80.3081,
+          10.1617
+        ],
+        "example_lines": [
+          "Shake it all around",
+          "Rockin' to the ground",
+          "Makes the world go round"
+        ],
+        "stem": "singers/singer_4.flac"
+      },
+      {
+        "singer_id": "singer_5",
+        "name": "Lil Adam Bombz",
+        "named_by_creator": true,
+        "character_id": "lil-adam-bombz",
+        "aliases": [],
+        "persona_ref": null,
+        "beatstorm_ref": null,
+        "cue_line_count": 0,
+        "line_count": 14,
+        "singing_seconds": 37.4,
+        "first_line_at": 57.16,
+        "pitch_median_midi": 73.28,
+        "pitch_range_midi": [
+          58.77,
+          84.3
+        ],
+        "centroid_hz_median": 1344.4,
+        "mean_confidence": 0.791,
+        "voice_centroid": [
+          4.2526,
+          -6.1042,
+          3.107,
+          -3.6998,
+          0.6053,
+          -1.6893,
+          0.7703,
+          -1.0976,
+          -0.2974,
+          -1.1613,
+          -0.1964,
+          -0.925,
+          3.0722,
+          2.8747,
+          2.3646,
+          2.0921,
+          7.1715,
+          0.0194,
+          0.0015,
+          71.7285,
+          21.3823
+        ],
+        "example_lines": [
+          "Lookin' so cold, but she hot like a flame",
+          "Rockin', spinnin', and she's catchin' the groove",
+          "Spin it all around"
+        ],
+        "stem": "singers/singer_5.flac"
+      },
+      {
+        "singer_id": "singer_6",
+        "name": "Lil Phat Stax",
+        "named_by_creator": true,
+        "character_id": "lil-phat-stax",
+        "aliases": [],
+        "persona_ref": null,
+        "beatstorm_ref": null,
+        "cue_line_count": 0,
+        "line_count": 8,
+        "singing_seconds": 16.42,
+        "first_line_at": 118.54,
+        "pitch_median_midi": 83.38,
+        "pitch_range_midi": [
+          82.14,
+          84.36
+        ],
+        "centroid_hz_median": 1062.3,
+        "mean_confidence": 0.782,
+        "voice_centroid": [
+          5.0472,
+          -4.7372,
+          4.4266,
+          -2.4124,
+          1.418,
+          -1.2976,
+          1.6161,
+          -0.1655,
+          0.5,
+          -0.6674,
+          0.2355,
+          -0.3776,
+          2.1457,
+          2.2198,
+          1.6801,
+          1.4755,
+          6.9864,
+          0.0189,
+          0.0017,
+          83.2444,
+          4.212
+        ],
+        "example_lines": [
+          "Booty so fly, yeah, she make a jaw drop",
+          "Mesmerizin' the club when she shakes to the groove",
+          "Gotta have it"
+        ],
+        "stem": "singers/singer_6.flac"
+      },
+      {
+        "singer_id": "singer_7",
+        "name": "Lil Big Mane",
+        "named_by_creator": true,
+        "character_id": "lil-big-mane",
+        "aliases": [],
+        "persona_ref": null,
+        "beatstorm_ref": null,
+        "cue_line_count": 0,
+        "line_count": 5,
+        "singing_seconds": 9.32,
+        "first_line_at": 126.08,
+        "pitch_median_midi": 79.85,
+        "pitch_range_midi": [
+          79.38,
+          83.17
+        ],
+        "centroid_hz_median": 851.1,
+        "mean_confidence": 0.914,
+        "voice_centroid": [
+          6.0879,
+          -5.0037,
+          3.6698,
+          -3.4206,
+          2.013,
+          0.0756,
+          2.2577,
+          0.2398,
+          1.3919,
+          -0.4624,
+          -0.4544,
+          -1.3247,
+          2.0094,
+          2.1695,
+          1.5133,
+          1.4779,
+          6.8022,
+          0.0096,
+          0.0009,
+          80.9232,
+          3.9774
+        ],
+        "example_lines": [
+          "Got me hittin' the top",
+          "I can't look away",
+          "Every move you make"
+        ],
+        "stem": "singers/singer_7.flac"
+      }
+    ],
+    "cast": {
+      "provided": true,
+      "member_count": 7,
+      "cue_lines": 0,
+      "principle": "Creator identity cues win; enrolled voice centroids and pitch match clusters to characters."
+    },
+    "assignments": [
+      {
+        "line_index": 0,
+        "start": 10.52,
+        "end": 13.36,
+        "text": "She built like a fortress, holdin' it down",
+        "singer_id": "singer_1",
+        "character_id": "lil-pro-rappa",
+        "singer_name": "Lil Pro Rappa",
+        "identity_source": "cast_match",
+        "confidence": 0.676
+      },
+      {
+        "line_index": 1,
+        "start": 13.36,
+        "end": 16.26,
+        "text": "Movin' that body like she owns the town",
+        "singer_id": "singer_1",
+        "character_id": "lil-pro-rappa",
+        "singer_name": "Lil Pro Rappa",
+        "identity_source": "cast_match",
+        "confidence": 0.668
+      },
+      {
+        "line_index": 2,
+        "start": 16.26,
+        "end": 19.14,
+        "text": "Booty so smooth, got 'em gather 'round",
+        "singer_id": "singer_2",
+        "character_id": "lil-scapegoat",
+        "singer_name": "Lil scapeGOAT",
+        "identity_source": "cast_match",
+        "confidence": 0.707
+      },
+      {
+        "line_index": 3,
+        "start": 19.14,
+        "end": 22.22,
+        "text": "Respect on the name, wearin' that crown",
+        "singer_id": "singer_1",
+        "character_id": "lil-pro-rappa",
+        "singer_name": "Lil Pro Rappa",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 4,
+        "start": 22.22,
+        "end": 24.76,
+        "text": "She got that back porch with a view for days",
+        "singer_id": "singer_1",
+        "character_id": "lil-pro-rappa",
+        "singer_name": "Lil Pro Rappa",
+        "identity_source": "cast_match",
+        "confidence": 0.963
+      },
+      {
+        "line_index": 5,
+        "start": 24.76,
+        "end": 27.8,
+        "text": "She settin' the pavement, that whole world ablaze",
+        "singer_id": "singer_1",
+        "character_id": "lil-pro-rappa",
+        "singer_name": "Lil Pro Rappa",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 6,
+        "start": 27.8,
+        "end": 30.68,
+        "text": "She got 'em all lost in the hypnotic maze",
+        "singer_id": "singer_1",
+        "character_id": "lil-pro-rappa",
+        "singer_name": "Lil Pro Rappa",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 7,
+        "start": 30.68,
+        "end": 34.72,
+        "text": "She keepin' 'em stuck with a permanent daze",
+        "singer_id": "singer_1",
+        "character_id": "lil-pro-rappa",
+        "singer_name": "Lil Pro Rappa",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 8,
+        "start": 34.86,
+        "end": 38.74,
+        "text": "Booty, booty, booty, booty, booty, booty",
+        "singer_id": "singer_3",
+        "character_id": "lil-bitta-madnezz",
+        "singer_name": "Lil Bitta Madnezz",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 9,
+        "start": 38.74,
+        "end": 40.6,
+        "text": "Shake it all around",
+        "singer_id": "singer_4",
+        "character_id": "lil-lowbrowz",
+        "singer_name": "Lil Lowbrowz",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 10,
+        "start": 40.6,
+        "end": 43.58,
+        "text": "Booty, booty, booty, booty, booty, booty",
+        "singer_id": "singer_3",
+        "character_id": "lil-bitta-madnezz",
+        "singer_name": "Lil Bitta Madnezz",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 11,
+        "start": 43.66,
+        "end": 46.46,
+        "text": "Rockin' to the ground",
+        "singer_id": "singer_4",
+        "character_id": "lil-lowbrowz",
+        "singer_name": "Lil Lowbrowz",
+        "identity_source": "cast_match",
+        "confidence": 0.918
+      },
+      {
+        "line_index": 12,
+        "start": 47.58,
+        "end": 50.92,
+        "text": "Booty, booty, booty, booty, booty, booty",
+        "singer_id": "singer_3",
+        "character_id": "lil-bitta-madnezz",
+        "singer_name": "Lil Bitta Madnezz",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 13,
+        "start": 50.92,
+        "end": 52.7,
+        "text": "Makes the world go round",
+        "singer_id": "singer_4",
+        "character_id": "lil-lowbrowz",
+        "singer_name": "Lil Lowbrowz",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 14,
+        "start": 57.16,
+        "end": 59.84,
+        "text": "Lookin' so cold, but she hot like a flame",
+        "singer_id": "singer_5",
+        "character_id": "lil-adam-bombz",
+        "singer_name": "Lil Adam Bombz",
+        "identity_source": "cast_match",
+        "confidence": 0.493
+      },
+      {
+        "line_index": 15,
+        "start": 59.84,
+        "end": 62.58,
+        "text": "Booty game strong, put the rest to shame",
+        "singer_id": "singer_2",
+        "character_id": "lil-scapegoat",
+        "singer_name": "Lil scapeGOAT",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 16,
+        "start": 62.58,
+        "end": 65.5,
+        "text": "Came for the money, now she own the name",
+        "singer_id": "singer_1",
+        "character_id": "lil-pro-rappa",
+        "singer_name": "Lil Pro Rappa",
+        "identity_source": "cast_match",
+        "confidence": 0.819
+      },
+      {
+        "line_index": 17,
+        "start": 65.5,
+        "end": 68.5,
+        "text": "Takin' over fast, nothin's gonna be the same",
+        "singer_id": "singer_2",
+        "character_id": "lil-scapegoat",
+        "singer_name": "Lil scapeGOAT",
+        "identity_source": "cast_match",
+        "confidence": 0.87
+      },
+      {
+        "line_index": 18,
+        "start": 68.5,
+        "end": 71.34,
+        "text": "Rockin', spinnin', and she's catchin' the groove",
+        "singer_id": "singer_5",
+        "character_id": "lil-adam-bombz",
+        "singer_name": "Lil Adam Bombz",
+        "identity_source": "cast_match",
+        "confidence": 0.506
+      },
+      {
+        "line_index": 19,
+        "start": 71.34,
+        "end": 74.2,
+        "text": "Her contagious energy makes the whole room move",
+        "singer_id": "singer_4",
+        "character_id": "lil-lowbrowz",
+        "singer_name": "Lil Lowbrowz",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 20,
+        "start": 74.2,
+        "end": 76.94,
+        "text": "Stage is set and ready, got us waitin' for more",
+        "singer_id": "singer_4",
+        "character_id": "lil-lowbrowz",
+        "singer_name": "Lil Lowbrowz",
+        "identity_source": "cast_match",
+        "confidence": 0.745
+      },
+      {
+        "line_index": 21,
+        "start": 76.94,
+        "end": 80.1,
+        "text": "She's the one we all came here to adore",
+        "singer_id": "singer_1",
+        "character_id": "lil-pro-rappa",
+        "singer_name": "Lil Pro Rappa",
+        "identity_source": "cast_match",
+        "confidence": 0.707
+      },
+      {
+        "line_index": 22,
+        "start": 80.1,
+        "end": 85.3,
+        "text": "Booty, booty, booty, booty, booty, booty, booty, booty, booty",
+        "singer_id": "singer_3",
+        "character_id": "lil-bitta-madnezz",
+        "singer_name": "Lil Bitta Madnezz",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 23,
+        "start": 85.3,
+        "end": 87.14,
+        "text": "Work it up and down",
+        "singer_id": "singer_4",
+        "character_id": "lil-lowbrowz",
+        "singer_name": "Lil Lowbrowz",
+        "identity_source": "cast_match",
+        "confidence": 0.661
+      },
+      {
+        "line_index": 24,
+        "start": 87.14,
+        "end": 91.12,
+        "text": "Booty, booty, booty, booty, booty, booty, booty",
+        "singer_id": "singer_3",
+        "character_id": "lil-bitta-madnezz",
+        "singer_name": "Lil Bitta Madnezz",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 25,
+        "start": 91.12,
+        "end": 93.54,
+        "text": "Shake it outta bounds",
+        "singer_id": "singer_4",
+        "character_id": "lil-lowbrowz",
+        "singer_name": "Lil Lowbrowz",
+        "identity_source": "cast_match",
+        "confidence": 0.963
+      },
+      {
+        "line_index": 26,
+        "start": 93.84,
+        "end": 97.12,
+        "text": "Booty, booty, booty, booty, booty, booty, booty",
+        "singer_id": "singer_3",
+        "character_id": "lil-bitta-madnezz",
+        "singer_name": "Lil Bitta Madnezz",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 27,
+        "start": 97.12,
+        "end": 98.48,
+        "text": "Spin it all around",
+        "singer_id": "singer_5",
+        "character_id": "lil-adam-bombz",
+        "singer_name": "Lil Adam Bombz",
+        "identity_source": "cast_match",
+        "confidence": 0.739
+      },
+      {
+        "line_index": 28,
+        "start": 98.5,
+        "end": 101.22,
+        "text": "That thang she swingin' is the talk of the nation",
+        "singer_id": "singer_2",
+        "character_id": "lil-scapegoat",
+        "singer_name": "Lil scapeGOAT",
+        "identity_source": "cast_match",
+        "confidence": 0.823
+      },
+      {
+        "line_index": 29,
+        "start": 101.22,
+        "end": 104.14,
+        "text": "Every step she takes makin' seismic vibration",
+        "singer_id": "singer_2",
+        "character_id": "lil-scapegoat",
+        "singer_name": "Lil scapeGOAT",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 30,
+        "start": 104.14,
+        "end": 107.08,
+        "text": "She drop it so low, gotta be a global sensation",
+        "singer_id": "singer_2",
+        "character_id": "lil-scapegoat",
+        "singer_name": "Lil scapeGOAT",
+        "identity_source": "cast_match",
+        "confidence": 0.78
+      },
+      {
+        "line_index": 31,
+        "start": 107.08,
+        "end": 110.0,
+        "text": "She got the whole club in a state of starvation",
+        "singer_id": "singer_5",
+        "character_id": "lil-adam-bombz",
+        "singer_name": "Lil Adam Bombz",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 32,
+        "start": 110.0,
+        "end": 112.88,
+        "text": "Booty in the street, make it pop like a Glock",
+        "singer_id": "singer_2",
+        "character_id": "lil-scapegoat",
+        "singer_name": "Lil scapeGOAT",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 33,
+        "start": 112.88,
+        "end": 115.82,
+        "text": "Bend it low, let it go, got the whole block locked",
+        "singer_id": "singer_2",
+        "character_id": "lil-scapegoat",
+        "singer_name": "Lil scapeGOAT",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 34,
+        "start": 115.82,
+        "end": 118.54,
+        "text": "Shakin' it, breakin' it, she own the whole spot",
+        "singer_id": "singer_2",
+        "character_id": "lil-scapegoat",
+        "singer_name": "Lil scapeGOAT",
+        "identity_source": "cast_match",
+        "confidence": 0.875
+      },
+      {
+        "line_index": 35,
+        "start": 118.54,
+        "end": 121.36,
+        "text": "Booty so fly, yeah, she make a jaw drop",
+        "singer_id": "singer_6",
+        "character_id": "lil-phat-stax",
+        "singer_name": "Lil Phat Stax",
+        "identity_source": "cast_match",
+        "confidence": 0.468
+      },
+      {
+        "line_index": 36,
+        "start": 121.36,
+        "end": 126.08,
+        "text": "Booty, booty, booty, booty, booty, booty, booty, booty",
+        "singer_id": "singer_3",
+        "character_id": "lil-bitta-madnezz",
+        "singer_name": "Lil Bitta Madnezz",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 37,
+        "start": 126.08,
+        "end": 127.88,
+        "text": "Got me hittin' the top",
+        "singer_id": "singer_7",
+        "character_id": "lil-big-mane",
+        "singer_name": "Lil Big Mane",
+        "identity_source": "cast_match",
+        "confidence": 0.809
+      },
+      {
+        "line_index": 38,
+        "start": 127.88,
+        "end": 131.96,
+        "text": "Booty, booty, booty, booty, booty, booty, booty",
+        "singer_id": "singer_3",
+        "character_id": "lil-bitta-madnezz",
+        "singer_name": "Lil Bitta Madnezz",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 39,
+        "start": 131.96,
+        "end": 133.6,
+        "text": "I can't look away",
+        "singer_id": "singer_7",
+        "character_id": "lil-big-mane",
+        "singer_name": "Lil Big Mane",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 40,
+        "start": 133.6,
+        "end": 137.1,
+        "text": "Booty, booty, booty, booty, booty, booty",
+        "singer_id": "singer_3",
+        "character_id": "lil-bitta-madnezz",
+        "singer_name": "Lil Bitta Madnezz",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 41,
+        "start": 138.0,
+        "end": 139.78,
+        "text": "Every move you make",
+        "singer_id": "singer_7",
+        "character_id": "lil-big-mane",
+        "singer_name": "Lil Big Mane",
+        "identity_source": "cast_match",
+        "confidence": 0.852
+      },
+      {
+        "line_index": 42,
+        "start": 144.48,
+        "end": 146.84,
+        "text": "Whippin' them hips like she runnin' the street",
+        "singer_id": "singer_5",
+        "character_id": "lil-adam-bombz",
+        "singer_name": "Lil Adam Bombz",
+        "identity_source": "cast_match",
+        "confidence": 0.825
+      },
+      {
+        "line_index": 43,
+        "start": 146.84,
+        "end": 149.78,
+        "text": "Booty bring the fire, they can't handle the heat",
+        "singer_id": "singer_2",
+        "character_id": "lil-scapegoat",
+        "singer_name": "Lil scapeGOAT",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 44,
+        "start": 149.78,
+        "end": 154.04,
+        "text": "She's outta control, takin' all the seats",
+        "singer_id": "singer_2",
+        "character_id": "lil-scapegoat",
+        "singer_name": "Lil scapeGOAT",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 45,
+        "start": 154.04,
+        "end": 155.83,
+        "text": "A real boss in the dance, ain't gonna be no defeat",
+        "singer_id": "singer_1",
+        "character_id": "lil-pro-rappa",
+        "singer_name": "Lil Pro Rappa",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 46,
+        "start": 155.83,
+        "end": 158.52,
+        "text": "Stackin' that paper, know she put in work",
+        "singer_id": "singer_5",
+        "character_id": "lil-adam-bombz",
+        "singer_name": "Lil Adam Bombz",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 47,
+        "start": 158.52,
+        "end": 161.733,
+        "text": "Booty so good, got 'em shook",
+        "singer_id": "singer_4",
+        "character_id": "lil-lowbrowz",
+        "singer_name": "Lil Lowbrowz",
+        "identity_source": "cast_match",
+        "confidence": 0.765
+      },
+      {
+        "line_index": 48,
+        "start": 161.733,
+        "end": 164.32,
+        "text": "Twerk, twerk, twerk, twerk",
+        "singer_id": "singer_2",
+        "character_id": "lil-scapegoat",
+        "singer_name": "Lil scapeGOAT",
+        "identity_source": "cast_match",
+        "confidence": 0.507
+      },
+      {
+        "line_index": 49,
+        "start": 164.32,
+        "end": 168.22,
+        "text": "Make a man stutter when she put in work, work, work, work, work, work",
+        "singer_id": "singer_5",
+        "character_id": "lil-adam-bombz",
+        "singer_name": "Lil Adam Bombz",
+        "identity_source": "cast_match",
+        "confidence": 0.541
+      },
+      {
+        "line_index": 50,
+        "start": 168.22,
+        "end": 174.04,
+        "text": "Booty, booty, booty, booty, booty, booty, booty, booty, booty",
+        "singer_id": "singer_3",
+        "character_id": "lil-bitta-madnezz",
+        "singer_name": "Lil Bitta Madnezz",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 52,
+        "start": 174.16,
+        "end": 178.44,
+        "text": "Booty, booty, booty, booty, booty, booty, booty, booty, booty",
+        "singer_id": "singer_3",
+        "character_id": "lil-bitta-madnezz",
+        "singer_name": "Lil Bitta Madnezz",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 53,
+        "start": 178.44,
+        "end": 179.42,
+        "text": "Wanna try it",
+        "singer_id": "singer_4",
+        "character_id": "lil-lowbrowz",
+        "singer_name": "Lil Lowbrowz",
+        "identity_source": "cast_match",
+        "confidence": 0.739
+      },
+      {
+        "line_index": 54,
+        "start": 179.5,
+        "end": 184.1,
+        "text": "Booty, booty, booty, booty, booty, booty, booty, booty, booty, booty",
+        "singer_id": "singer_3",
+        "character_id": "lil-bitta-madnezz",
+        "singer_name": "Lil Bitta Madnezz",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 55,
+        "start": 184.1,
+        "end": 185.48,
+        "text": "Can't resist it, got that thang gift-wrapped",
+        "singer_id": "singer_5",
+        "character_id": "lil-adam-bombz",
+        "singer_name": "Lil Adam Bombz",
+        "identity_source": "cast_match",
+        "confidence": 0.882
+      },
+      {
+        "line_index": 56,
+        "start": 185.48,
+        "end": 188.26,
+        "text": "Wearin' the crown on top",
+        "singer_id": "singer_5",
+        "character_id": "lil-adam-bombz",
+        "singer_name": "Lil Adam Bombz",
+        "identity_source": "cast_match",
+        "confidence": 0.595
+      },
+      {
+        "line_index": 57,
+        "start": 188.42,
+        "end": 191.18,
+        "text": "She keep it all movin', ain't never gonna stop",
+        "singer_id": "singer_4",
+        "character_id": "lil-lowbrowz",
+        "singer_name": "Lil Lowbrowz",
+        "identity_source": "cast_match",
+        "confidence": 0.844
+      },
+      {
+        "line_index": 58,
+        "start": 191.32,
+        "end": 193.64,
+        "text": "Catch the whole club with that bubble butt",
+        "singer_id": "singer_4",
+        "character_id": "lil-lowbrowz",
+        "singer_name": "Lil Lowbrowz",
+        "identity_source": "cast_match",
+        "confidence": 0.923
+      },
+      {
+        "line_index": 59,
+        "start": 193.64,
+        "end": 196.76,
+        "text": "Hot in the zone, the main stage like she ownin' the...",
+        "singer_id": "singer_2",
+        "character_id": "lil-scapegoat",
+        "singer_name": "Lil scapeGOAT",
+        "identity_source": "cast_match",
+        "confidence": 0.696
+      },
+      {
+        "line_index": 60,
+        "start": 197.06,
+        "end": 199.74,
+        "text": "All eyes locked on the way that her curves move",
+        "singer_id": "singer_4",
+        "character_id": "lil-lowbrowz",
+        "singer_name": "Lil Lowbrowz",
+        "identity_source": "cast_match",
+        "confidence": 0.86
+      },
+      {
+        "line_index": 61,
+        "start": 199.74,
+        "end": 202.18,
+        "text": "Mesmerizin' the club when she shakes to the groove",
+        "singer_id": "singer_6",
+        "character_id": "lil-phat-stax",
+        "singer_name": "Lil Phat Stax",
+        "identity_source": "cast_match",
+        "confidence": 0.581
+      },
+      {
+        "line_index": 62,
+        "start": 202.18,
+        "end": 205.2,
+        "text": "Her booty is callin' and pullin' everyone in",
+        "singer_id": "singer_4",
+        "character_id": "lil-lowbrowz",
+        "singer_name": "Lil Lowbrowz",
+        "identity_source": "cast_match",
+        "confidence": 0.89
+      },
+      {
+        "line_index": 63,
+        "start": 205.2,
+        "end": 207.927,
+        "text": "She's ready to go, let the games begin",
+        "singer_id": "singer_5",
+        "character_id": "lil-adam-bombz",
+        "singer_name": "Lil Adam Bombz",
+        "identity_source": "cast_match",
+        "confidence": 0.766
+      },
+      {
+        "line_index": 64,
+        "start": 207.927,
+        "end": 213.16,
+        "text": "Booty, booty, booty, booty, booty, booty, booty, booty",
+        "singer_id": "singer_3",
+        "character_id": "lil-bitta-madnezz",
+        "singer_name": "Lil Bitta Madnezz",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 65,
+        "start": 213.16,
+        "end": 214.28,
+        "text": "Gotta grip it",
+        "singer_id": "singer_4",
+        "character_id": "lil-lowbrowz",
+        "singer_name": "Lil Lowbrowz",
+        "identity_source": "cast_match",
+        "confidence": 0.594
+      },
+      {
+        "line_index": 66,
+        "start": 214.42,
+        "end": 219.08,
+        "text": "Booty, booty, booty, booty, booty, booty, booty, booty, booty, booty",
+        "singer_id": "singer_3",
+        "character_id": "lil-bitta-madnezz",
+        "singer_name": "Lil Bitta Madnezz",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 67,
+        "start": 219.08,
+        "end": 220.08,
+        "text": "Gotta have it",
+        "singer_id": "singer_6",
+        "character_id": "lil-phat-stax",
+        "singer_name": "Lil Phat Stax",
+        "identity_source": "cast_match",
+        "confidence": 0.875
+      },
+      {
+        "line_index": 68,
+        "start": 220.08,
+        "end": 224.06,
+        "text": "Booty, booty, booty... (chant)",
+        "singer_id": "singer_3",
+        "character_id": "lil-bitta-madnezz",
+        "singer_name": "Lil Bitta Madnezz",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 69,
+        "start": 224.06,
+        "end": 231.26,
+        "text": "Come grab it",
+        "singer_id": "singer_3",
+        "character_id": "lil-bitta-madnezz",
+        "singer_name": "Lil Bitta Madnezz",
+        "identity_source": "cast_match",
+        "confidence": 0.789
+      },
+      {
+        "line_index": 70,
+        "start": 231.26,
+        "end": 234.72,
+        "text": "She drivin' 'em wild... shakin'...",
+        "singer_id": "singer_5",
+        "character_id": "lil-adam-bombz",
+        "singer_name": "Lil Adam Bombz",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 71,
+        "start": 234.72,
+        "end": 237.68,
+        "text": "She got the whole club lookin' for the main attraction",
+        "singer_id": "singer_2",
+        "character_id": "lil-scapegoat",
+        "singer_name": "Lil scapeGOAT",
+        "identity_source": "cast_match",
+        "confidence": 0.546
+      },
+      {
+        "line_index": 72,
+        "start": 237.68,
+        "end": 240.76,
+        "text": "She makin' big bank moves with a massive transaction",
+        "singer_id": "singer_2",
+        "character_id": "lil-scapegoat",
+        "singer_name": "Lil scapeGOAT",
+        "identity_source": "cast_match",
+        "confidence": 0.849
+      },
+      {
+        "line_index": 73,
+        "start": 240.76,
+        "end": 243.74,
+        "text": "She killin' the whole damn... satisfaction",
+        "singer_id": "singer_6",
+        "character_id": "lil-phat-stax",
+        "singer_name": "Lil Phat Stax",
+        "identity_source": "cast_match",
+        "confidence": 0.627
+      },
+      {
+        "line_index": 74,
+        "start": 243.74,
+        "end": 246.64,
+        "text": "Booty in the street, make it pop like a Glock",
+        "singer_id": "singer_5",
+        "character_id": "lil-adam-bombz",
+        "singer_name": "Lil Adam Bombz",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 75,
+        "start": 246.64,
+        "end": 249.14,
+        "text": "Bend it low, let it go, got the whole block",
+        "singer_id": "singer_5",
+        "character_id": "lil-adam-bombz",
+        "singer_name": "Lil Adam Bombz",
+        "identity_source": "cast_match",
+        "confidence": 0.944
+      },
+      {
+        "line_index": 76,
+        "start": 249.14,
+        "end": 252.24,
+        "text": "Shakin' it, breakin' it, she own the whole spot",
+        "singer_id": "singer_6",
+        "character_id": "lil-phat-stax",
+        "singer_name": "Lil Phat Stax",
+        "identity_source": "cast_match",
+        "confidence": 0.825
+      },
+      {
+        "line_index": 77,
+        "start": 252.24,
+        "end": 255.14,
+        "text": "Booty so fly, yeah, she make jaws drop",
+        "singer_id": "singer_5",
+        "character_id": "lil-adam-bombz",
+        "singer_name": "Lil Adam Bombz",
+        "identity_source": "cast_match",
+        "confidence": 0.904
+      },
+      {
+        "line_index": 78,
+        "start": 255.14,
+        "end": 257.84,
+        "text": "Booty, booty, booty, booty, booty",
+        "singer_id": "singer_3",
+        "character_id": "lil-bitta-madnezz",
+        "singer_name": "Lil Bitta Madnezz",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 79,
+        "start": 257.84,
+        "end": 259.04,
+        "text": "Take my breath away",
+        "singer_id": "singer_6",
+        "character_id": "lil-phat-stax",
+        "singer_name": "Lil Phat Stax",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 80,
+        "start": 259.08,
+        "end": 260.88,
+        "text": "Booty, booty",
+        "singer_id": "singer_7",
+        "character_id": "lil-big-mane",
+        "singer_name": "Lil Big Mane",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 81,
+        "start": 260.88,
+        "end": 262.46,
+        "text": "Got that twerky sway",
+        "singer_id": "singer_6",
+        "character_id": "lil-phat-stax",
+        "singer_name": "Lil Phat Stax",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      },
+      {
+        "line_index": 82,
+        "start": 262.46,
+        "end": 263.66,
+        "text": "Booty, booty",
+        "singer_id": "singer_3",
+        "character_id": "lil-bitta-madnezz",
+        "singer_name": "Lil Bitta Madnezz",
+        "identity_source": "cast_match",
+        "confidence": 0.513
+      },
+      {
+        "line_index": 83,
+        "start": 263.66,
+        "end": 264.96,
+        "text": "Set the night ablaze",
+        "singer_id": "singer_6",
+        "character_id": "lil-phat-stax",
+        "singer_name": "Lil Phat Stax",
+        "identity_source": "cast_match",
+        "confidence": 0.94
+      },
+      {
+        "line_index": 84,
+        "start": 265.08,
+        "end": 267.38,
+        "text": "Booty, booty",
+        "singer_id": "singer_7",
+        "character_id": "lil-big-mane",
+        "singer_name": "Lil Big Mane",
+        "identity_source": "cast_match",
+        "confidence": 0.97
+      }
+    ],
+    "limitations": [
+      "Feature clustering, not neural diarization: similar voices merge, register shifts can split one singer.",
+      "Chorus/gang lines may form their own cluster or attach to the loudest voice.",
+      "Per-singer stems are segment-gated from the vocal stem; overlap and leakage remain.",
+      "Creator naming maps Singer 1..N (first-appearance order) to real identities."
+    ]
+  },
   "limitations": [
     "Dominant pitch is not guaranteed to be the sung melody in a dense polyphonic mix.",
     "Polyphonic notes are harmonic-salience estimates, not neural transcription; octave/harmonic errors and missed quiet inner voices are possible.",
     "Chord and key estimates are probabilistic; inversions, extensions, and borrowed chords may be simplified.",
     "Tempo may be half/double the felt tempo; candidates are included.",
     "Timbre words are translations of spectral measurements, not literal hearing.",
-    "Singer and instrument identity are not inferred in v0.5; stems/lyrics/affect are estimates with stated limits."
+    "Instrument identity is not inferred in v0.6; singer identity is estimated by voice-feature clustering; stems/lyrics/affect are estimates with stated limits."
   ],
   "overview": "overview.png"
 }

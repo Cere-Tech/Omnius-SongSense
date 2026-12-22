@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Omnius SongSense analysis v0.5
+Omnius SongSense analysis v0.6
 
 Turns an audio file into a "listening packet" designed for an AI reader:
   - report.md       human/AI-readable musical narrative and tables
@@ -34,6 +34,7 @@ from affect import affect_timeline, summarize_affect
 from lyrics import (align_supplied, group_lines, parse_supplied_lyrics,
                     summarize as summarize_lyrics, transcribe_words)
 from microdetail import analyze_microdetail
+from singers import analyze_singers
 from polyphony import analyze_polyphony
 from stems import separate_stems
 
@@ -253,6 +254,12 @@ def main() -> int:
                     help="faster-whisper model dir/name for lyrics transcription")
     ap.add_argument("--no-stems", action="store_true")
     ap.add_argument("--no-lyrics", action="store_true")
+    ap.add_argument("--singers", type=int, default=None,
+                    help="expected singer count (default: estimate)")
+    ap.add_argument("--cast", type=Path, default=None,
+                    help="cast JSON with singer identity cues (Beatstorm/Persona)")
+    ap.add_argument("--singer-names", default=None,
+                    help="comma-separated creator names in first-appearance order")
     args = ap.parse_args()
 
     path = args.audio.expanduser()
@@ -528,6 +535,26 @@ def main() -> int:
     micro_summary, micro_tables = analyze_microdetail(
         audio, sr, tempo["bpm"], phase,
         vocal_audio=vocal_audio, lyric_lines=lyrics_lines)
+    singer_names = ([n.strip() for n in args.singer_names.split(",") if n.strip()]
+                    if args.singer_names else None)
+    cast = None
+    if args.cast and args.cast.exists():
+        cast = json.loads(args.cast.read_text(encoding="utf-8"))
+    singers_summary, singer_assignments = analyze_singers(
+        vocal_audio, sr, lyrics_lines,
+        pitch_rows=micro_tables["pitch_contour"],
+        expected_singers=args.singers, singer_names=singer_names,
+        out_dir=out, cast=cast)
+    if singers_summary.get("available"):
+        by_line = {a["line_index"]: a for a in singer_assignments}
+        for i, line in enumerate(lyrics_lines):
+            if i in by_line:
+                line["singer_id"] = by_line[i]["singer_id"]
+                line["singer_confidence"] = by_line[i]["confidence"]
+                line["character_id"] = by_line[i].get("character_id")
+                line["singer_name"] = by_line[i].get("singer_name")
+        (out / "singers.json").write_text(
+            json.dumps(singers_summary, indent=2), encoding="utf-8")
 
     global_chroma = np.mean(chroma_norm, axis=0)
     keys = key_estimate(global_chroma)
@@ -541,7 +568,7 @@ def main() -> int:
 
     sha = hashlib.sha256(path.read_bytes()).hexdigest()
     analysis = {
-        "format": "omnius-songsense-packet", "version": "0.5",
+        "format": "omnius-songsense-packet", "version": "0.6",
         "title": title, "tagline": "Made by AI, at the request of humans, for AI.",
         "source_file": str(path), "sha256": sha,
         "probe": probe(path),
@@ -583,13 +610,14 @@ def main() -> int:
         "lyric_lines": lyrics_lines,
         "affect": affect_summary,
         "microdetail": micro_summary,
+        "singers": singers_summary,
         "limitations": [
             "Dominant pitch is not guaranteed to be the sung melody in a dense polyphonic mix.",
             "Polyphonic notes are harmonic-salience estimates, not neural transcription; octave/harmonic errors and missed quiet inner voices are possible.",
             "Chord and key estimates are probabilistic; inversions, extensions, and borrowed chords may be simplified.",
             "Tempo may be half/double the felt tempo; candidates are included.",
             "Timbre words are translations of spectral measurements, not literal hearing.",
-            "Singer and instrument identity are not inferred in v0.5; stems/lyrics/affect are estimates with stated limits.",
+            "Instrument identity is not inferred in v0.6; singer identity is estimated by voice-feature clustering; stems/lyrics/affect are estimates with stated limits.",
         ],
     }
 
@@ -834,6 +862,18 @@ def main() -> int:
                      f"roughness AM ratio {voc.get('roughness_am_ratio_20_80hz')} "
                      "(proxies, not proven breaths/growls).")
     lines.append("")
+    if singers_summary.get("available"):
+        lines.append("## Singers\n")
+        lines.append(f"Estimated **{singers_summary['singer_count']} singer(s)** "
+                     f"(silhouette {singers_summary['silhouette']}), "
+                     f"{singers_summary['lines_assigned']}/{singers_summary['lines_total']} lines assigned. "
+                     "Profiles in `singers.json`, per-singer stems in `singers/`.")
+        for singer in singers_summary["singers"]:
+            lines.append(f"- **{singer['name']}** ({singer['singer_id']}): "
+                         f"{singer['line_count']} lines, {singer['singing_seconds']}s, "
+                         f"pitch median MIDI {singer['pitch_median_midi']}, "
+                         f"confidence {singer['mean_confidence']}")
+        lines.append("")
     lines.append("## Notable moments\n")
     for name, item in g["notable_moments"].items():
         lines.append(f"- {name.replace('_', ' ')}: **{fmt_time(item['time'])}** — {item}")

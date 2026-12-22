@@ -23,7 +23,7 @@ A rendering is a translation. It must not launder uncertainty into certainty.
 
 ## Canonical layers
 
-Implemented in v0.5:
+Implemented in v0.6:
 
 - **Signal:** duration, peak/RMS, crest factor, silence, frequency-band balance
 - **Rhythm:** tempo candidates, beat phase, onset strength
@@ -55,6 +55,9 @@ Implemented in v0.5:
   (swells/drops/silence-then-impact/pumping), stereo movement, reverb
   RT60 proxy, texture events (risers/crackle/hiss), vocal breath/roughness
   proxies — CSV timelines plus events, confidence preserved
+- **Singer identity:** per-line voice-feature clustering (MFCC timbre,
+  pitch register, tilt) into singer profiles with confidence, creator
+  naming, per-singer segment-gated stems in `singers/`, `singers.json`
 - **Visual score:** waveform, spectrogram, chromagram, energy/brightness
 
 Planned layers:
