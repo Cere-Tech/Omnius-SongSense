@@ -165,3 +165,17 @@ ids), and `songsense_server.py`, a stdlib HTTP prototype
 - Rights by default: reference audio by hash; share packets by choice
 - Open source, portable plain formats, forks welcome — get the fork out
 - *Made by AI, at the request of humans, for AI.*
+
+## For Emberstorm banners (filed 2026-12-23, Chris's ask)
+
+Full list: `~/workspace/goals/omnius-emberstorm-exploration/files/songsense-for-banners-v1.md`
+- Tier 1: accent events (exact onsets+strength) beside 0.5s light rows;
+  per-stem energy channels in light layer; beat grid + downbeats
+  (Ember an eighth-note late); continuous pitch height for melody
+  walk; named sections as mood-shift triggers.
+- Tier 2: banner mini-packet profile (<30 KB) via capability
+  negotiation; LUFS/true-peak; singer-color cues exported;
+  lyric-line timing; per-track color palette.
+- Tier 3: precomputed flash-safety verdict; rights/AI/explicit
+  badges; sync anchors (analysis version, canonical t=0);
+  confidence on light rows; chunked/streamable mini-packet.
