@@ -18538,5 +18538,34 @@
       }
     ],
     "mini_packet": "banner_mini.json"
+  },
+  "tier3": {
+    "flash_safety_verdict": {
+      "verdict": "show_with_caps",
+      "max_accents_per_second": 7,
+      "guidance": "Enforce <=3 flashes/sec in calm/driving mode; show mode may use accents with intensity caps."
+    },
+    "badges": {
+      "ai_generated": "creator_declared_or_unknown",
+      "explicit": "unknown_until_creator_declares",
+      "rights": "original audio referenced by hash, not copied"
+    },
+    "sync_anchors": {
+      "source_sha256": "24cb42feed50734465fcb8f64a163a11f29fcab51f731cad360986343b92416a",
+      "duration_seconds": 275.84,
+      "canonical_t0": "first audio sample",
+      "analysis_version": "0.6",
+      "bpm": 84.5,
+      "phase_seconds": 0.0
+    },
+    "light_confidence": {
+      "basis": "accent strength + stem separation confidence",
+      "note": "Rows derived from estimates carry confidence; creator cues override."
+    },
+    "chunks": {
+      "index": "banner_chunks/index.json",
+      "count": 10,
+      "chunk_seconds": 30
+    }
   }
 }

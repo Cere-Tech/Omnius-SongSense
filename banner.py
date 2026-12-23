@@ -126,6 +126,7 @@ def write_banner(packet_dir: Path) -> dict:
                        "singer_colors": mini["singer_colors"],
                        "lyric_lines": mini["lyric_lines"],
                        "mini_packet": "banner_mini.json"}
+    banner["tier3"] = build_tier3(packet_dir, banner, mini)
     (packet_dir / "banner.json").write_text(json.dumps(banner, indent=2))
     (packet_dir / "banner_mini.json").write_text(
         json.dumps(mini, separators=(",", ":")))
@@ -214,6 +215,75 @@ def build_mini(packet_dir: Path, banner: dict) -> dict:
     }
     return mini
 
+
+
+def build_tier3(packet_dir: Path, banner: dict, mini: dict) -> dict:
+    accents = banner["accents"]
+    times = [a["t"] for a in accents]
+    max_per_second = 0
+    for t in times:
+        count = sum(1 for x in times if t <= x < t + 1.0)
+        max_per_second = max(max_per_second, count)
+    verdict = ("calm_safe" if max_per_second <= 3 else
+               "show_with_caps" if max_per_second <= 8 else
+               "requires_rate_cap")
+    analysis = json.loads((packet_dir / "analysis.json").read_text())
+    # Chunked mini-packet for joining mid-song: 30s slices.
+    chunk_dir = packet_dir / "banner_chunks"
+    chunk_dir.mkdir(exist_ok=True)
+    duration = banner["duration_seconds"]
+    chunks = []
+    start = 0.0
+    index = 0
+    while start < duration:
+        end = min(duration, start + 30.0)
+        chunk = {
+            "index": index, "start": start, "end": end,
+            "accents": [a for a in mini["accents"] if start <= a[0] < end],
+            "downbeats": [d for d in mini["downbeats"] if start <= d < end],
+            "pitch_height": [p for p in mini["pitch_height"]
+                             if start <= p[0] < end],
+            "lyric_lines": [l for l in mini["lyric_lines"]
+                            if start <= l["t"] < end],
+            "stem_energy_1s": {
+                stem: values[int(start):int(end)]
+                for stem, values in mini["stem_energy_1s"].items()},
+        }
+        name = f"chunk_{index:03d}.json"
+        (chunk_dir / name).write_text(json.dumps(chunk, separators=(",", ":")))
+        chunks.append({"file": f"banner_chunks/{name}",
+                       "start": start, "end": end})
+        start, index = end, index + 1
+    (chunk_dir / "index.json").write_text(json.dumps(
+        {"chunk_seconds": 30, "chunks": chunks}, indent=2))
+    return {
+        "flash_safety_verdict": {
+            "verdict": verdict,
+            "max_accents_per_second": max_per_second,
+            "guidance": "Enforce <=3 flashes/sec in calm/driving mode; "
+                        "show mode may use accents with intensity caps.",
+        },
+        "badges": {
+            "ai_generated": "creator_declared_or_unknown",
+            "explicit": "unknown_until_creator_declares",
+            "rights": "original audio referenced by hash, not copied",
+        },
+        "sync_anchors": {
+            "source_sha256": analysis.get("sha256"),
+            "duration_seconds": duration,
+            "canonical_t0": "first audio sample",
+            "analysis_version": analysis.get("version"),
+            "bpm": banner["beat_grid"]["bpm"],
+            "phase_seconds": banner["beat_grid"]["phase_seconds"],
+        },
+        "light_confidence": {
+            "basis": "accent strength + stem separation confidence",
+            "note": "Rows derived from estimates carry confidence; "
+                    "creator cues override.",
+        },
+        "chunks": {"index": "banner_chunks/index.json",
+                   "count": len(chunks), "chunk_seconds": 30},
+    }
 
 if __name__ == "__main__":
     import argparse
