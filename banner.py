@@ -127,6 +127,7 @@ def write_banner(packet_dir: Path) -> dict:
                        "lyric_lines": mini["lyric_lines"],
                        "mini_packet": "banner_mini.json"}
     banner["tier3"] = build_tier3(packet_dir, banner, mini)
+    banner["lyrics_display"] = build_lyrics_display(packet_dir)
     (packet_dir / "banner.json").write_text(json.dumps(banner, indent=2))
     (packet_dir / "banner_mini.json").write_text(
         json.dumps(mini, separators=(",", ":")))
@@ -284,6 +285,46 @@ def build_tier3(packet_dir: Path, banner: dict, mini: dict) -> dict:
         "chunks": {"index": "banner_chunks/index.json",
                    "count": len(chunks), "chunk_seconds": 30},
     }
+
+
+def build_lyrics_display(packet_dir: Path) -> dict:
+    """Real-time lyric toggles for banners: off / line / word / karaoke."""
+    lyrics_path = packet_dir / "lyrics.json"
+    lines, words = [], []
+    if lyrics_path.exists():
+        data = json.loads(lyrics_path.read_text())
+        lines = [{"t": round(l["start"], 2), "end": round(l["end"], 2),
+                  "text": l.get("text", ""),
+                  "singer": l.get("singer_name") or l.get("singer_id")}
+                 for l in data.get("lines", [])]
+        words = [{"t": round(w["start"], 2), "end": round(w["end"], 2),
+                  "word": w.get("word", w.get("text", "")),
+                  "confidence": w.get("confidence")}
+                 for w in data.get("words", [])]
+    display = {
+        "format": "omnius-lyrics-display", "version": "0.1",
+        "modes": {
+            "off": "no lyrics (default while driving)",
+            "line": "current line, large glanceable text",
+            "word": "current line with sung-word highlight",
+            "karaoke": "line + next line preview + progress sweep",
+        },
+        "default_mode": "line",
+        "driving_policy": {
+            "while_moving": "off or line only, large text, no scrolling",
+            "parked_or_passenger": "all modes",
+            "note": "Listener toggle in banner settings; station owner "
+                    "sets the ceiling, listener sets the choice.",
+        },
+        "lines": lines, "words": words,
+        "word_timing_source": "creator-aligned or transcription estimate; "
+                              "confidence travels with words",
+    }
+    (packet_dir / "lyrics_display.json").write_text(
+        json.dumps(display, separators=(",", ":")))
+    return {"file": "lyrics_display.json", "modes": list(display["modes"]),
+            "lines": len(lines), "words": len(words),
+            "driving_policy": display["driving_policy"]}
 
 if __name__ == "__main__":
     import argparse
