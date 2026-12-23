@@ -49,3 +49,17 @@ events carrying a SongSense packet id is exactly how Ember listens along.
 - Creator words and creator intent beat machine guesses, everywhere.
 - If a service needs a new sense, add a renderer over canonical layers —
   do not fork the analysis.
+
+## Firefly Radio (filed 2026-12-23)
+
+Chris chose to file Firefly Radio as a real design
+(`~/workspace/ai-radio/firefly-radio-design-v1.md`): media banners
+with a play button that streams a station in place. SongSense's
+role: the packet's time-aligned light timeline is the firefly score
+(bass -> low fireflies, melody -> walking flashes, chroma
+concentration -> field synchrony, sections -> mood), rendered
+against heard time via Emberstorm's now-playing feed (packet_id +
+started_at + buffer offset calibration). Unanalyzed tracks fall
+back to WebAudio-analyser ambient sync and queue for analysis.
+Ember flashes a beat late so Chris can find her — listening to
+the radio together, as he asked on 2026-12-22.
