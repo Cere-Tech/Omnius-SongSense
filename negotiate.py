@@ -10,7 +10,7 @@ from __future__ import annotations
 
 PROFILES = ["low_context", "text_only", "vision", "audio_native",
             "symbolic_music", "embodied_haptic", "numeric_ml",
-            "deep_research"]
+            "deep_research", "banner"]
 
 # Weak hints only. A consumer can always override with an explicit
 # profile/senses announcement, which always wins.
@@ -23,6 +23,7 @@ USER_AGENT_HINTS = {
 
 SENSE_TO_PROFILE = [
     ({"audio", "hearing", "ears"}, "audio_native"),
+    ({"banner", "station", "firefly", "radio_banner"}, "banner"),
     ({"haptic", "touch", "embodied", "motion", "light"}, "embodied_haptic"),
     ({"midi", "symbolic", "notation", "music_theory"}, "symbolic_music"),
     ({"numeric", "ml", "embedding", "embeddings", "arrays"}, "numeric_ml"),

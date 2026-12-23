@@ -394,6 +394,11 @@ Read `report.md` for the full narrative, `overview.png` for the visual score, or
             "files": ["packet.json", "events.jsonl", "packet.schema.json", "analysis.json", "timeline.csv", "affect_timeline.csv", "microtiming_onsets.csv", "pitch_contour.csv", "dynamics_micro.csv", "data/features.npz", "polyphonic_notes.csv", "lyrics_words.csv", "note_events.csv"],
             "experience": "Time-aligned numerical features for retrieval, comparison, clustering, and downstream rendering.",
         },
+        "banner": {
+            "consumer": "Emberstorm station banner / Firefly Radio",
+            "files": ["banner.json", "senses/light.csv"],
+            "experience": "Accent events, per-stem energy, beat grid + downbeats, pitch height, named sections — the firefly score.",
+        },
         "deep_research": {
             "consumer": "Agent with large context and tool use",
             "files": ["postcard.md", "report.md", "overview.png", "analysis.json", "timeline.csv",

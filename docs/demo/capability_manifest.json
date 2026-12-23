@@ -112,6 +112,14 @@
       ],
       "experience": "Time-aligned numerical features for retrieval, comparison, clustering, and downstream rendering."
     },
+    "banner": {
+      "consumer": "Emberstorm station banner / Firefly Radio",
+      "files": [
+        "banner.json",
+        "senses/light.csv"
+      ],
+      "experience": "Accent events, per-stem energy, beat grid + downbeats, pitch height, named sections \u2014 the firefly score."
+    },
     "deep_research": {
       "consumer": "Agent with large context and tool use",
       "files": [
@@ -154,7 +162,11 @@
     },
     {
       "path": "analysis.json",
-      "bytes": 1114557
+      "bytes": 1114316
+    },
+    {
+      "path": "banner.json",
+      "bytes": 273693
     },
     {
       "path": "data/features.npz",
@@ -169,8 +181,20 @@
       "bytes": 372194
     },
     {
+      "path": "lighting/cues.csv",
+      "bytes": 11211
+    },
+    {
+      "path": "lighting/cues.json",
+      "bytes": 44626
+    },
+    {
+      "path": "lighting/wled.json",
+      "bytes": 27390
+    },
+    {
       "path": "lyrics.json",
-      "bytes": 110146
+      "bytes": 109922
     },
     {
       "path": "lyrics.lrc",
@@ -202,7 +226,7 @@
     },
     {
       "path": "packet.json",
-      "bytes": 109200
+      "bytes": 108955
     },
     {
       "path": "packet.schema.json",
@@ -218,7 +242,7 @@
     },
     {
       "path": "postcard.md",
-      "bytes": 1116
+      "bytes": 1112
     },
     {
       "path": "report.md",
@@ -242,35 +266,35 @@
     },
     {
       "path": "singers/singer_1.flac",
-      "bytes": 1287809
-    },
-    {
-      "path": "singers/singer_2.flac",
       "bytes": 1873381
     },
     {
-      "path": "singers/singer_3.flac",
+      "path": "singers/singer_2.flac",
       "bytes": 3472968
     },
     {
-      "path": "singers/singer_4.flac",
+      "path": "singers/singer_3.flac",
       "bytes": 1438961
     },
     {
-      "path": "singers/singer_5.flac",
+      "path": "singers/singer_4.flac",
       "bytes": 1662226
     },
     {
-      "path": "singers/singer_6.flac",
+      "path": "singers/singer_5.flac",
       "bytes": 726353
     },
     {
-      "path": "singers/singer_7.flac",
+      "path": "singers/singer_6.flac",
       "bytes": 471810
     },
     {
+      "path": "singers/singer_7.flac",
+      "bytes": 1287809
+    },
+    {
       "path": "singers.json",
-      "bytes": 34545
+      "bytes": 34308
     },
     {
       "path": "stems/bass.flac",
