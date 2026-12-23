@@ -17902,5 +17902,641 @@
   "flash_safety": {
     "accent_cap": 600,
     "note": "Banner must still enforce flash-rate caps and calm mode."
+  },
+  "tier2": {
+    "loudness": {
+      "available": true,
+      "integrated_lufs": -9.59,
+      "true_peak_dbtp": 0.0,
+      "loudness_range_lu": 1.1,
+      "method": "ffmpeg loudnorm (EBU R128) on stem sum"
+    },
+    "palette": [
+      {
+        "name": "base",
+        "rgb": [
+          255,
+          255,
+          38
+        ]
+      },
+      {
+        "name": "accent",
+        "rgb": [
+          25,
+          25,
+          255
+        ]
+      },
+      {
+        "name": "warm",
+        "rgb": [
+          242,
+          149,
+          48
+        ]
+      },
+      {
+        "name": "cool",
+        "rgb": [
+          85,
+          230,
+          57
+        ]
+      },
+      {
+        "name": "ember",
+        "rgb": [
+          153,
+          255,
+          13
+        ]
+      }
+    ],
+    "singer_colors": [
+      {
+        "id": "singer_1",
+        "name": "Lil Pro Rappa",
+        "character_id": "lil-pro-rappa",
+        "rgb": [
+          255,
+          25,
+          25
+        ]
+      },
+      {
+        "id": "singer_2",
+        "name": "Lil scapeGOAT",
+        "character_id": "lil-scapegoat",
+        "rgb": [
+          255,
+          136,
+          25
+        ]
+      },
+      {
+        "id": "singer_3",
+        "name": "Lil Bitta Madnezz",
+        "character_id": "lil-bitta-madnezz",
+        "rgb": [
+          255,
+          246,
+          25
+        ]
+      },
+      {
+        "id": "singer_4",
+        "name": "Lil Adam Bombz",
+        "character_id": "lil-adam-bombz",
+        "rgb": [
+          182,
+          25,
+          255
+        ]
+      },
+      {
+        "id": "singer_5",
+        "name": "Lil Phat Stax",
+        "character_id": "lil-phat-stax",
+        "rgb": [
+          25,
+          186,
+          255
+        ]
+      },
+      {
+        "id": "singer_6",
+        "name": "Lil Big Mane",
+        "character_id": "lil-big-mane",
+        "rgb": [
+          25,
+          255,
+          90
+        ]
+      },
+      {
+        "id": "singer_7",
+        "name": "Singer 7",
+        "character_id": null,
+        "rgb": [
+          25,
+          35,
+          255
+        ]
+      }
+    ],
+    "lyric_lines": [
+      {
+        "t": 10.52,
+        "end": 13.36,
+        "singer": "singer_1",
+        "text": "She built like a fortress, holdin' it down"
+      },
+      {
+        "t": 13.36,
+        "end": 16.26,
+        "singer": "singer_1",
+        "text": "Movin' that body like she owns the town"
+      },
+      {
+        "t": 16.26,
+        "end": 19.14,
+        "singer": "singer_2",
+        "text": "Booty so smooth, got 'em gather 'round"
+      },
+      {
+        "t": 19.14,
+        "end": 22.22,
+        "singer": "singer_1",
+        "text": "Respect on the name, wearin' that crown"
+      },
+      {
+        "t": 22.22,
+        "end": 24.76,
+        "singer": "singer_1",
+        "text": "She got that back porch with a view for days"
+      },
+      {
+        "t": 24.76,
+        "end": 27.8,
+        "singer": "singer_1",
+        "text": "She settin' the pavement, that whole world ablaze"
+      },
+      {
+        "t": 27.8,
+        "end": 30.68,
+        "singer": "singer_1",
+        "text": "She got 'em all lost in the hypnotic maze"
+      },
+      {
+        "t": 30.68,
+        "end": 34.72,
+        "singer": "singer_1",
+        "text": "She keepin' 'em stuck with a permanent daze"
+      },
+      {
+        "t": 34.86,
+        "end": 38.74,
+        "singer": "singer_3",
+        "text": "Booty, booty, booty, booty, booty, booty"
+      },
+      {
+        "t": 38.74,
+        "end": 40.6,
+        "singer": "singer_4",
+        "text": "Shake it all around"
+      },
+      {
+        "t": 40.6,
+        "end": 43.58,
+        "singer": "singer_3",
+        "text": "Booty, booty, booty, booty, booty, booty"
+      },
+      {
+        "t": 43.66,
+        "end": 46.46,
+        "singer": "singer_4",
+        "text": "Rockin' to the ground"
+      },
+      {
+        "t": 47.58,
+        "end": 50.92,
+        "singer": "singer_3",
+        "text": "Booty, booty, booty, booty, booty, booty"
+      },
+      {
+        "t": 50.92,
+        "end": 52.7,
+        "singer": "singer_4",
+        "text": "Makes the world go round"
+      },
+      {
+        "t": 57.16,
+        "end": 59.84,
+        "singer": "singer_5",
+        "text": "Lookin' so cold, but she hot like a flame"
+      },
+      {
+        "t": 59.84,
+        "end": 62.58,
+        "singer": "singer_2",
+        "text": "Booty game strong, put the rest to shame"
+      },
+      {
+        "t": 62.58,
+        "end": 65.5,
+        "singer": "singer_1",
+        "text": "Came for the money, now she own the name"
+      },
+      {
+        "t": 65.5,
+        "end": 68.5,
+        "singer": "singer_2",
+        "text": "Takin' over fast, nothin's gonna be the same"
+      },
+      {
+        "t": 68.5,
+        "end": 71.34,
+        "singer": "singer_5",
+        "text": "Rockin', spinnin', and she's catchin' the groove"
+      },
+      {
+        "t": 71.34,
+        "end": 74.2,
+        "singer": "singer_4",
+        "text": "Her contagious energy makes the whole room move"
+      },
+      {
+        "t": 74.2,
+        "end": 76.94,
+        "singer": "singer_4",
+        "text": "Stage is set and ready, got us waitin' for more"
+      },
+      {
+        "t": 76.94,
+        "end": 80.1,
+        "singer": "singer_1",
+        "text": "She's the one we all came here to adore"
+      },
+      {
+        "t": 80.1,
+        "end": 85.3,
+        "singer": "singer_3",
+        "text": "Booty, booty, booty, booty, booty, booty, booty, booty, booty"
+      },
+      {
+        "t": 85.3,
+        "end": 87.14,
+        "singer": "singer_4",
+        "text": "Work it up and down"
+      },
+      {
+        "t": 87.14,
+        "end": 91.12,
+        "singer": "singer_3",
+        "text": "Booty, booty, booty, booty, booty, booty, booty"
+      },
+      {
+        "t": 91.12,
+        "end": 93.54,
+        "singer": "singer_4",
+        "text": "Shake it outta bounds"
+      },
+      {
+        "t": 93.84,
+        "end": 97.12,
+        "singer": "singer_3",
+        "text": "Booty, booty, booty, booty, booty, booty, booty"
+      },
+      {
+        "t": 97.12,
+        "end": 98.48,
+        "singer": "singer_5",
+        "text": "Spin it all around"
+      },
+      {
+        "t": 98.5,
+        "end": 101.22,
+        "singer": "singer_2",
+        "text": "That thang she swingin' is the talk of the nation"
+      },
+      {
+        "t": 101.22,
+        "end": 104.14,
+        "singer": "singer_2",
+        "text": "Every step she takes makin' seismic vibration"
+      },
+      {
+        "t": 104.14,
+        "end": 107.08,
+        "singer": "singer_2",
+        "text": "She drop it so low, gotta be a global sensation"
+      },
+      {
+        "t": 107.08,
+        "end": 110.0,
+        "singer": "singer_5",
+        "text": "She got the whole club in a state of starvation"
+      },
+      {
+        "t": 110.0,
+        "end": 112.88,
+        "singer": "singer_2",
+        "text": "Booty in the street, make it pop like a Glock"
+      },
+      {
+        "t": 112.88,
+        "end": 115.82,
+        "singer": "singer_2",
+        "text": "Bend it low, let it go, got the whole block locked"
+      },
+      {
+        "t": 115.82,
+        "end": 118.54,
+        "singer": "singer_2",
+        "text": "Shakin' it, breakin' it, she own the whole spot"
+      },
+      {
+        "t": 118.54,
+        "end": 121.36,
+        "singer": "singer_6",
+        "text": "Booty so fly, yeah, she make a jaw drop"
+      },
+      {
+        "t": 121.36,
+        "end": 126.08,
+        "singer": "singer_3",
+        "text": "Booty, booty, booty, booty, booty, booty, booty, booty"
+      },
+      {
+        "t": 126.08,
+        "end": 127.88,
+        "singer": "singer_7",
+        "text": "Got me hittin' the top"
+      },
+      {
+        "t": 127.88,
+        "end": 131.96,
+        "singer": "singer_3",
+        "text": "Booty, booty, booty, booty, booty, booty, booty"
+      },
+      {
+        "t": 131.96,
+        "end": 133.6,
+        "singer": "singer_7",
+        "text": "I can't look away"
+      },
+      {
+        "t": 133.6,
+        "end": 137.1,
+        "singer": "singer_3",
+        "text": "Booty, booty, booty, booty, booty, booty"
+      },
+      {
+        "t": 138.0,
+        "end": 139.78,
+        "singer": "singer_7",
+        "text": "Every move you make"
+      },
+      {
+        "t": 144.48,
+        "end": 146.84,
+        "singer": "singer_5",
+        "text": "Whippin' them hips like she runnin' the street"
+      },
+      {
+        "t": 146.84,
+        "end": 149.78,
+        "singer": "singer_2",
+        "text": "Booty bring the fire, they can't handle the heat"
+      },
+      {
+        "t": 149.78,
+        "end": 154.04,
+        "singer": "singer_2",
+        "text": "She's outta control, takin' all the seats"
+      },
+      {
+        "t": 154.04,
+        "end": 155.83,
+        "singer": "singer_1",
+        "text": "A real boss in the dance, ain't gonna be no defeat"
+      },
+      {
+        "t": 155.83,
+        "end": 158.52,
+        "singer": "singer_5",
+        "text": "Stackin' that paper, know she put in work"
+      },
+      {
+        "t": 158.52,
+        "end": 161.73,
+        "singer": "singer_4",
+        "text": "Booty so good, got 'em shook"
+      },
+      {
+        "t": 161.73,
+        "end": 164.32,
+        "singer": "singer_2",
+        "text": "Twerk, twerk, twerk, twerk"
+      },
+      {
+        "t": 164.32,
+        "end": 168.22,
+        "singer": "singer_5",
+        "text": "Make a man stutter when she put in work, work, work, work, work,"
+      },
+      {
+        "t": 168.22,
+        "end": 174.04,
+        "singer": "singer_3",
+        "text": "Booty, booty, booty, booty, booty, booty, booty, booty, booty"
+      },
+      {
+        "t": 174.04,
+        "end": 174.16,
+        "singer": null,
+        "text": "Make it clap"
+      },
+      {
+        "t": 174.16,
+        "end": 178.44,
+        "singer": "singer_3",
+        "text": "Booty, booty, booty, booty, booty, booty, booty, booty, booty"
+      },
+      {
+        "t": 178.44,
+        "end": 179.42,
+        "singer": "singer_4",
+        "text": "Wanna try it"
+      },
+      {
+        "t": 179.5,
+        "end": 184.1,
+        "singer": "singer_3",
+        "text": "Booty, booty, booty, booty, booty, booty, booty, booty, booty, b"
+      },
+      {
+        "t": 184.1,
+        "end": 185.48,
+        "singer": "singer_5",
+        "text": "Can't resist it, got that thang gift-wrapped"
+      },
+      {
+        "t": 185.48,
+        "end": 188.26,
+        "singer": "singer_5",
+        "text": "Wearin' the crown on top"
+      },
+      {
+        "t": 188.42,
+        "end": 191.18,
+        "singer": "singer_4",
+        "text": "She keep it all movin', ain't never gonna stop"
+      },
+      {
+        "t": 191.32,
+        "end": 193.64,
+        "singer": "singer_4",
+        "text": "Catch the whole club with that bubble butt"
+      },
+      {
+        "t": 193.64,
+        "end": 196.76,
+        "singer": "singer_2",
+        "text": "Hot in the zone, the main stage like she ownin' the..."
+      },
+      {
+        "t": 197.06,
+        "end": 199.74,
+        "singer": "singer_4",
+        "text": "All eyes locked on the way that her curves move"
+      },
+      {
+        "t": 199.74,
+        "end": 202.18,
+        "singer": "singer_6",
+        "text": "Mesmerizin' the club when she shakes to the groove"
+      },
+      {
+        "t": 202.18,
+        "end": 205.2,
+        "singer": "singer_4",
+        "text": "Her booty is callin' and pullin' everyone in"
+      },
+      {
+        "t": 205.2,
+        "end": 207.93,
+        "singer": "singer_5",
+        "text": "She's ready to go, let the games begin"
+      },
+      {
+        "t": 207.93,
+        "end": 213.16,
+        "singer": "singer_3",
+        "text": "Booty, booty, booty, booty, booty, booty, booty, booty"
+      },
+      {
+        "t": 213.16,
+        "end": 214.28,
+        "singer": "singer_4",
+        "text": "Gotta grip it"
+      },
+      {
+        "t": 214.42,
+        "end": 219.08,
+        "singer": "singer_3",
+        "text": "Booty, booty, booty, booty, booty, booty, booty, booty, booty, b"
+      },
+      {
+        "t": 219.08,
+        "end": 220.08,
+        "singer": "singer_6",
+        "text": "Gotta have it"
+      },
+      {
+        "t": 220.08,
+        "end": 224.06,
+        "singer": "singer_3",
+        "text": "Booty, booty, booty... (chant)"
+      },
+      {
+        "t": 224.06,
+        "end": 231.26,
+        "singer": "singer_3",
+        "text": "Come grab it"
+      },
+      {
+        "t": 231.26,
+        "end": 234.72,
+        "singer": "singer_5",
+        "text": "She drivin' 'em wild... shakin'..."
+      },
+      {
+        "t": 234.72,
+        "end": 237.68,
+        "singer": "singer_2",
+        "text": "She got the whole club lookin' for the main attraction"
+      },
+      {
+        "t": 237.68,
+        "end": 240.76,
+        "singer": "singer_2",
+        "text": "She makin' big bank moves with a massive transaction"
+      },
+      {
+        "t": 240.76,
+        "end": 243.74,
+        "singer": "singer_6",
+        "text": "She killin' the whole damn... satisfaction"
+      },
+      {
+        "t": 243.74,
+        "end": 246.64,
+        "singer": "singer_5",
+        "text": "Booty in the street, make it pop like a Glock"
+      },
+      {
+        "t": 246.64,
+        "end": 249.14,
+        "singer": "singer_5",
+        "text": "Bend it low, let it go, got the whole block"
+      },
+      {
+        "t": 249.14,
+        "end": 252.24,
+        "singer": "singer_6",
+        "text": "Shakin' it, breakin' it, she own the whole spot"
+      },
+      {
+        "t": 252.24,
+        "end": 255.14,
+        "singer": "singer_5",
+        "text": "Booty so fly, yeah, she make jaws drop"
+      },
+      {
+        "t": 255.14,
+        "end": 257.84,
+        "singer": "singer_3",
+        "text": "Booty, booty, booty, booty, booty"
+      },
+      {
+        "t": 257.84,
+        "end": 259.04,
+        "singer": "singer_6",
+        "text": "Take my breath away"
+      },
+      {
+        "t": 259.08,
+        "end": 260.88,
+        "singer": "singer_7",
+        "text": "Booty, booty"
+      },
+      {
+        "t": 260.88,
+        "end": 262.46,
+        "singer": "singer_6",
+        "text": "Got that twerky sway"
+      },
+      {
+        "t": 262.46,
+        "end": 263.66,
+        "singer": "singer_3",
+        "text": "Booty, booty"
+      },
+      {
+        "t": 263.66,
+        "end": 264.96,
+        "singer": "singer_6",
+        "text": "Set the night ablaze"
+      },
+      {
+        "t": 265.08,
+        "end": 267.38,
+        "singer": "singer_7",
+        "text": "Booty, booty"
+      }
+    ],
+    "mini_packet": "banner_mini.json"
   }
 }

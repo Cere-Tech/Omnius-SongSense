@@ -120,8 +120,99 @@ def build_banner(packet_dir: Path) -> dict:
 
 def write_banner(packet_dir: Path) -> dict:
     banner = build_banner(packet_dir)
+    mini = build_mini(packet_dir, banner)
+    banner["tier2"] = {"loudness": mini["loudness"],
+                       "palette": mini["palette"],
+                       "singer_colors": mini["singer_colors"],
+                       "lyric_lines": mini["lyric_lines"],
+                       "mini_packet": "banner_mini.json"}
     (packet_dir / "banner.json").write_text(json.dumps(banner, indent=2))
+    (packet_dir / "banner_mini.json").write_text(
+        json.dumps(mini, separators=(",", ":")))
     return banner
+
+
+def _loudness(packet: Path) -> dict:
+    """Integrated loudness + true peak via ffmpeg loudnorm on stem sum."""
+    stems = [packet / "stems" / f"{s}.flac"
+             for s in ("vocals", "drums", "bass", "other")]
+    stems = [s for s in stems if s.exists()]
+    if not stems:
+        return {"available": False}
+    inputs = []
+    for stem in stems:
+        inputs += ["-i", str(stem)]
+    filt = f"amix=inputs={len(stems)}:normalize=0,loudnorm=print_format=json"
+    proc = subprocess.run(["ffmpeg", "-v", "info", *inputs,
+                           "-filter_complex", filt, "-f", "null", "-"],
+                          capture_output=True, text=True)
+    tail = proc.stderr[proc.stderr.rfind("{"):]
+    try:
+        data = json.loads(tail[:tail.rfind("}") + 1])
+        return {"available": True,
+                "integrated_lufs": float(data["input_i"]),
+                "true_peak_dbtp": float(data["input_tp"]),
+                "loudness_range_lu": float(data["input_lra"]),
+                "method": "ffmpeg loudnorm (EBU R128) on stem sum"}
+    except Exception:
+        return {"available": False}
+
+
+def _palette(packet: Path, analysis: dict) -> list[dict]:
+    import colorsys
+    light = packet / "senses" / "light.csv"
+    hues = []
+    if light.exists():
+        for row in csv.DictReader(light.open()):
+            hues.append(float(row["hue_degrees"]) / 360.0)
+    base = float(np.median(hues)) if hues else 0.08
+    palette = []
+    for name, offset, sat, val in [
+            ("base", 0.0, 0.85, 1.0), ("accent", 0.5, 0.9, 1.0),
+            ("warm", -0.08, 0.8, 0.95), ("cool", 0.14, 0.75, 0.9),
+            ("ember", 0.07, 0.95, 1.0)]:
+        r, g, b = colorsys.hsv_to_rgb((base + offset) % 1.0, sat, val)
+        palette.append({"name": name,
+                        "rgb": [round(r * 255), round(g * 255), round(b * 255)]})
+    return palette
+
+
+def build_mini(packet_dir: Path, banner: dict) -> dict:
+    """Tier 2: <30 KB banner mini-packet, compact arrays."""
+    analysis = json.loads((packet_dir / "analysis.json").read_text())
+    singers = (analysis.get("singers") or {}).get("singers") or []
+    from lighting import SINGER_HUES, _rgb
+    singer_colors = [{
+        "id": s["singer_id"], "name": s.get("name"),
+        "character_id": s.get("character_id"),
+        "rgb": _rgb(SINGER_HUES[i % len(SINGER_HUES)], 0.9, 1.0)}
+        for i, s in enumerate(singers)]
+    lyric_lines = [{
+        "t": round(line["start"], 2), "end": round(line["end"], 2),
+        "singer": line.get("singer_name") or line.get("singer_id"),
+        "text": line.get("text", "")[:64]}
+        for line in analysis.get("lyric_lines", [])]
+    mini = {
+        "format": "omnius-songsense-banner-mini", "version": "0.1",
+        "title": banner["title"], "duration": banner["duration_seconds"],
+        "bpm": banner["beat_grid"]["bpm"],
+        "ember_offset_s": banner["beat_grid"]["ember_offset_seconds"],
+        "downbeats": banner["beat_grid"]["downbeats"],
+        "accents": [[a["t"], round(a["strength"], 2)]
+                    for a in banner["accents"][:220]],
+        "stem_energy_1s": {
+            stem: values[::2] for stem, values
+            in banner["stem_energy_0_5s"].items()},
+        "pitch_height": [[p["t"], p["height_0_1"]]
+                         for p in banner["pitch_height_0_1s"][::3]],
+        "sections": [[s["start"], s["end"], s["mood_trigger"], s["energy"]]
+                     for s in banner["sections"]],
+        "palette": _palette(packet_dir, analysis),
+        "singer_colors": singer_colors,
+        "lyric_lines": lyric_lines,
+        "loudness": _loudness(packet_dir),
+    }
+    return mini
 
 
 if __name__ == "__main__":
@@ -131,6 +222,7 @@ if __name__ == "__main__":
     args = ap.parse_args()
     banner = write_banner(Path(args.packet))
     size = (Path(args.packet) / "banner.json").stat().st_size
+    mini_size = (Path(args.packet) / "banner_mini.json").stat().st_size
     print(json.dumps({
         "title": banner["title"], "bytes": size,
         "accents": len(banner["accents"]),
@@ -138,4 +230,5 @@ if __name__ == "__main__":
         "downbeats": len(banner["beat_grid"]["downbeats"]),
         "pitch_points": len(banner["pitch_height_0_1s"]),
         "stem_rows": len(banner["stem_energy_0_5s"]["bass"]),
-        "sections": len(banner["sections"])}, indent=2))
+        "sections": len(banner["sections"]), "mini_bytes": mini_size,
+        "loudness": banner["tier2"]["loudness"]}, indent=2))
