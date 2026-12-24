@@ -71,7 +71,9 @@ policy is a problem, DigitalOcean is the fallback at ~4× cost.
   Discord/community testers, cost page, takedown email.
 - **Phase 2 public beta:** open uploads with strict rate limits,
   moderation queue for public packets, abuse reporting,
-  Terms/Privacy from Omnius Legal (unified plain-English Terms/Privacy).
+  Terms/Privacy from Omnius Legal, the canonical unified plain-English
+  Terms/Privacy (age floors: AI generation 21+, non-generated adult
+  material 18+, general/SFW use any age; Legal wins on any conflict).
 - **Phase 3 scale:** separate worker machines, R2 packet storage,
   Freeport internal credits (no crypto, ever) paying for hosted compute,
   Beatstorm/Tephra service-to-service calls authenticated with Maxivisor

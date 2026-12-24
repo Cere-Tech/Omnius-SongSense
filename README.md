@@ -53,6 +53,10 @@ Capability negotiation: announce senses in the link or handshake — see
 `banner_mini.json`, `lyrics_display.json`) feed embeddable station banners
 such as UPORCH — Firefly Radio on Omnius Tephra.
 
+## Age boundaries and terms
+
+Analyzing and listening to general/SFW music is general use. Generating music or other content with AI sits on the generation floor, and adult material that was not AI-generated (for example, an explicit uploaded track) sits on the adult floor. Omnius-wide, the floors are: **AI generation is 21+**; **non-generated adult material is 18+**; and **general/SFW use has no Omnius age floor** (any age, subject to the law and any service-specific floor in the canonical terms). The canonical Terms of Service and Privacy Policy live in [Omnius Legal](https://github.com/Cere-Tech/Omnius-Legal) — if this document and Legal ever disagree, Legal wins.
+
 ## Status
 
 v0.6. The packet pipeline, capability negotiation, and banner tiers above
