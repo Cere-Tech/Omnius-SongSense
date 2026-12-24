@@ -49,9 +49,11 @@ Booty proof: 191 cues (18 scenes, 67 singer entrances, 106 accents).
 
 ## Platform fit
 
-- **Emberstorm**: the AI DJ runs the room — now-playing packet
-  drives listener light shows in sync with the stream; streamer
-  overlays and room lights share one cue clock.
+- **Tephra** (AI-DJ radio; Emberstorm is the intended name pending
+  trademark clearance): the AI DJ runs the room — now-playing packet
+  drives listener light shows in sync with the stream; Streamer Mode
+  overlays and room lights share one cue clock. UPORCH — Firefly
+  Radio's banner fireflies are this same idea, opt-in per listener.
 - **Beatstorm**: every generated song ships with a light show;
   creators pick singer colors in the cast editor.
 - **Gather**: listening parties where everyone's room breathes
@@ -68,8 +70,9 @@ Booty proof: 191 cues (18 scenes, 67 singer entrances, 106 accents).
 - **Driving mode**: slow fades only, brightness capped, no strobe,
   no accents chasing the beat in the driver's eyeline. Parked/show
   mode is where the party lives.
-- **Photosensitivity**: flash-rate caps in every mode; cue
-  generation enforces minimum accent gaps.
+- **Photosensitivity**: flash-rate caps in every mode (banner tiers
+  enforce ≤3 flashes/sec in calm/driving modes); cue generation
+  enforces minimum accent gaps.
 - **Local-first**: lights are controlled on the local network;
   no cloud account required to make a room glow.
 
@@ -79,5 +82,5 @@ Booty proof: 191 cues (18 scenes, 67 singer entrances, 106 accents).
 2. Beat-grid chase effects from microtiming (groove-aware chases).
 3. xLights timing-track export; DMX/Art-Net/sACN player.
 4. Hue/Nanoleaf scene rendering.
-5. Emberstorm sync: shared cue clock across stream listeners.
+5. Tephra sync: shared cue clock across stream listeners.
 6. Creator lighting editor in Beatstorm (singer colors, scenes).

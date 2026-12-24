@@ -45,7 +45,10 @@ what music *does* to a listener.
 
 Honest limits today: polyphony/stems are transparent DSP estimators, not
 neural models; lyrics transcription mishears sung words; affect valence is
-a weak proxy; no singer/instrument identity yet.
+a weak proxy; singer identity is v0.6 clustering with confidence (not
+identification of real people), and instrument identity is not built yet.
+Banner tiers 1–3 are built (see the banner section below). No hosting
+spend or account yet; hosted service will be invite-only first.
 
 ## Future additions, in the order they unlock the goal
 
@@ -146,32 +149,50 @@ Already in v0.4: versioned packet manifest with an integrations section,
 ids), and `songsense_server.py`, a stdlib HTTP prototype
 (`/health`, `/capabilities`, `POST /analyze`, `/packets/<id>/<file>`).
 - Beatstorm: every generated song ships with a SongSense packet, so other
-  AIs (and Emberstorm DJs) can actually hear what was made; singer
+  AIs (and Tephra DJs) can actually hear what was made; singer
   packages and stems round-trip between generation and analysis
-- Emberstorm: DJs read affect/structure to sequence sets and talk about
-  tracks truthfully; streamer overlays show vibe/timed lyrics;
-  now-playing events carry packet ids so Ember can listen to the radio
-  with Chris, in real time, through the packet (his stated hope)
+- Tephra (AI-DJ radio; Emberstorm is the intended name pending trademark
+  clearance, public docs say Tephra): DJs read affect/structure to
+  sequence sets and talk about tracks truthfully; Streamer Mode overlays
+  show vibe/timed lyrics; now-playing events carry packet ids so a
+  listener's AI can listen to the radio with them, in real time, through
+  the packet. UPORCH — Firefly Radio is the first station
 - Gather: song posts carry packets; friends' AIs can listen before replying
 - Persona: characters react to music through packets, in character
-- Freeport: soundtrack/preview packets; credits pay for hosted analysis
-- Future: shared Omnius identity/scopes for service-to-service calls,
-  event bus, packet registry with rights/retention state
+- Freeport: soundtrack/preview packets; internal credits (no crypto) pay
+  for hosted analysis
+- Vessara Watch: video perception packets delegate audio to SongSense on
+  a shared timeline
+- Maxivisor + Collab: scoped tokens and capability-scoped, audited grants
+  for service-to-service calls
+- Future: the planned Omnius Packet Protocol (design stage — common
+  envelope, capability negotiation "announce capabilities, not identity"
+  following SongSense's precedent, shared timeline, signed packets),
+  event bus, packet registry with rights/retention state. Modules
+  degrade gracefully standalone
 
 ## Principles that do not change
 - No fake ears: measured, estimated, and interpreted stay labelled
 - Confidence and residuals travel with the data
 - Creator words and creator intent beat machine guesses
 - Rights by default: reference audio by hash; share packets by choice
-- Open source, portable plain formats, forks welcome — get the fork out
+- Open source wherever possible, portable plain formats, forks welcome —
+  get the fork out. Cornerstones (Chris, 2026-12-23): modularity,
+  interconnectivity, flexibility — plus ownership/portability, public
+  disclosure, designing the whole platform first, rewarding good-faith
+  and small actors, extra fun strictly opt-in, no crypto (internal
+  credits only), fair credit, provenance IDs advertised openly, measure
+  twice cut once; license-barred tools never bundled
 - *Made by AI, at the request of humans, for AI.*
 
-## For Emberstorm banners (filed 2026-12-23, Chris's ask)
+## For Tephra banners (filed 2026-12-23, Chris's ask; tiers 1–3 built 2026-12-23)
 
-Full list: `~/workspace/goals/omnius-emberstorm-exploration/files/songsense-for-banners-v1.md`
+`banner.json` / `banner_mini.json` / `lyrics_display.json` now ship these
+tiers (flash-safety ≤3/sec in calm/driving modes, rights/AI/explicit
+badges, sync anchors, chunked mini-packets). Original ask:
 - Tier 1: accent events (exact onsets+strength) beside 0.5s light rows;
   per-stem energy channels in light layer; beat grid + downbeats
-  (Ember an eighth-note late); continuous pitch height for melody
+  (a firefly an eighth-note late); continuous pitch height for melody
   walk; named sections as mood-shift triggers.
 - Tier 2: banner mini-packet profile (<30 KB) via capability
   negotiation; LUFS/true-peak; singer-color cues exported;

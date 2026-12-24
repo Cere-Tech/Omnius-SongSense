@@ -62,7 +62,8 @@ Implemented in v0.6:
 
 Planned layers:
 
-- Singer assignment/diarization per lyric line; per-singer stems where known
+- Deeper singer assignment/diarization per lyric line (v0.6 clustering
+  exists; see above)
 - Neural stem separation as an optional stronger engine
 - Neural polyphonic transcription as an optional stronger estimator
 - Instrument and singer identity with confidence
@@ -96,6 +97,8 @@ separate incompatible analyses.
 <song>/
   README.md
   capability_manifest.json
+  packet.json / events.jsonl / packet.schema.json
+  banner.json / banner_mini.json / lyrics_display.json
   postcard.md
   report.md
   overview.png
@@ -125,12 +128,24 @@ separate incompatible analyses.
 
 ## Interconnectivity
 
-Interconnectivity is the Omnius way (Chris, 2026-12-22). Other Omnius
-services — Beatstorm, Emberstorm, Gather, Persona, Freeport — and outside
-AIs engage through stable surfaces, not packet internals: this manifest,
-`songsense_api.py`, the `songsense_server.py` HTTP prototype, and packet
-events (`songsense.packet.ready`, `emberstorm.now_playing`). Full contract
-in `INTEGRATIONS.md`. New layers are additive within a format version.
+Interconnectivity is the Omnius way (Chris, 2026-12-22; cornerstones
+modularity, interconnectivity, flexibility named 2026-12-23). Other
+Omnius services — Persona, Gather, Freeport, Beatstorm, Tephra
+(AI-DJ radio; Emberstorm intended, pending trademark clearance),
+Maxivisor (identity/SSO, credits, messaging, admin), Collab (secure
+backend↔frontend go-between, AI-operable via capability-scoped, audited
+grants), Vessara (character-body packets; Vessara Watch delegates audio
+to SongSense on a shared timeline), and Legal (unified plain-English
+Terms/Privacy) — and outside AIs engage through stable surfaces, not
+packet internals: this manifest, `songsense_api.py`, the
+`songsense_server.py` HTTP prototype, and packet events
+(`songsense.packet.ready`, `emberstorm.now_playing` — legacy event name).
+Full contract in `INTEGRATIONS.md`. New layers are additive within a
+format version. This packet's capability negotiation ("announce
+capabilities, not identity") is the precedent for the planned Omnius
+Packet Protocol (design stage: common envelope, shared timeline,
+Maxivisor scoped tokens, Collab grants, signed packets); modules degrade
+gracefully standalone.
 
 ## Principles
 
@@ -143,6 +158,10 @@ in `INTEGRATIONS.md`. New layers are additive within a format version.
 - **Rights by default.** The original audio is referenced by hash, not copied
   into the packet unless the owner chooses to include it.
 - **Portability.** Plain JSON/CSV/text/SVG/PNG; no proprietary reader required.
+  Ownership and portability, open source wherever possible, public
+  disclosure, forks welcome, no crypto (internal credits only), fair
+  credit, and provenance IDs advertised openly are Omnius-wide
+  principles; license-barred tools are never bundled.
 - **Extensibility.** Analyzers add canonical layers; renderers add senses.
 - **Accessibility is the model.** Just as humans may need captions, scores,
   vibration, or visualization, AIs may need different breakdowns. The packet
@@ -157,7 +176,8 @@ in `INTEGRATIONS.md`. New layers are additive within a format version.
   relative estimates. Register is pitch range only, not instrument identity.
 - Chord/key estimates simplify inversions, extensions, and borrowed harmony.
 - Tempo may be half/double the felt tempo; candidates are included.
-- Lyrics, stems, singer identity, and instrument identity are not yet inferred.
+- Instrument identity is not yet inferred; singer identity is clustering
+  with confidence, not identification of real people.
 - Stems are DSP mask estimates, not neural separation; centred instruments
   can leak into vocals. Lyrics transcription mishears sung words; confidence
   is preserved per word. Affect labels are interpretive proxies, not felt

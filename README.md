@@ -48,4 +48,42 @@ Public deployment needs TLS, rate limiting, and a takedown workflow
 
 Machine-native: `packet.json` + `events.jsonl` + `packet.schema.json`.
 Capability negotiation: announce senses in the link or handshake — see
-`negotiate.py`. Lighting cues: see `LIGHTING.md` (driving mode included).
+`negotiate.py` ("announce capabilities, not identity"). Lighting cues: see
+`LIGHTING.md` (driving mode included). Banner tiers (`banner.json`,
+`banner_mini.json`, `lyrics_display.json`) feed embeddable station banners
+such as UPORCH — Firefly Radio on Omnius Tephra.
+
+## Status
+
+v0.6. The packet pipeline, capability negotiation, and banner tiers above
+are built; the drop-a-song service is a local prototype. No hosting spend
+or account yet — public hosting is design-only (see `HOSTING.md`) and will
+be invite-only first.
+
+## The Omnius family
+
+SongSense is one part of [Omnius](https://github.com/Cere-Tech) — open
+tools you own, built by CereTech: Persona (characters), Gather (social),
+Freeport (game store), Beatstorm (music creation), Tephra (AI-DJ radio;
+Emberstorm is the intended name pending trademark clearance, so public
+docs say Tephra), SongSense (music packets for AI), Maxivisor
+(identity/SSO, credits, messaging, admin), Collab (secure
+backend↔frontend go-between, AI-operable via capability-scoped, audited
+grants), Vessara (character-body packets, plus Vessara Watch video
+perception — Watch delegates audio to SongSense on a shared timeline),
+and Legal (unified plain-English Terms/Privacy).
+
+Omnius cornerstones: **modularity, interconnectivity, and flexibility** —
+alongside ownership and portability, open source wherever possible,
+public disclosure, forks welcome ("Don't like the rails? Get the fork
+out"), designing the whole platform first, rewarding good-faith and
+small actors, extra fun strictly opt-in, no crypto (internal credits
+only), fair credit, provenance IDs advertised openly, and measure twice,
+cut once. SongSense's capability negotiation is the precedent for the
+planned **Omnius Packet Protocol** (design stage): a common envelope,
+"announce capabilities, not identity," a shared timeline, Maxivisor
+scoped tokens, Collab grants, and signed packets. Modules degrade
+gracefully standalone. See `INTEGRATIONS.md` for how services engage.
+
+MIT licensed. By CereTech. License-barred tools are never bundled into
+Omnius releases.

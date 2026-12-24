@@ -2,7 +2,7 @@
 
 *Made by AI, at the request of humans, for AI.*
 
-Status: design only (2026-12-22). No hosting account, spend, or DNS yet.
+Status: design only (2026-12-22; audited 2026-12-23). No hosting account, spend, or DNS yet — invite-only first when it does launch.
 The GitHub Pages demo is live; this document designs the real
 drop-a-song service at the intended `songsense.omni.us.org`.
 
@@ -71,10 +71,13 @@ policy is a problem, DigitalOcean is the fallback at ~4× cost.
   Discord/community testers, cost page, takedown email.
 - **Phase 2 public beta:** open uploads with strict rate limits,
   moderation queue for public packets, abuse reporting,
-  Terms/Privacy from Omnius-Legal.
+  Terms/Privacy from Omnius Legal (unified plain-English Terms/Privacy).
 - **Phase 3 scale:** separate worker machines, R2 packet storage,
-  Freeport credits paying for hosted compute, Beatstorm/Emberstorm
-  service-to-service calls with shared Omnius identity.
+  Freeport internal credits (no crypto, ever) paying for hosted compute,
+  Beatstorm/Tephra service-to-service calls authenticated with Maxivisor
+  scoped tokens and Collab grants, exchanging signed packets under the
+  planned Omnius Packet Protocol (design stage). Vessara Watch will
+  delegate its audio layer to SongSense on a shared timeline.
 
 ## Decisions Chris owns before any spend
 
